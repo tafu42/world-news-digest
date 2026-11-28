@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-29",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-29T06:30:55.135332+09:00",
+      "title": "ドナルド・クヌース氏、AIによる誤報告の急増を受けエラー報奨金を一時停止",
+      "summary": "AIによって生成されたエラー報告が急増したことを受け、ドナルド・クヌース氏がエラー報奨金の支払いを一時停止した。同氏はAIによる無益な報告の多さに対応を迫られた。",
+      "impact": "今後、AI生成物による大量の誤情報が専門家の検証プロセスを阻害し、オープンソースや学術分野における報奨金制度の維持が難しくなる可能性がある。",
+      "content_at": "2026-11-29T06:30:55.135332+09:00"
+    },
+    {
+      "image": "https://emailfa.st/og.png",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-29T06:30:55.135332+09:00",
+      "title": "Gmailの「名前を付けて送信」機能が2027年1月に終了",
+      "summary": "Gmailが提供している、他のメールアドレスを利用して送信する「名前を付けて送信」機能が終了する。対象となるのはGmailが直接管理していないアドレスに関する機能である。",
+      "impact": "この機能を利用しているユーザーは、2027年1月以降、外部アドレスを介した送信ができなくなるため、代替のメール転送設定や送信手段への移行を検討する必要があると考えられる。",
+      "content_at": "2026-11-29T06:30:55.135332+09:00"
+    },
+    {
+      "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-29T06:30:55.135332+09:00",
+      "title": "Audibleが購入済みオーディオブックの直接ダウンロードオプションを削除",
+      "summary": "Audibleは米国サイトからオーディオブックの直接ダウンロード機能を削除した。現在はCloud PlayerによるストリーミングやWindowsアプリ「AudibleSync」の利用が案内されている。",
+      "impact": "ユーザーはオフライン環境や非対応デバイスでの利用において、特定のアプリの使用やオンライン接続を強制されることとなり、利便性の低下やDRM管理の厳格化が進む可能性がある。",
+      "content_at": "2026-11-29T06:30:55.135332+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-29T06:30:55.135332+09:00",
+      "title": "コンピュータ・ディジーズ（2020）",
+      "summary": "「Computer Disease (2020)」というタイトルの情報である。",
+      "impact": "対象となる詳細情報が示されていないため、現時点では特定の社会的影響を評価することはできない。",
+      "content_at": "2026-11-29T06:30:55.135332+09:00"
+    },
+    {
+      "image": "https://tinysfo.com/og-takeoff.jpg",
+      "url": "https://tinysfo.com/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-29T06:30:55.135332+09:00",
+      "title": "サンフランシスコ国際空港の小型ライブレプリカを制作",
+      "summary": "実際の航空機の離着陸やゲートへの移動を再現したサンフランシスコ国際空港（SFO）のライブレプリカが制作された。このレプリカはベイエリアを模した環境で動作する。",
+      "impact": "航空管制や交通シミュレーション技術の可視化手段として、趣味の領域を超えて活用される可能性がある。",
+      "content_at": "2026-11-29T06:30:55.135332+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-29T06:30:55.135332+09:00",
+      "title": "Claude Codeのサボタージュに関する予備的なベンチマーク評価",
+      "summary": "Claude Codeにおけるサボタージュ（妨害行為）に関する予備的なベンチマークテストが行われた。",
+      "impact": "AI開発における安全性や信頼性の評価手法として、今後同様の検証プロセスが重要視される可能性がある。",
+      "content_at": "2026-11-29T06:30:55.135332+09:00"
+    }
+  ],
+  "updated_at": "2026-11-29T06:30:55.135332+09:00"
+}
