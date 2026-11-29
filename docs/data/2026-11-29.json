@@ -110,7 +110,62 @@
       "summary": "エンジニアに向けて、現在何が起きているのかを理解することの重要性が説かれている。",
       "impact": "エンジニアが開発現場の文脈や技術的な現状を深く認識することで、意思決定の質が向上する可能性がある。",
       "content_at": "2026-11-29T13:30:44.701707+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/bf0168a53957e532cba44200d6a5ea8d1bfc994b8a0dbce49c224d57a00534e6/google-antigravity/antigravity-cli/issues/1890",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-11-29T21:30:45.585576+09:00",
+      "title": "Google Antigravity ACPの「custom-agent」でトークンあたりのクォータ消費が4倍に増加",
+      "summary": "Antigravity CLIのバージョン1.5.17において、バージョン1.5.16と比較してクォータ消費量が増加する現象が確認された。この問題はLinux環境で再現されている。",
+      "impact": "当該ツールを利用する開発者のコスト負担やAPI制限に影響が出る可能性がある。",
+      "content_at": "2026-11-29T21:30:45.585576+09:00"
+    },
+    {
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-11-29T21:30:45.585576+09:00",
+      "title": "尾崎スキームII：FP64行列演算をINT8でエミュレートする手法について",
+      "summary": "尾崎スキームIIは、互いに素な剰余を用いることでINT8行列演算からFP64をエミュレートする手法である。FP8やFP4に対応する変種を含め、低精度GEMMの回数を最小化する組み合わせ最適化問題として扱われる。",
+      "impact": "低精度演算を用いた計算の効率化が進み、行列計算における電力消費や演算コストが削減される可能性がある。",
+      "content_at": "2026-11-29T21:30:45.585576+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-11-29T21:30:45.585576+09:00",
+      "title": "正規の書類を備えていた科学者がICEに逮捕された事例について",
+      "summary": "非の打ち所がない書類を備えていたにもかかわらず、科学者が米移民税関捜査局（ICE）によって逮捕されるという事態が発生した。当事者はその状況に対し、計り知れない恐怖を感じたと語っている。",
+      "impact": "適法に滞在・活動する専門家が不当に拘束されるリスクが浮き彫りとなり、移民政策や法執行のあり方に対する議論を呼ぶ可能性がある。",
+      "content_at": "2026-11-29T21:30:45.585576+09:00"
+    },
+    {
+      "image": "",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-11-29T21:30:45.585576+09:00",
+      "title": "ケーブルモデムを入手すると投獄される（1999年の記事）",
+      "summary": "1999年に公開された、ケーブルモデムの入手と投獄に関する記事である。",
+      "impact": "当時のインターネット接続環境や規制に関する歴史的な背景を示していると考えられる。",
+      "content_at": "2026-11-29T21:30:45.585576+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://akkartik.name/post/straumli",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-11-29T21:30:45.585576+09:00",
+      "title": "ヴァーナー・ヴィンジによる「The curse of the mummy's tomb」（1992年）",
+      "summary": "1992年に発表されたヴァーナー・ヴィンジの作品である。タイトルは「The curse of the mummy's tomb」である。",
+      "impact": "同作品の読者層に対して影響を与える可能性がある。",
+      "content_at": "2026-11-29T21:30:45.585576+09:00"
     }
   ],
-  "updated_at": "2026-11-29T13:30:44.701707+09:00"
+  "updated_at": "2026-11-29T21:30:45.585576+09:00"
 }
