@@ -1,0 +1,61 @@
+{
+  "date": "2026-11-30",
+  "articles": [
+    {
+      "image": "https://www.jannis.io/content/images/2026/11/mp-og-fd0dc740-3fbd-4b86-8659-3d0b258bb27c.png",
+      "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-30T06:30:45.104725+09:00",
+      "title": "なぜ1ユーロのメールサービスを販売できないのか",
+      "summary": "Magic Pagesの顧客向けに欧州のメールボックスを作成する仕組みを構築した。しかし、NIS2指令により25カ国での登録が必要となるため、サービスとして販売できない。",
+      "impact": "欧州の複雑な規制が、小規模なITサービスの展開や国境を越えた事業拡大の障壁となる可能性がある。",
+      "content_at": "2026-11-30T06:30:45.104725+09:00"
+    },
+    {
+      "image": "https://bencane.com/assets/images/posts/2026-11-25-failover-often.png",
+      "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-30T06:30:45.104725+09:00",
+      "title": "フェイルオーバーを機能させるための定期的な演習",
+      "summary": "緊急時に備えるため、日常的な変更時にフェイルオーバーを演習すべきである。これにより、依存関係の欠陥や容量不足、運用上の問題点を事前に発見できる。",
+      "impact": "システムの耐障害性が向上し、予期せぬ障害時のダウンタイムを最小限に抑えられるとみられる。",
+      "content_at": "2026-11-30T06:30:45.104725+09:00"
+    },
+    {
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2611.27425",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-30T06:30:45.104725+09:00",
+      "title": "LLMを用いたニューラルネットワークの重み直接編集技術",
+      "summary": "大規模言語モデル（LLM）が他のニューラルネットワークの重みを直接推論し、編集できることが示された。自然言語による目的指示だけで、勾配に基づかない重みの改変が可能である。",
+      "impact": "AIモデルの脆弱性やバックドアの注入・検出手法に大きな変化をもたらし、セキュリティ対策のあり方が根本から変わる可能性がある。",
+      "content_at": "2026-11-30T06:30:45.104725+09:00"
+    },
+    {
+      "image": "https://economy.fogpier.com/assets/og.png",
+      "url": "https://economy.fogpier.com/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-30T06:30:45.104725+09:00",
+      "title": "米国経済の仕組みを解説するインタラクティブマップ",
+      "summary": "お金、銀行、政府、グローバル市場についての仕組みを解説する、平易でインタラクティブなガイドである。具体的な事例と現在の数値を用いて説明している。",
+      "impact": "経済の複雑な構造に対する一般の理解が深まり、金融リテラシーの向上に寄与する可能性がある。",
+      "content_at": "2026-11-30T06:30:45.104725+09:00"
+    },
+    {
+      "image": "https://www.expressvpn.com/wp-ws-cache/uploads-expressvpn/2026/11/nearly_2_billion_credentials_exposed_in_a_publicly_accessible_database.jpg",
+      "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-11-30T06:30:45.104725+09:00",
+      "title": "約20億件の認証情報が公開データベースで流出",
+      "summary": "セキュリティ研究者のジェレマイア・ファウラー氏により、パスワードやセッション・トークンなど約20億件の認証情報が含まれる無防備なデータベースが発見された。このデータベースは一般公開されており、誰でもアクセス可能な状態であった。",
+      "impact": "流出した認証情報が悪用されることで、個人や企業のデータが不正アクセスやなりすまし被害に遭う可能性がある。早急なパスワード変更やセキュリティ対策の強化が求められるとみられる。",
+      "content_at": "2026-11-30T06:30:45.104725+09:00"
+    }
+  ],
+  "updated_at": "2026-11-30T06:30:45.104725+09:00"
+}
