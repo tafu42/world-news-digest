@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-01",
+  "articles": [
+    {
+      "image": "https://synthanatomy.com/wp-content/uploads/2026/11/Behringer-Germany.jpg",
+      "url": "https://synthanatomy.com/2026/11/behringer-shuts-down-its-german-development-center-after-37-years.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-01T06:30:48.225790+09:00",
+      "title": "Behringerがドイツの開発センターを37年の歴史を経て閉鎖",
+      "summary": "従業員によると、Behringerは37年間運営してきたドイツの開発センターを閉鎖する。対象はWingなどの製品開発拠点である。",
+      "impact": "同社の製品開発体制や今後の製品供給、およびドイツ国内の雇用に影響が出る可能性がある。",
+      "content_at": "2026-12-01T06:30:48.225790+09:00"
+    },
+    {
+      "image": "https://pbs.twimg.com/media/HYYI_KBXMAAvcAq?format=webp&amp;name=large",
+      "url": "https://twitter.com/justalexoki/status/2127397764250456277",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-01T06:30:48.225790+09:00",
+      "title": "Anthropicによる暗号解析論文のタイトルが流出",
+      "summary": "「2のべき乗円分環上の小ランクの整数格子およびモジュール格子のための準多項式量子アルゴリズム」というタイトルの論文情報が流出した。",
+      "impact": "量子コンピューティングと暗号学の分野において、既存の暗号技術の安全性評価に影響を与える可能性がある。",
+      "content_at": "2026-12-01T06:30:48.225790+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.crowdgpt.net/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-01T06:30:48.225790+09:00",
+      "title": "共同訓練型AI「CrowdGPT」",
+      "summary": "CrowdGPTは、共同で訓練を行うAIモデルである。",
+      "impact": "AIモデルの構築プロセスにおいて、参加型アプローチの重要性が高まる可能性がある。",
+      "content_at": "2026-12-01T06:30:48.225790+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/d3946839b37a3994ede14498cd8c45fc99da1d2290285ff99020cee801b8fba1/QuixiAI/nvdriver",
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-01T06:30:48.225790+09:00",
+      "title": "Nvidia GPU向けオープンソースRust Linuxカーネルドライバ「nvdriver」",
+      "summary": "QuixiAIが開発する「nvdriver」は、クリーンルーム設計で作成されたNvidia GPU向けのRust言語製オープンソースLinuxカーネルドライバである。GitHubで開発が公開されている。",
+      "impact": "Linux環境におけるNvidia GPUの利用において、オープンソースコミュニティによるドライバの選択肢が増え、開発の透明性が高まる可能性がある。",
+      "content_at": "2026-12-01T06:30:48.225790+09:00"
+    },
+    {
+      "image": "https://s0.wp.com/_si/?t=eyJpbWciOiJodHRwczpcL1wvc2NvdHRhYXJvbnNvbi5ibG9nXC93cC1jb250ZW50XC91cGxvYWRzXC8yMDIxXC8xMFwvY3JvcHBlZC1KYWNrZXQuZ2lmIiwidHh0IjoiU2h0ZXRsLU9wdGltaXplZCIsInRlbXBsYXRlIjoiZWRnZSIsImZvbnQiOiIiLCJibG9nX2lkIjoxMjk1MjA1ODB9.siOtN7gHw4tefA_rZickBw4GfI6tPxGgOQ1AXr2ZoOQMQ",
+      "url": "https://scottaaronson.blog/?p=10405",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-01T06:30:48.225790+09:00",
+      "title": "量子アルゴリズムに関するAnthropicの論文発表の動き",
+      "summary": "Anthropic社が格子問題に関連する量子アルゴリズムに関する論文を間もなく発表する見通しである。当該論文は、特定の格子構造に対する準多項式量子アルゴリズムを扱うものとみられる。",
+      "impact": "将来的に既存の暗号技術に影響を与える可能性がある研究として、暗号学や量子計算分野の研究者から注目されると考えられる。",
+      "content_at": "2026-12-01T06:30:48.225790+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-01T06:30:48.225790+09:00",
+      "title": "Netflixが開発した「GlowNet」による映像画質の向上",
+      "summary": "Netflixは低品質なメディア素材をプロダクションレベルのHDR映像に変換する技術「GlowNet」を発表した。この技術により、既存の映像コンテンツを高画質化することが可能である。",
+      "impact": "ストリーミング配信におけるコンテンツのクオリティ向上が進み、視聴者にとってより鮮明な映像体験が提供されるようになるとみられる。",
+      "content_at": "2026-12-01T06:30:48.225790+09:00"
+    }
+  ],
+  "updated_at": "2026-12-01T06:30:48.225790+09:00"
+}
