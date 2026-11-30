@@ -55,7 +55,62 @@
       "summary": "セキュリティ研究者のジェレマイア・ファウラー氏により、パスワードやセッション・トークンなど約20億件の認証情報が含まれる無防備なデータベースが発見された。このデータベースは一般公開されており、誰でもアクセス可能な状態であった。",
       "impact": "流出した認証情報が悪用されることで、個人や企業のデータが不正アクセスやなりすまし被害に遭う可能性がある。早急なパスワード変更やセキュリティ対策の強化が求められるとみられる。",
       "content_at": "2026-11-30T06:30:45.104725+09:00"
+    },
+    {
+      "image": "https://joshuawolk.com/_next/image?url=https%3A%2F%2Fh5wg5tjy3d6s6uco.public.blob.vercel-storage.com%2F00_slideshow_hero-7Y6IbTcG8Tt5Pi38wyjC6UvH8n7TJF.gif&amp;w=1200&amp;q=75",
+      "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-11-30T13:30:46.657746+09:00",
+      "title": "準惑星の候補を発見",
+      "summary": "太陽系内で約50番目の大きさを持つ天体の候補を発見した。Claudeと共に確認を行ったものである。",
+      "impact": "天文学における太陽系の構造理解が進む可能性がある。",
+      "content_at": "2026-11-30T13:30:46.657746+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://radar.cloudflare.com/post-quantum",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-11-30T13:30:46.657746+09:00",
+      "title": "耐量子計算機暗号の導入",
+      "summary": "耐量子計算機暗号の採用について言及されている。",
+      "impact": "将来的な量子コンピュータの実用化を見据えたセキュリティ対策が、今後より重要視される可能性がある。",
+      "content_at": "2026-11-30T13:30:46.657746+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-11-30T13:30:46.657746+09:00",
+      "title": "数独の隠れたルールを巡る議論",
+      "summary": "数独には基本的なルール以外に、明文化されていない隠れた解法が存在する。一部の愛好家は、この手法を用いることを本来の精神に反するものとして否定的に捉えている。",
+      "impact": "パズル愛好家の間での解法に関する議論が深まる可能性がある。",
+      "content_at": "2026-11-30T13:30:46.657746+09:00"
+    },
+    {
+      "image": "https://pbs.twimg.com/media/HYUThxtaYAAsYpT?format=webp&amp;name=large",
+      "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-11-30T13:30:46.657746+09:00",
+      "title": "Anthropic社が理論暗号解析で画期的な成果を発表",
+      "summary": "Anthropic社が理論暗号解析における重要なブレイクスルーを達成した。成果は11月17日にMIT CSAILで開催された非公開のワークショップで発表された。",
+      "impact": "現在の暗号技術の安全性や、耐量子暗号の標準化プロセスに影響を与える可能性があるとみられる。",
+      "content_at": "2026-11-30T13:30:46.657746+09:00"
+    },
+    {
+      "image": "https://bioengineer.org/wp-content/uploads/2026/11/stackrss-featured-28282.png",
+      "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-11-30T13:30:46.657746+09:00",
+      "title": "シアノバクテリアが火星の模擬環境に適応する可能性",
+      "summary": "研究グループは、シアノバクテリアの一種であるSynechococcus nidulansが、火星の模擬レゴリス浸出液および純二酸化炭素の環境下で、脂質組成を再構築しながら適応できることを実証した。",
+      "impact": "この研究成果は、将来的な有人火星探査において、地球外環境での酸素供給や資源生成に微生物を活用できる可能性を示唆している。",
+      "content_at": "2026-11-30T13:30:46.657746+09:00"
     }
   ],
-  "updated_at": "2026-11-30T06:30:45.104725+09:00"
+  "updated_at": "2026-11-30T13:30:46.657746+09:00"
 }
