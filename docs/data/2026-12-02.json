@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-02",
+  "articles": [
+    {
+      "en_title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "en_text": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+      "image": "https://assets.aboutamazon.com/dims4/default/2949f79/2147483647/strip/true/crop/2000x1000+0+63/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2F06%2F6f%2Ff4da98dd4557afc36ebf304929a7%2Fergo-hyphen.jpg",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-02T06:30:44.861636+09:00",
+      "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+      "summary": "A fast, cost-effective frontier open-weights model for software engineering and agentic workflows.",
+      "content_at": "2026-12-02T06:30:44.861636+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Advent of Code 2026",
+      "en_text": "Advent of Code 2026",
+      "image": "",
+      "url": "https://adventofcode.com/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-02T06:30:44.861636+09:00",
+      "title": "Advent of Code 2026",
+      "summary": "Advent of Code 2026",
+      "content_at": "2026-12-02T06:30:44.861636+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "ATProto's private data protocol is now in beta",
+      "en_text": "The biggest expansion of the AT Protocol since inception is now ready for a new generation of apps.",
+      "image": "https://atproto.com/-/blog/the-spaces-public-beta-is-now-live/opengraph-image.png?fb7dad7b61209b4b",
+      "url": "https://atproto.com/blog/the-spaces-public-beta-is-now-live",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-02T06:30:44.861636+09:00",
+      "title": "ATProto's private data protocol is now in beta",
+      "summary": "The biggest expansion of the AT Protocol since inception is now ready for a new generation of apps.",
+      "content_at": "2026-12-02T06:30:44.861636+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Ty 1.0: Fast Python type checker and language server",
+      "en_text": "ty, Astral&#x27;s Python type checker and language server, is now stable and ready for production use.",
+      "image": "https://astral.sh/static/OpenGraph/ty.png",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-02T06:30:44.861636+09:00",
+      "title": "Ty 1.0: Fast Python type checker and language server",
+      "summary": "ty, Astral&#x27;s Python type checker and language server, is now stable and ready for production use.",
+      "content_at": "2026-12-02T06:30:44.861636+09:00",
+      "pending": true
+    },
+    {
+      "image": "",
+      "url": "https://blog.dera.page/posts/gta-6-weaponization-of-copyright/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-02T06:30:44.861636+09:00",
+      "title": "GTA 6と著作権の武器化",
+      "summary": "Rockstar社による大量のDMCA削除申請が実施された。この件は、著作権の執行、GitHub、そして独立したソフトウェア開発の自由という根深い問題を浮き彫りにしている。",
+      "impact": "大手企業による著作権の行使が、オープンソースコミュニティや個人開発者の活動に制約を課す前例となる可能性がある。",
+      "content_at": "2026-12-02T06:30:44.861636+09:00"
+    },
+    {
+      "image": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache/og.png",
+      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-02T06:30:44.861636+09:00",
+      "title": "ClaudeとGPTのプロンプトキャッシュ性能の比較",
+      "summary": "30日間のコーディングエージェントの利用において、5分から30分の休止が発生した際、Claudeは請求額の15.2%を損失したのに対し、GPTの損失は0.8%であった。",
+      "impact": "特定のAIモデルにおいてプロンプトキャッシュの保持時間がコスト効率に大きな影響を与えることが示された。開発者はAIサービスを選択する際、作業パターンに応じたキャッシュ仕様を考慮する必要があると考えられる。",
+      "content_at": "2026-12-02T06:30:44.861636+09:00"
+    }
+  ],
+  "updated_at": "2026-12-02T06:30:44.861636+09:00"
+}
