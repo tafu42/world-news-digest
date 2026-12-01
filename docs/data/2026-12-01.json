@@ -66,7 +66,62 @@
       "summary": "Netflixは低品質なメディア素材をプロダクションレベルのHDR映像に変換する技術「GlowNet」を発表した。この技術により、既存の映像コンテンツを高画質化することが可能である。",
       "impact": "ストリーミング配信におけるコンテンツのクオリティ向上が進み、視聴者にとってより鮮明な映像体験が提供されるようになるとみられる。",
       "content_at": "2026-12-01T06:30:48.225790+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://cirg.org/statements/1/?dedupe",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-01T13:30:51.194487+09:00",
+      "title": "格子暗号に関するAnthropicの研究結果の初期評価",
+      "summary": "格子暗号に関するAnthropicの研究結果についての初期評価が行われた。",
+      "impact": "暗号技術の安全性や耐量子計算機暗号の評価に影響を与える可能性がある。",
+      "content_at": "2026-12-01T13:30:51.194487+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-01T13:30:51.194487+09:00",
+      "title": "Best Buyが店舗での物理メディア販売を再開へ",
+      "summary": "家電量販店Best Buyが、店舗での物理メディアの販売を公式に再開する。",
+      "impact": "デジタル配信が主流となる中で、物理メディアの需要維持や実店舗の販売戦略に変化をもたらす可能性がある。",
+      "content_at": "2026-12-01T13:30:51.194487+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/a40920f9fad406e23c3722156d5c68b9f6e34c24266be0f23d71a7da9f38d41f/anthropics/formal-math",
+      "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-01T13:30:51.194487+09:00",
+      "title": "整数およびモジュール格子に対する銀河的準多項式量子アルゴリズム",
+      "summary": "GitHub上でanthropics/formal-mathの開発に向けた貢献を呼びかけている。",
+      "impact": "数学や量子アルゴリズムの研究コミュニティにおける開発協力が促進される可能性がある。",
+      "content_at": "2026-12-01T13:30:51.194487+09:00"
+    },
+    {
+      "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/cf98ccb8-af6b-4b49-93da-6adb4458756a/patient-dental-care-1734712771",
+      "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-01T13:30:51.194487+09:00",
+      "title": "赤毛と麻酔耐性に関する遺伝的関連性",
+      "summary": "天然の赤毛の人は他の人と比べて痛みに敏感である可能性があり、より多くの麻酔を必要とする場合がある。麻酔研究者がその理由について解説している。",
+      "impact": "赤毛の患者に対する医療現場での麻酔投薬計画や疼痛管理のあり方が見直される可能性がある。",
+      "content_at": "2026-12-01T13:30:51.194487+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://usb2shell.com/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-01T13:30:51.194487+09:00",
+      "title": "USBデバイスを差し込むだけでLinuxのルート権限が奪取される脆弱性「Usb2shell」",
+      "summary": "悪意のあるUSBデバイスを接続することで、ユーザーがログインや操作を行わなくてもLinuxカーネルで任意のコマンドがルート権限で実行される。この攻撃は、デバイスの接続のみで発生する。",
+      "impact": "物理的にUSBポートへアクセス可能な環境において、システムが不正操作されるリスクが高まると考えられる。セキュリティ対策として、信頼できないUSBデバイスの使用制限やポートの物理的な制御が推奨される可能性がある。",
+      "content_at": "2026-12-01T13:30:51.194487+09:00"
     }
   ],
-  "updated_at": "2026-12-01T06:30:48.225790+09:00"
+  "updated_at": "2026-12-01T13:30:51.194487+09:00"
 }
