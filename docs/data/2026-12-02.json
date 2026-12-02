@@ -118,7 +118,46 @@
       "summary": "生物学者であるマイケル・レヴィン氏が、新たな生命体やエージェントシステムにおける創発的行動を説明するための「プラトニック空間仮説」を提唱した。",
       "impact": "生命現象やAIなどのエージェントシステムにおける複雑な行動原理を理解するための新たな理論枠組みとして、研究分野に影響を与える可能性がある。",
       "content_at": "2026-12-02T13:30:43.879195+09:00"
+    },
+    {
+      "en_title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "en_text": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "image": "",
+      "url": "https://deepmind.google/models/gemma/cellgemma/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-02T21:30:53.197034+09:00",
+      "title": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "summary": "CellGemma – Model built to help accelerate discovery of new cancer therapies",
+      "content_at": "2026-12-02T21:30:53.197034+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "TinyGo 0.45.0",
+      "en_text": "This is our biggest release so far, with more than 560 commits to our main repo since 0.44.0. Important: TinyGo now requires Go 1.26 or newer. The reflect package gets much more complete: you can n...",
+      "image": "https://opengraph.githubassets.com/a0b5879a41070b805bac32a82e0e4fd63adcb48ec32ccfd03a76b51f0d76617f/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "url": "https://github.com/tinygo-org/tinygo/releases/tag/v0.45.0",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-02T21:30:53.197034+09:00",
+      "title": "TinyGo 0.45.0",
+      "summary": "This is our biggest release so far, with more than 560 commits to our main repo since 0.44.0. Important: TinyGo now requ",
+      "content_at": "2026-12-02T21:30:53.197034+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Code-driven AI illustrations are more useful than images from image models",
+      "en_text": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative “design” than their predecessors. …",
+      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-02T21:30:53.197034+09:00",
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "summary": "An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual ",
+      "content_at": "2026-12-02T21:30:53.197034+09:00",
+      "pending": true
     }
   ],
-  "updated_at": "2026-12-02T13:30:43.879195+09:00"
+  "updated_at": "2026-12-02T21:30:53.197034+09:00"
 }
