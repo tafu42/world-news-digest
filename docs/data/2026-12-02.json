@@ -74,7 +74,51 @@
       "summary": "30日間のコーディングエージェントの利用において、5分から30分の休止が発生した際、Claudeは請求額の15.2%を損失したのに対し、GPTの損失は0.8%であった。",
       "impact": "特定のAIモデルにおいてプロンプトキャッシュの保持時間がコスト効率に大きな影響を与えることが示された。開発者はAIサービスを選択する際、作業パターンに応じたキャッシュ仕様を考慮する必要があると考えられる。",
       "content_at": "2026-12-02T06:30:44.861636+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-02T13:30:43.879195+09:00",
+      "title": "AIの脆弱性報道における過度な不安煽りへの提言",
+      "summary": "AIが高度な脆弱性を発見する能力がある一方で、個別の発見を過剰に宣伝する風潮に著者は疑問を呈している。こうしたメディア戦略は、抑制を欠き虚栄心に基づいていると指摘した。",
+      "impact": "セキュリティ情報の伝え方や過度な懸念の拡散に対する再考を促す可能性がある。",
+      "content_at": "2026-12-02T13:30:43.879195+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/0bd4ebeab030beb9deab3a3c4797860c05eb129ff039ea378f23c14e1eaa0a45/Vinay-Umrethe/heretic",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-02T13:30:43.879195+09:00",
+      "title": "公式Hereticコミュニティによるリポジトリ運用開始",
+      "summary": "言語モデルをトレーニングなしで修正するプロジェクト「heretic」が、公式コミュニティによって運営されることになった。検閲の削除や無駄な生成の抑制といった機能を提供する。",
+      "impact": "AIモデルのカスタマイズが容易になり、特定の制限を解除する動きが加速する可能性がある。",
+      "content_at": "2026-12-02T13:30:43.879195+09:00"
+    },
+    {
+      "image": "https://openmono.com/og/en.png?v=3ad14120",
+      "url": "https://openmono.com/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-02T13:30:43.879195+09:00",
+      "title": "オープンソースの等幅フォント「OpenMono」の概要",
+      "summary": "OpenMonoは、9つの太さと5つの幅を備えた全90スタイルからなる無料のオープンソース等幅フォントである。55種類のコード用合字や、ターミナル向けのバリエーションも提供されている。",
+      "impact": "開発環境におけるフォントの選択肢が増え、コーディング作業の利便性が向上するとみられる。",
+      "content_at": "2026-12-02T13:30:43.879195+09:00"
+    },
+    {
+      "image": "https://www.quantamagazine.org/wp-content/uploads/2026/11/Qualia_PlatonicSpaces-crInbarKranz-Social.webp",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-02T13:30:43.879195+09:00",
+      "title": "マイケル・レヴィン氏が提唱する「プラトニック空間仮説」",
+      "summary": "生物学者であるマイケル・レヴィン氏が、新たな生命体やエージェントシステムにおける創発的行動を説明するための「プラトニック空間仮説」を提唱した。",
+      "impact": "生命現象やAIなどのエージェントシステムにおける複雑な行動原理を理解するための新たな理論枠組みとして、研究分野に影響を与える可能性がある。",
+      "content_at": "2026-12-02T13:30:43.879195+09:00"
     }
   ],
-  "updated_at": "2026-12-02T06:30:44.861636+09:00"
+  "updated_at": "2026-12-02T13:30:43.879195+09:00"
 }
