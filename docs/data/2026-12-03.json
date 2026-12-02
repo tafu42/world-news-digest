@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-03",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "category": "海外IT",
+      "time": "06:36",
+      "collected_at": "2026-12-03T06:36:31.954603+09:00",
+      "title": "NSAが耐量子計算機暗号への即時移行を推奨",
+      "summary": "米国家安全保障局（NSA）は、耐量子計算機暗号への速やかな移行を推奨した。これは量子技術の進化に伴うセキュリティリスクへの対策である。",
+      "impact": "企業や政府機関は、既存の暗号化方式の見直しを迫られる可能性がある。将来的には、より高度なセキュリティ基準への統一が進むと考えられる。",
+      "content_at": "2026-12-03T06:36:31.954603+09:00"
+    },
+    {
+      "image": "https://substackcdn.com/image/fetch/$s_!QObo!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F73eed74a-d142-4e76-aba6-a043d1a7f37d_3072x2007.avif",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "category": "海外IT",
+      "time": "06:36",
+      "collected_at": "2026-12-03T06:36:31.954603+09:00",
+      "title": "AnthropicとOpenAIに対する秘密モデル公開の要求",
+      "summary": "AnthropicとOpenAIに対し、秘密の内部モデルを公開するよう求める声が上がった。透明性とAIの安全な整合性の確保が目的である。",
+      "impact": "AI開発企業への透明性向上を求める世論が強まる可能性がある。業界全体の開発手法や公開基準に変化が生じるかもしれない。",
+      "content_at": "2026-12-03T06:36:31.954603+09:00"
+    },
+    {
+      "image": "https://assets.buttondown.email/images/9de91808-1162-407e-a3c4-4f5c21180e7d.jpeg?w=960&amp;fit=max",
+      "url": "https://words.filippo.io/nsa-advisory/",
+      "category": "海外IT",
+      "time": "06:36",
+      "collected_at": "2026-12-03T06:36:31.954603+09:00",
+      "title": "NSAの勧告をどう解釈すべきか",
+      "summary": "NSAが発表した暗号に関する勧告について、その内容と意味を論じている。技術的なセキュリティ対策の重要性を示唆するものである。",
+      "impact": "IT業界やセキュリティ担当者が今後の暗号化戦略を策定する際の判断材料となる可能性がある。組織のセキュリティリスク管理の基準に影響するだろう。",
+      "content_at": "2026-12-03T06:36:31.954603+09:00"
+    },
+    {
+      "image": "https://www.apple.com/ac/structured-data/images/open_graph_logo.png?202610011401",
+      "url": "https://www.apple.com",
+      "category": "海外IT",
+      "time": "06:36",
+      "collected_at": "2026-12-03T06:36:31.954603+09:00",
+      "title": "Appleがホームページでウォーレン・バフェット氏を追悼",
+      "summary": "Appleは自社のホームページにて、ウォーレン・バフェット氏に対する敬意を表した。Apple製品やサービスを紹介するウェブサイト上での掲載となった。",
+      "impact": "世界的な経済界の著名人に対する企業からの弔意として、多くの利用者の関心を集める可能性がある。社会的な注目度は高いといえる。",
+      "content_at": "2026-12-03T06:36:31.954603+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://8e9f.github.io/amber_eye/",
+      "category": "海外IT",
+      "time": "06:36",
+      "collected_at": "2026-12-03T06:36:31.954603+09:00",
+      "title": "Slay the Spireのエンジン「Amber Eye」がトップレベルのプレイに到達",
+      "summary": "Slay the SpireのエンジンであるAmber Eyeが、トップレベルのプレイ水準に達している。",
+      "impact": "このエンジンがトップレベルの性能を持つことで、ゲーム攻略の精度が向上したり、分析ツールとして活用されたりする可能性がある。",
+      "content_at": "2026-12-03T06:36:31.954603+09:00"
+    },
+    {
+      "image": "https://codeberg.org/ziglang/zig/pulls/37793/summary-card",
+      "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+      "category": "海外IT",
+      "time": "06:36",
+      "collected_at": "2026-12-03T06:36:31.954603+09:00",
+      "title": "Zig言語の浮動小数点数パーサーおよびフォーマッターが改善",
+      "summary": "Zig言語において、特定の研究論文で解説された浮動小数点数アルゴリズムが実装された。詳細な実装の経緯や測定結果は公開されている。",
+      "impact": "数値演算の精度やパフォーマンスが向上する可能性がある。開発者はより信頼性の高い浮動小数点数の処理が可能になるとみられる。",
+      "content_at": "2026-12-03T06:36:31.954603+09:00"
+    }
+  ],
+  "updated_at": "2026-12-03T06:36:31.954603+09:00"
+}
