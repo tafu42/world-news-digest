@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-04",
+  "articles": [
+    {
+      "image": "https://openeurollm.eu/opengraph-image.jpg",
+      "url": "https://openeurollm.eu/blog/prelude-announcement",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-04T06:30:49.763981+09:00",
+      "title": "OpenEuroLLMコンソーシアムが初の公式モデル「Prelude 9B」を発表",
+      "summary": "OpenEuroLLMコンソーシアムが、初の公式モデルとなる「Prelude 9B」を発表した。本モデルの公開により、欧州発のAI開発が推進される可能性がある。",
+      "impact": "オープンなAIモデルの選択肢が広がることで、欧州のAI研究や技術開発が活性化すると考えられる。",
+      "content_at": "2026-12-04T06:30:49.763981+09:00"
+    },
+    {
+      "image": "https://nixos.org/blog/announcements/2026/nixos-2611/index.webp",
+      "url": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-04T06:30:49.763981+09:00",
+      "title": "NixOS 26.11の概要",
+      "summary": "Nixはパッケージ管理とシステム構成に独自のアプローチを採用するツールである。NixOS 26.11を通じて、再現可能で宣言的、かつ信頼性の高いシステムの構築方法が提供される。",
+      "impact": "インフラ管理の自動化や環境構築の標準化が進むことで、システム運用の効率性や信頼性が向上する可能性がある。",
+      "content_at": "2026-12-04T06:30:49.763981+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-04T06:30:49.763981+09:00",
+      "title": "オープンウェイトモデルはどの程度遅れているのか",
+      "summary": "オープンウェイトモデルの現状の進捗度や、他のモデルとの比較に関する問いが投げかけられている。",
+      "impact": "AIモデルのオープン化に関する議論が深まることで、今後の開発の方向性や技術的な評価基準に影響を与える可能性がある。",
+      "content_at": "2026-12-04T06:30:49.763981+09:00"
+    },
+    {
+      "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-04T06:30:49.763981+09:00",
+      "title": "Rexの一般公開",
+      "summary": "Rexがすべてのユーザーに向けて利用可能になった。",
+      "impact": "利用者が拡大することで、当該サービスの普及やフィードバックを通じた機能改善が進む可能性がある。",
+      "content_at": "2026-12-04T06:30:49.763981+09:00"
+    },
+    {
+      "image": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-04T06:30:49.763981+09:00",
+      "title": "Tailscale v1.106が耐量子鍵交換に対応",
+      "summary": "Tailscale v1.106は、将来の量子コンピューターによる解読を防ぐため、耐量子鍵交換アルゴリズムを追加した。これは「今収集して後で解読する」攻撃への対策である。",
+      "impact": "将来的な暗号解読のリスクを低減する可能性がある。暗号通信の長期的な安全性に対する関心が高まるとみられる。",
+      "content_at": "2026-12-04T06:30:49.763981+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/3e48a24411504ff66018734b3d8aad4ddf0adfab410ecc4a4e0c9eba736caf7d/pihedy/laravel-cobol",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-04T06:30:49.763981+09:00",
+      "title": "Laravel for COBOLの開発プロジェクト",
+      "summary": "GitHub上で「Laravel for COBOL」の開発プロジェクトが公開された。貢献者はアカウントを作成することで開発に参加できる。",
+      "impact": "レガシーなCOBOL環境とモダンなPHPフレームワークであるLaravelを連携させる試みとして注目される可能性がある。",
+      "content_at": "2026-12-04T06:30:49.763981+09:00"
+    }
+  ],
+  "updated_at": "2026-12-04T06:30:49.763981+09:00"
+}
