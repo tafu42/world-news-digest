@@ -110,7 +110,40 @@
       "summary": "eBPFに触発された安全で拡張性の高いエージェントハーネス「ext」が導入された。エージェントが自己の実行ポリシーを記述し、読み込み前に検証器がルール適合を確認する仕組みである。",
       "impact": "自律型エージェントの実行環境において、セキュリティと信頼性を向上させる新しい手法として注目される可能性がある。",
       "content_at": "2026-12-03T13:30:54.071110+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://ai-killchain.airwars.org",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-03T21:30:57.236554+09:00",
+      "title": "AIキルチェーンの解剖",
+      "summary": "「AIキルチェーンの解剖」というタイトルの記事である。",
+      "impact": "AIシステムにおける攻撃手法や脆弱性の構造が明確化されることで、AIセキュリティ対策の指針となる可能性がある。",
+      "content_at": "2026-12-03T21:30:57.236554+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/7a956f498fc8a155b0fc5b0983e301bb4744ab759c25c9e1605fd59c5862fc8c/welcome-to-the-sunny-side/misa77",
+      "url": "https://github.com/welcome-to-the-sunny-side/misa77/tree/main",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-03T21:30:57.236554+09:00",
+      "title": "圧縮ライブラリ「misa77」の公開",
+      "summary": "「misa77」は、復号スループットを優先した圧縮ライブラリである。LZ4やzstdよりも高い圧縮率と高速な解凍速度を実現している。",
+      "impact": "データ処理速度が重要なシステムにおいて、計算リソースの削減や転送の効率化が進む可能性がある。",
+      "content_at": "2026-12-03T21:30:57.236554+09:00"
+    },
+    {
+      "image": "https://data.yappman.com/assets/og.png",
+      "url": "https://data.yappman.com/shelf-price-index/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-03T21:30:57.236554+09:00",
+      "title": "英国スーパーマーケットの週間価格指数データの提供",
+      "summary": "テスコとセインズベリーのオンライン店頭価格をまとめた週間価格指数が公開された。CC BY 4.0ライセンスのCSV形式で提供されている。",
+      "impact": "英国の物価動向やインフレ率を分析するための統計データとして活用される可能性がある。",
+      "content_at": "2026-12-03T21:30:57.236554+09:00"
     }
   ],
-  "updated_at": "2026-12-03T13:30:54.071110+09:00"
+  "updated_at": "2026-12-03T21:30:57.236554+09:00"
 }
