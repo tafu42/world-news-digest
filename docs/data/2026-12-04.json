@@ -66,7 +66,51 @@
       "summary": "GitHub上で「Laravel for COBOL」の開発プロジェクトが公開された。貢献者はアカウントを作成することで開発に参加できる。",
       "impact": "レガシーなCOBOL環境とモダンなPHPフレームワークであるLaravelを連携させる試みとして注目される可能性がある。",
       "content_at": "2026-12-04T06:30:49.763981+09:00"
+    },
+    {
+      "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-04T13:30:46.212529+09:00",
+      "title": "大手テック企業を退職しAI開発へ転身した経験",
+      "summary": "大手テック企業を退職し、AI開発に取り組んだ著者の学びについて語られている。",
+      "impact": "個人のエンジニアがAI開発に注力する動きは、今後のソフトウェア開発のあり方に影響を与える可能性がある。",
+      "content_at": "2026-12-04T13:30:46.212529+09:00"
+    },
+    {
+      "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-04T13:30:46.212529+09:00",
+      "title": "画像・テキスト入力対応のAIモデル「Qwen4-35B-A3B」公開",
+      "summary": "570億のパラメータを持つ画像およびテキスト入力対応のAIモデルが公開された。Hugging Face上でダウンロードやモデルの試行が可能である。",
+      "impact": "マルチモーダルAIの選択肢が増えることで、開発者が新たなアプリケーションを構築しやすくなると考えられる。",
+      "content_at": "2026-12-04T13:30:46.212529+09:00"
+    },
+    {
+      "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-04T13:30:46.212529+09:00",
+      "title": "7480億パラメータのモデルがRTX 4090単体で動作",
+      "summary": "7480億パラメータのDeepSeek-v4.1-Flashが、24GBのRTX 4090を搭載した単一マシン上でAxel Engineを用いて実行された。動作の様子は動画で公開されている。",
+      "impact": "大規模なモデルを家庭用に近いGPU環境で実行できる技術は、AIの導入コストを大幅に引き下げる可能性がある。",
+      "content_at": "2026-12-04T13:30:46.212529+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/890a644b8b2ac66f28014567bb7bee90729d667631eab4156a1215d473dc0f31/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-04T13:30:46.212529+09:00",
+      "title": "Memtest86+ v9.10でマルチソケットサーバーのNUMAサポート追加",
+      "summary": "Memtest86+の最新版で、マルチソケットやマルチノードサーバーにおけるNUMAサポートが追加され、最大2倍の高速化が実現した。また、古いCPUのメモリコントローラー情報への対応も強化されている。",
+      "impact": "サーバー環境におけるメモリ診断が効率化されることで、大規模システムの安定性向上に寄与するとみられる。",
+      "content_at": "2026-12-04T13:30:46.212529+09:00"
     }
   ],
-  "updated_at": "2026-12-04T06:30:49.763981+09:00"
+  "updated_at": "2026-12-04T13:30:46.212529+09:00"
 }
