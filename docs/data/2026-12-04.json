@@ -110,7 +110,51 @@
       "summary": "Memtest86+の最新版で、マルチソケットやマルチノードサーバーにおけるNUMAサポートが追加され、最大2倍の高速化が実現した。また、古いCPUのメモリコントローラー情報への対応も強化されている。",
       "impact": "サーバー環境におけるメモリ診断が効率化されることで、大規模システムの安定性向上に寄与するとみられる。",
       "content_at": "2026-12-04T13:30:46.212529+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-04T21:30:46.150206+09:00",
+      "title": "eMudhraの秘密鍵d=4を特定しかけた手法について",
+      "summary": "eMudhraのd=4の秘密鍵を特定しようとした経緯についての記録である。",
+      "impact": "暗号技術やセキュリティ脆弱性に関する知見が共有されることで、同様の暗号実装に対するセキュリティ強化の検討に役立つ可能性がある。",
+      "content_at": "2026-12-04T21:30:46.150206+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-04T21:30:46.150206+09:00",
+      "title": "スレッドを持たないOS：アクターモデルの採用",
+      "summary": "Rustを用いて開発中のOS「DbgOS」において、従来のスレッドモデルを用いずアクターモデルを採用する設計思想について語られている。",
+      "impact": "このOS設計手法が注目されることで、将来的に並行処理を扱うOS開発において新しいアーキテクチャの選択肢が増える可能性がある。",
+      "content_at": "2026-12-04T21:30:46.150206+09:00"
+    },
+    {
+      "image": "https://blog.google/static/blogv2/images/google-1000x1000.png?version=pr20261202-2024",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-04T21:30:46.150206+09:00",
+      "title": "ChromeにおけるHTTPS接続の安全性強化",
+      "summary": "Google Chromeはウェブ全体における耐量子計算機暗号（PQC）の導入を長年推進しており、その移行ペースをさらに加速させている。",
+      "impact": "ウェブ通信の暗号化方式が強化されることで、将来的な量子コンピュータの脅威からHTTPS接続を保護し、インターネットの安全性を向上させるとみられる。",
+      "content_at": "2026-12-04T21:30:46.150206+09:00"
+    },
+    {
+      "image": "https://tornikeo.com/assets/img/og/avoiding-embarrassment.png",
+      "url": "https://tornikeo.com/avoiding-embarrassment/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-04T21:30:46.150206+09:00",
+      "title": "知的作業における価値の変容とコスト",
+      "summary": "知的作業は元来、恥を避けるための手段であったが、AIが知的能力の価値を大きく変えようとしている。",
+      "impact": "AIの普及により知的なアウトプットの評価基準が変わることで、労働市場における人材の価値やスキルの重要性が再定義される可能性がある。",
+      "content_at": "2026-12-04T21:30:46.150206+09:00"
     }
   ],
-  "updated_at": "2026-12-04T13:30:46.212529+09:00"
+  "updated_at": "2026-12-04T21:30:46.150206+09:00"
 }
