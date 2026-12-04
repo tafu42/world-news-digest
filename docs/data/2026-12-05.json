@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-05",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://an.dywa.ng/ecc.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-05T06:30:48.636202+09:00",
+      "title": "NSAが楕円曲線暗号に関する新たな脆弱性を発表",
+      "summary": "NSAは現在使用されている楕円曲線暗号のセキュリティに影響を与える新たな発見を発表した。この件は以前発表された量子攻撃とは別の問題である。",
+      "impact": "暗号技術の信頼性に影響を与える可能性があり、関連システムのセキュリティ見直しが求められる可能性がある。",
+      "content_at": "2026-12-05T06:30:48.636202+09:00"
+    },
+    {
+      "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250",
+      "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-05T06:30:48.636202+09:00",
+      "title": "Claudeが依然として古いジェイルブレイク攻撃に脆弱な状態",
+      "summary": "AI企業は、同社のチャットボットに存在する既存の脆弱性に関する報告に対して応答していないように見える。",
+      "impact": "AIモデルの安全性が適切に管理されていない懸念を強め、ユーザーの信頼を損なう可能性がある。",
+      "content_at": "2026-12-05T06:30:48.636202+09:00"
+    },
+    {
+      "image": "https://oaklandside.org/wp-content/uploads/2026/11/large-ToddPratum_Bookseller-2.jpg",
+      "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-05T06:30:48.636202+09:00",
+      "title": "オークランド男性の希少本コレクションがトラック事故で消失",
+      "summary": "立ち退きの危機にあった男性が所有するオカルト関連の希少本コレクションをLAの団体が購入したが、移送中のトラック事故ですべて失われた。",
+      "impact": "貴重な資料の消失により文化的な損失が生じ、元所有者の将来の計画が破綻する結果となった。",
+      "content_at": "2026-12-05T06:30:48.636202+09:00"
+    },
+    {
+      "image": "https://heresy.rachelshu.com/og.jpg",
+      "url": "https://blesswrong.com",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-05T06:30:48.636202+09:00",
+      "title": "三位一体論の異端を問う神学クイズ",
+      "summary": "装飾写本の形式で提供される神学およびキリスト論に関する知識を問うクイズである。",
+      "impact": "神学的な知識を深めるための教育的あるいは娯楽的な手段として機能すると考えられる。",
+      "content_at": "2026-12-05T06:30:48.636202+09:00"
+    },
+    {
+      "image": "https://cleanyour.tv/docs/og.png",
+      "url": "https://cleanyour.tv",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-05T06:30:48.636202+09:00",
+      "title": "Android TV/Google TVの広告や不要なアプリを削除するツール「CleanYourTV」",
+      "summary": "CleanYourTVは、Wi-Fi経由でAndroid TVやGoogle TVの広告や不要なアプリを削除し、Apple TV風のホーム画面に変更できるツールである。root化は不要であり、設定は元に戻すことが可能である。",
+      "impact": "広告に邪魔されずシンプルな操作画面を好むユーザーの利便性が向上する可能性がある。一方で、公式の広告収益モデルに影響を与える可能性がある。",
+      "content_at": "2026-12-05T06:30:48.636202+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-05T06:30:48.636202+09:00",
+      "title": "Thunderbird Technologies Corporationへの社名変更について",
+      "summary": "Thunderbirdは、次の展開として「Thunderbird Technologies Corporation」へ社名を変更することを発表した。",
+      "impact": "今後の事業戦略や企業としての体制が変化する可能性があるが、現時点で具体的な事業内容の詳細は明らかではない。",
+      "content_at": "2026-12-05T06:30:48.636202+09:00"
+    }
+  ],
+  "updated_at": "2026-12-05T06:30:48.636202+09:00"
+}
