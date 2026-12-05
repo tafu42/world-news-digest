@@ -121,7 +121,62 @@
       "summary": "OpenAIが発表した行列演算に関する論文が、計算機科学におけるより困難な課題を解決した。",
       "impact": "この成果は、計算機科学における効率的な計算アルゴリズムの発展に寄与する可能性がある。",
       "content_at": "2026-12-05T13:30:43.129112+09:00"
+    },
+    {
+      "image": "https://tornikeo.com/assets/media/your-attention-costs-100k/share-card.png",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-05T21:30:46.867275+09:00",
+      "title": "AIスタートアップによるXでの拡散工作の実態",
+      "summary": "AIスタートアップがDoomers AIなどの代理店を利用し、Xで話題作りを行う仕組みが報じられた。実際の価格設定や投稿のスクリーンショットとともに手法が公開されている。",
+      "impact": "SNS上のマーケティングに対する透明性が問われる可能性があるほか、AI系サービスの宣伝手法が消費者に冷静に判断されるきっかけになる可能性がある。",
+      "content_at": "2026-12-05T21:30:46.867275+09:00"
+    },
+    {
+      "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-05T21:30:46.867275+09:00",
+      "title": "Google Play Integrity APIへの完全移行で非公式OSが排除される",
+      "summary": "Googleは2022年にSafetyNet Attestation APIの廃止とPlay Integrity APIへの置き換えを発表し、2025年1月に旧APIを完全に停止した。これにより、非公式のオペレーティングシステムが締め出される状況となっている。",
+      "impact": "特定のOSを利用するユーザーにとってアプリの利用制限が生じるほか、Androidのオープンなエコシステムに影響を与える可能性がある。",
+      "content_at": "2026-12-05T21:30:46.867275+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-05T21:30:46.867275+09:00",
+      "title": "カリフォルニア州が企業に有人サポートの提供を義務付けへ",
+      "summary": "カリフォルニア州において、顧客に対して人間のオペレーターによるサポートを提供することが企業に義務付けられる見通しとなった。",
+      "impact": "顧客対応の品質向上が期待される一方、企業側には人件費の増加などの負担増が生じる可能性がある。",
+      "content_at": "2026-12-05T21:30:46.867275+09:00"
+    },
+    {
+      "image": "https://bspicesim.com/assets/img/og-home.png",
+      "url": "https://bspicesim.com/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-05T21:30:46.867275+09:00",
+      "title": "オープンソースのSPICE回路シミュレータ「BetterSPICE」",
+      "summary": "BetterSPICEは、Windows、Mac、Linuxおよびブラウザ上で動作するオープンソースのSPICE回路シミュレータである。描画と同時に計算が可能で、ngspiceとの高い互換性を有している。",
+      "impact": "エンジニアや学生にとって、回路シミュレーションの利便性が向上し、開発効率が高まると考えられる。",
+      "content_at": "2026-12-05T21:30:46.867275+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-05T21:30:46.867275+09:00",
+      "title": "中古の5Gルーターに他人のログイン情報が残存",
+      "summary": "フリマサイトで購入した中古のTelstra 5G Modem 2に、他人のログイン情報が残った状態で届いた。また、Tailscaleのバックドアが含まれていた。",
+      "impact": "中古ネットワーク機器のセキュリティリスクが浮き彫りになっており、同様の機器を使用する際に初期化や設定確認が不可欠となる可能性がある。",
+      "content_at": "2026-12-05T21:30:46.867275+09:00"
     }
   ],
-  "updated_at": "2026-12-05T13:30:43.129112+09:00"
+  "updated_at": "2026-12-05T21:30:46.867275+09:00"
 }
