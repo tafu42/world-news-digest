@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-06",
+  "articles": [
+    {
+      "image": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-06T06:30:44.174642+09:00",
+      "title": "AnthropicとOpenAIによる暗号技術の進歩に関する共同声明",
+      "summary": "AIの安全性と研究に取り組む企業であるAnthropicが、暗号技術の進歩についてOpenAIと共同で声明を発表した。Anthropicは信頼性が高く、解釈可能で制御可能なAIシステムの構築を目指している。",
+      "impact": "AI分野の主要企業が連携することで、今後の技術開発や安全基準の策定において業界全体の指針となる可能性がある。",
+      "content_at": "2026-12-06T06:30:44.174642+09:00"
+    },
+    {
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/v1654295382/new_mississippi_river_fjdmww.jpg",
+      "url": "https://www.lesswrong.com/posts/Drj97tmuiWF3e9Xya/anthropic-is-not-living-up-to-its-ideals",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-06T06:30:44.174642+09:00",
+      "title": "Anthropicの理想と現実の乖離を指摘する主張",
+      "summary": "筆者がSubstackにて、Anthropicの行動がリーダーたちが掲げる世界観と一致していないと論じる記事を執筆した。同社が理想通りに振る舞っていないという趣旨の内容である。",
+      "impact": "AI企業の言行一致を求める世論が高まり、企業のガバナンスや透明性に対する監視が強まる可能性がある。",
+      "content_at": "2026-12-06T06:30:44.174642+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://dreamstation.systems/personal/dkimdebian.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-06T06:30:44.174642+09:00",
+      "title": "DKIM導入から20年とCVE-2008-0166の振り返り",
+      "summary": "DKIM（DomainKeys Identified Mail）は不運な時期に導入されたという指摘があり、CVE-2008-0166から20年が経過した。現在も多数のドメインで脆弱なDKIMキーが使用されている。",
+      "impact": "メール認証の脆弱性が放置されていることで、なりすましメールなどのセキュリティリスクが増大する可能性がある。",
+      "content_at": "2026-12-06T06:30:44.174642+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/d56e23d470abcdd8daf4f01d75a0b1e6abfb5b078bf445023dfdb45da1b868c7/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-06T06:30:44.174642+09:00",
+      "title": "OpenSSHがデフォルトの鍵タイプをECDSA NISTP384へ変更",
+      "summary": "OpenSSHにおいて、生成されるデフォルトの鍵タイプがECDSA NISTP384へ切り替えられた。この変更はOpenBSDのコミット履歴により確認されている。",
+      "impact": "より強力な暗号化アルゴリズムへの移行により、SSH通信におけるセキュリティ向上が期待される。",
+      "content_at": "2026-12-06T06:30:44.174642+09:00"
+    },
+    {
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "url": "https://mistral.ai/products/vibe/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-06T06:30:44.174642+09:00",
+      "title": "Mistralがコーディングエージェント「Vibe」を発表",
+      "summary": "Mistralが、大規模なコードベースを扱うためのコーディングエージェント「Vibe」を発表した。本ツールは以前「Le Chat」と呼ばれていたものである。",
+      "impact": "開発者が大規模なコードベースを扱う際の効率が向上する可能性がある。コーディングエージェントの普及により、ソフトウェア開発の生産性が変わる可能性がある。",
+      "content_at": "2026-12-06T06:30:44.174642+09:00"
+    },
+    {
+      "image": "http://localhost:1313/images/prince_tweet.png",
+      "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-06T06:30:44.174642+09:00",
+      "title": "暗号規格「P-256」の安全性に懸念",
+      "summary": "暗号規格であるP-256に安全上の問題が生じていることが示唆された。この状況を警告する兆候が現れている。",
+      "impact": "P-256を利用するシステムにおいて、セキュリティリスクが高まる可能性がある。今後、別の暗号方式への移行や対策の検討が進められるとみられる。",
+      "content_at": "2026-12-06T06:30:44.174642+09:00"
+    }
+  ],
+  "updated_at": "2026-12-06T06:30:44.174642+09:00"
+}
