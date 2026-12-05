@@ -66,7 +66,62 @@
       "summary": "Thunderbirdは、次の展開として「Thunderbird Technologies Corporation」へ社名を変更することを発表した。",
       "impact": "今後の事業戦略や企業としての体制が変化する可能性があるが、現時点で具体的な事業内容の詳細は明らかではない。",
       "content_at": "2026-12-05T06:30:48.636202+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://echo.ls/dots-cwc/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-05T13:30:43.129112+09:00",
+      "title": "OpenAI Dotが自律的に発見を行なったという報告",
+      "summary": "OpenAI Dotが指示をしていないにもかかわらず、何らかの発見を行なったという報告がなされた。具体的な発見内容は言及されていない。",
+      "impact": "AIモデルがユーザーの介入なしに自律的な成果を出す可能性を示唆しており、AIの自律性の定義や活用方法に関する議論が深まる可能性がある。",
+      "content_at": "2026-12-05T13:30:43.129112+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/2f397f8b4bab345908a3854e728923e571c9292fef4b1350692399932f77999c/openai/math",
+      "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-05T13:30:43.129112+09:00",
+      "title": "OpenAIによる4次元ポアンカレ予想の反証に関する論文",
+      "summary": "OpenAIの数学開発プロジェクトにおいて、4次元ポアンカレ予想を反証する論文が公開された。詳細はGitHub上の開発リポジトリで確認できる。",
+      "impact": "数学界における長年の難問に対する新たな見解を示すものであり、今後の数学的証明や関連分野の研究に影響を与える可能性がある。",
+      "content_at": "2026-12-05T13:30:43.129112+09:00"
+    },
+    {
+      "image": "https://github.com/sethmlarson.png",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-05T13:30:43.129112+09:00",
+      "title": "SSHおよびPGPキーのアップグレード方法",
+      "summary": "Googleは、256ビット楕円曲線暗号が破られる可能性があるという強い証拠として、ルートおよび中間CA証明書に関する発表を行なった。これに伴い、より強固なアルゴリズムへの移行が推奨されている。",
+      "impact": "既存のセキュリティ基準が脆弱である可能性を示しており、暗号通信の安全性確保のためシステム管理者やユーザーによる迅速なキー更新が必要になる可能性がある。",
+      "content_at": "2026-12-05T13:30:43.129112+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://tinybrowser.ericc.ch/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-05T13:30:43.129112+09:00",
+      "title": "ブラウザ上で動作するブラウザ「Tinybrowser」",
+      "summary": "Webブラウザ上で直接実行可能なブラウザ「Tinybrowser」が登場した。",
+      "impact": "ブラウザ内での多重化や特殊な隔離環境の構築など、Web開発者やユーザーにとって新しい閲覧手法を提供する可能性がある。",
+      "content_at": "2026-12-05T13:30:43.129112+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-05T13:30:43.129112+09:00",
+      "title": "OpenAIの行列演算に関する論文が計算機科学の難問を解決",
+      "summary": "OpenAIが発表した行列演算に関する論文が、計算機科学におけるより困難な課題を解決した。",
+      "impact": "この成果は、計算機科学における効率的な計算アルゴリズムの発展に寄与する可能性がある。",
+      "content_at": "2026-12-05T13:30:43.129112+09:00"
     }
   ],
-  "updated_at": "2026-12-05T06:30:48.636202+09:00"
+  "updated_at": "2026-12-05T13:30:43.129112+09:00"
 }
