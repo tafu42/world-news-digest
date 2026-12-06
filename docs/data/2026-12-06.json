@@ -121,7 +121,62 @@
       "summary": "欧州宇宙機関の観測衛星ガイアが、11年間にわたる観測データの半分を公開した。このデータには、数千個の太陽系外惑星の候補や、これまでで最も多くの休眠状態のブラックホールが含まれている。",
       "impact": "宇宙の構造や進化に関する理解が飛躍的に深まるとみられる。今回のデータ公開により、銀河系内の天体に関する新たな研究が加速する可能性がある。",
       "content_at": "2026-12-06T13:30:46.910556+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-06T21:30:48.701541+09:00",
+      "title": "OpenSSHが複合シグネチャ「ML-DSA 87 / ECDSA p384」のサポートを追加",
+      "summary": "OpenSSHがドラフトに基づいた新しい署名方式「ssh-mldsa87-p384」およびその証明書タイプに対応した。現時点ではデフォルトで有効にはなっていない。",
+      "impact": "将来的にSSH接続におけるセキュリティが強化される可能性がある。",
+      "content_at": "2026-12-06T21:30:48.701541+09:00"
+    },
+    {
+      "image": "https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-06T21:30:48.701541+09:00",
+      "title": "Intelが複数のCPUにおけるハイパースレッディングの脆弱性を確認",
+      "summary": "Intelは、Alder Lake、Raptor Lake、Meteor Lakeを含む複数の世代のCoreプロセッサにおいて、ハイパースレッディングに関する脆弱性が存在することを公式に文書化した。",
+      "impact": "対象となるCPUユーザーは、セキュリティ修正プログラムの適用や、メーカーからのアップデート情報に注意を払う必要があると考えられる。",
+      "content_at": "2026-12-06T21:30:48.701541+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-06T21:30:48.701541+09:00",
+      "title": "MAI Transcribe 2.5：音声認識の新たなフロンティア",
+      "summary": "音声認識ツール「MAI Transcribe」のバージョン2.5がリリースされた。",
+      "impact": "音声認識技術の精度や利便性が向上し、関連する業務の効率化が進む可能性がある。",
+      "content_at": "2026-12-06T21:30:48.701541+09:00"
+    },
+    {
+      "image": "https://00f.net/favicon.ico",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-06T21:30:48.701541+09:00",
+      "title": "Minisign 2がリリース",
+      "summary": "2015年の最初のバージョン公開から約12年を経て、Minisign 2がリリースされた。",
+      "impact": "ファイルの署名と検証を行うツールとして、新しいバージョンによる機能改善やセキュリティ強化が利用可能になったと考えられる。",
+      "content_at": "2026-12-06T21:30:48.701541+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.academia.edu/182065274/The_Sema_of_Alexandria_Archaeological_Architectural_and_Topographical_Evidence_for_the_Monumental_Mausoleum_at_the_Shallalat_Gardens",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-06T21:30:48.701541+09:00",
+      "title": "アレクサンドロス大王の墓に関する証拠がアレクサンドリアのシャララート庭園で発見される",
+      "summary": "アレクサンドリアのシャララート庭園にて、アレクサンドロス大王の墓を示す証拠が発見された。この場所が実際の墓所である可能性が示唆されている。",
+      "impact": "この発見が事実であれば、考古学および歴史学において極めて重要な知見となり、アレクサンドリアへの観光客増加や学術的議論が活発化する可能性がある。",
+      "content_at": "2026-12-06T21:30:48.701541+09:00"
     }
   ],
-  "updated_at": "2026-12-06T13:30:46.910556+09:00"
+  "updated_at": "2026-12-06T21:30:48.701541+09:00"
 }
