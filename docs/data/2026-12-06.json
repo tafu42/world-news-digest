@@ -66,7 +66,62 @@
       "summary": "暗号規格であるP-256に安全上の問題が生じていることが示唆された。この状況を警告する兆候が現れている。",
       "impact": "P-256を利用するシステムにおいて、セキュリティリスクが高まる可能性がある。今後、別の暗号方式への移行や対策の検討が進められるとみられる。",
       "content_at": "2026-12-06T06:30:44.174642+09:00"
+    },
+    {
+      "image": "https://owlsintowels.org/content/media/d7pEV7y.png",
+      "url": "https://owlsintowels.org/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-06T13:30:46.910556+09:00",
+      "title": "フクロウをタオルで包む理由",
+      "summary": "野生動物保護活動家は、フクロウの計測や治療、給餌の際に布で包むことがある。そうしなければ、フクロウが暴れてしまうためである。",
+      "impact": "野生動物の保護やケアにおける安全な取り扱い手法として、現場での定着が進む可能性がある。",
+      "content_at": "2026-12-06T13:30:46.910556+09:00"
+    },
+    {
+      "image": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory/opengraph-image",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-06T13:30:46.910556+09:00",
+      "title": "エージェントメモリにおける学習の教訓",
+      "summary": "AIエージェントが自身のイベントログを照会する手法は、主要なメモリベンチマークにおいて最先端の性能を達成した。この手法は知能の向上とともにスケールすることが示されている。",
+      "impact": "AIエージェントの記憶処理効率が向上し、より複雑な推論や自律的なタスク遂行を可能にする技術として普及する可能性がある。",
+      "content_at": "2026-12-06T13:30:46.910556+09:00"
+    },
+    {
+      "image": "https://viva.pressbooks.pub/app/uploads/sites/12/2021/07/OMT-cover-lower-res-1.png",
+      "url": "https://viva.pressbooks.pub/openmusictheory/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-06T13:30:46.910556+09:00",
+      "title": "オンライン音楽理論教材「Open Music Theory」",
+      "summary": "Open Music Theoryは、大学の音楽理論課程の主要な教科書およびワークブックとして提供される、オンラインで閲覧可能なオープン教材である。",
+      "impact": "音楽教育のリソースがオンライン上で無償公開されることで、音楽理論学習のアクセシビリティが向上すると考えられる。",
+      "content_at": "2026-12-06T13:30:46.910556+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/7f484e2b59c8c882eab335f973c83d3d9bfde288510435a4f3238f49a6f1b045/ActionRetro/nugget-linux",
+      "url": "https://github.com/ActionRetro/nugget-linux",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-06T13:30:46.910556+09:00",
+      "title": "4MBメモリのMacintosh PlusでLinux 7.3を稼働",
+      "summary": "フロッピーディスクから、4MBのメモリを搭載した標準仕様のMacintosh Plus上でメインラインLinuxが動作した。シェル、ネットワーク機能、およびデスクトップ環境が利用可能である。",
+      "impact": "レガシーハードウェアの活用可能性が再認識され、古いコンピューティング環境におけるソフトウェア移植の試みが活発化する可能性がある。",
+      "content_at": "2026-12-06T13:30:46.910556+09:00"
+    },
+    {
+      "image": "https://media.esa.int/global/public/common/image/2026/11/402784/image-thumb__402784__social_share/gaia-dr4-rgb-cartesian-2000x1000.5eca8c7c.jpg",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-06T13:30:46.910556+09:00",
+      "title": "欧州宇宙機関のガイア計画、天の川銀河を中心とした広大な宇宙地図を公開",
+      "summary": "欧州宇宙機関の観測衛星ガイアが、11年間にわたる観測データの半分を公開した。このデータには、数千個の太陽系外惑星の候補や、これまでで最も多くの休眠状態のブラックホールが含まれている。",
+      "impact": "宇宙の構造や進化に関する理解が飛躍的に深まるとみられる。今回のデータ公開により、銀河系内の天体に関する新たな研究が加速する可能性がある。",
+      "content_at": "2026-12-06T13:30:46.910556+09:00"
     }
   ],
-  "updated_at": "2026-12-06T06:30:44.174642+09:00"
+  "updated_at": "2026-12-06T13:30:46.910556+09:00"
 }
