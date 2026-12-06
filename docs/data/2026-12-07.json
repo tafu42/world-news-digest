@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-07",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-07T06:30:55.967538+09:00",
+      "title": "数学者のための信頼できるオープンソースAIモデルの構築",
+      "summary": "数学者の研究を支援するオープンソースモデルの信頼性を高める取り組み。",
+      "impact": "数学の研究効率が向上し、AIを活用した新しい発見が加速する可能性がある。",
+      "content_at": "2026-12-07T06:30:55.967538+09:00"
+    },
+    {
+      "image": "https://www.dogatekin.com/_app/immutable/assets/og-cover.BzMODwWE.jpg",
+      "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-07T06:30:55.967538+09:00",
+      "title": "チューリッヒの法律事務所の窓にある暗号の解読",
+      "summary": "チューリッヒにある法律事務所の窓に掲げられた暗号に関する話題。",
+      "impact": "この暗号がどのような意味を持つのか、解読を通じて地域コミュニティやインターネット上で関心が高まる可能性がある。",
+      "content_at": "2026-12-07T06:30:55.967538+09:00"
+    },
+    {
+      "image": "https://ecdlp.live/og-image.png?v=6",
+      "url": "https://ecdlp.live/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-07T06:30:55.967538+09:00",
+      "title": "楕円曲線暗号はどの程度の速さで解読可能か",
+      "summary": "素数やペアリングフレンドリーな楕円曲線が、ブラウザからTLS、ビットコイン、イーサリアムに至るまでどの程度の速度で解読できるかを追跡する取り組み。",
+      "impact": "暗号技術の脆弱性が可視化されることで、より安全な暗号プロトコルの選定やセキュリティ強化の重要性が再認識される可能性がある。",
+      "content_at": "2026-12-07T06:30:55.967538+09:00"
+    },
+    {
+      "image": "https://images.newrepublic.com/d41ccae9fea0709fc6212e65283773322e0c3189.jpeg?w=1200&amp;h=630&amp;crop=faces&amp;fit=crop&amp;fm=jpg",
+      "url": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-07T06:30:55.967538+09:00",
+      "title": "ハワード・ラトニック商務長官によるNVIDIA調査介入の疑い",
+      "summary": "ハワード・ラトニック商務長官が、NVIDIAのチップ密輸に関する複数の調査に介入したと報じられた。この介入を受け、部下らが連邦捜査局（FBI）に相談したとされる。",
+      "impact": "政府機関の公正性に対する信頼が揺らぎ、今後のNVIDIAを巡る貿易規制や法的調査の公正な遂行に影響を及ぼす可能性がある。",
+      "content_at": "2026-12-07T06:30:55.967538+09:00"
+    },
+    {
+      "image": "https://cdn.sanity.io/images/s4bbaney/production/d1d71bff82891b61a48d5b61fa62a2acbe4ce7a3-2000x800.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+      "url": "https://vectoral.com/blog/llm-honeypot-network",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-07T06:30:55.967538+09:00",
+      "title": "LLMハニーポットネットワークの運用から得られた知見",
+      "summary": "インターネット上に14台の偽LLMサーバーを設置し、4週間で11,312件のアドレスから受けた426,832件のリクエストを分析した。調査対象者がこれらのサーバーに対して実際にどのような操作を行っていたかを報告する。",
+      "impact": "LLMを標的とした攻撃手法の可視化が進むことで、より堅牢なセキュリティ対策や検知システムの開発に寄与する可能性がある。",
+      "content_at": "2026-12-07T06:30:55.967538+09:00"
+    },
+    {
+      "image": "https://natewooding.com/blog/img/how-i-randomly-started-caring-about-coconut-water-1.jpg",
+      "url": "https://natewooding.com/blog/how-i-randomly-started-caring-about-coconut-water.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-07T06:30:55.967538+09:00",
+      "title": "ココナッツウォーターへの目覚め",
+      "summary": "26歳にしてココナッツウォーターの味を好みだと認識した個人の体験談。嗜好が固定されがちな成人後に、新たな味覚を発見したことについて綴っている。",
+      "impact": "個人の食の嗜好に関するエッセイであり、社会全体への影響は特段ないとみられる。",
+      "content_at": "2026-12-07T06:30:55.967538+09:00"
+    }
+  ],
+  "updated_at": "2026-12-07T06:30:55.967538+09:00"
+}
