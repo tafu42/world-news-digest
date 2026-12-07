@@ -121,7 +121,64 @@
       "summary": "ハードウェア設計において特定のルールを破ることは、認証試験の不合格や製品の返品、顧客先でのバッテリー発火などのリスクを招く可能性がある。設計者はこれらのルールを遵守することが推奨される。",
       "impact": "製品設計時にこれらのルールを遵守することで、製品の安全性や品質が向上し、予期せぬ事故やリコールを防ぐことができるとみられる。",
       "content_at": "2026-12-07T13:30:54.732242+09:00"
+    },
+    {
+      "image": "https://www.teamviewer.com/poster.png",
+      "url": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-07T21:30:51.452190+09:00",
+      "title": "TeamViewerにおけるRCEエクスプロイトの報告",
+      "summary": "TeamViewerにRCE（リモートコード実行）のエクスプロイトが存在する。脆弱性が報告されている。",
+      "impact": "悪用された場合、遠隔操作でシステムを乗っ取られる恐れがある。ユーザーは早急なアップデートや対策の確認が必要になるとみられる。",
+      "content_at": "2026-12-07T21:30:51.452190+09:00"
+    },
+    {
+      "image": "https://www.jakobmaier.at/blob/media/esp32-lora/IMG_5834.webp",
+      "url": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-07T21:30:51.452190+09:00",
+      "title": "山小屋とオフグリッド環境を結ぶLoRa通信の構築",
+      "summary": "山小屋と親の家を結ぶオフグリッド環境のためにLoRaリンクを構築した。インターネット接続がない環境での通信手段である。",
+      "impact": "インターネット環境がない遠隔地や過酷な条件下でも、LoRa技術を用いることで通信インフラを自作できる可能性を示している。",
+      "content_at": "2026-12-07T21:30:51.452190+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-07T21:30:51.452190+09:00",
+      "title": "滑らかな4次元ポアンカレ予想が誤りである可能性",
+      "summary": "滑らかな4次元ポアンカレ予想が誤りであるとされている。数学界における主要な予想に関する報告である。",
+      "impact": "この予想の反証が確定すれば、位相幾何学や関連する数学分野の理論体系に大きな修正が迫られる可能性がある。",
+      "content_at": "2026-12-07T21:30:51.452190+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://wasmdroid.dev/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-07T21:30:51.452190+09:00",
+      "title": "WebAssemblyを用いたブラウザ上でのAndroid 17の実行",
+      "summary": "Linux上でコンパイルされたAndroid 17が、ブラウザのタブ内で実行された。WebAssemblyを活用している。",
+      "impact": "Webブラウザの実行環境が向上し、本来ネイティブ環境が必要なOSや高度なアプリケーションをブラウザ上で直接動作させることが可能になるとみられる。",
+      "content_at": "2026-12-07T21:30:51.452190+09:00"
+    },
+    {
+      "en_title": "So all software is free as in money now?",
+      "en_text": "A few weeks ago I was up late in my kitchen. I&#x27;ve always been a bad sleeper, starting from when I was 10 and would spend whole nights reading books and watching the clock slowly wind it way to when I had to get up and go to school.",
+      "image": "",
+      "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-07T21:30:51.452190+09:00",
+      "title": "So all software is free as in money now?",
+      "summary": "A few weeks ago I was up late in my kitchen. I&#x27;ve always been a bad sleeper, starting from when I was 10 and would ",
+      "content_at": "2026-12-07T21:30:51.452190+09:00",
+      "pending": true
     }
   ],
-  "updated_at": "2026-12-07T13:30:54.732242+09:00"
+  "updated_at": "2026-12-07T21:30:51.452190+09:00"
 }
