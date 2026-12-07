@@ -66,7 +66,62 @@
       "summary": "26歳にしてココナッツウォーターの味を好みだと認識した個人の体験談。嗜好が固定されがちな成人後に、新たな味覚を発見したことについて綴っている。",
       "impact": "個人の食の嗜好に関するエッセイであり、社会全体への影響は特段ないとみられる。",
       "content_at": "2026-12-07T06:30:55.967538+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-07T13:30:54.732242+09:00",
+      "title": "特異点解消に関する匿名のLean証明",
+      "summary": "特異点の解消に関する証明がLeanを用いて匿名で公開された。",
+      "impact": "数学の難問に対する形式検証が進むことで、証明の信頼性が向上する可能性がある。",
+      "content_at": "2026-12-07T13:30:54.732242+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://chetaslua.github.io/pelican-ride/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-07T13:30:54.732242+09:00",
+      "title": "Pelican Ride：単一の<pre>タグで描画される3D ASCIIの自転車に乗ったペリカン",
+      "summary": "単一の<pre>タグを使用して、自転車に乗った3DのペリカンをASCIIアートで表現した作品が公開された。",
+      "impact": "ブラウザ上のテキストベースの描画技術における創造的な試みの一例といえる。",
+      "content_at": "2026-12-07T13:30:54.732242+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.cnas.org/publications/reports/sovereign-agents",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-07T13:30:54.732242+09:00",
+      "title": "ソブリン・エージェント：制御不能に至る道筋",
+      "summary": "自律的なエージェントが制御不能な状態へと至る経路についての議論が示された。",
+      "impact": "AIエージェントの自律化に伴うリスク管理や制御手法の検討において、重要な論点となる可能性がある。",
+      "content_at": "2026-12-07T13:30:54.732242+09:00"
+    },
+    {
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_fill,ar_1.91,g_auto,w_1200,q_auto,f_jpg/SocialPreview/us8svn52bvebflcsfy5f",
+      "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-07T13:30:54.732242+09:00",
+      "title": "LessWrongコーパスを使用してパングラム賞金獲得に挑戦し、715ドルを費やした結果",
+      "summary": "筆者がLessWrongのコーパスを活用してパングラムの賞金獲得に挑んだが、失敗に終わった。この挑戦には715ドルの費用が投じられた。",
+      "impact": "特定のデータセットを用いたパングラム生成の難易度を示す事例と考えられる。",
+      "content_at": "2026-12-07T13:30:54.732242+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-07T13:30:54.732242+09:00",
+      "title": "守るべきハードウェア設計のルール",
+      "summary": "ハードウェア設計において特定のルールを破ることは、認証試験の不合格や製品の返品、顧客先でのバッテリー発火などのリスクを招く可能性がある。設計者はこれらのルールを遵守することが推奨される。",
+      "impact": "製品設計時にこれらのルールを遵守することで、製品の安全性や品質が向上し、予期せぬ事故やリコールを防ぐことができるとみられる。",
+      "content_at": "2026-12-07T13:30:54.732242+09:00"
     }
   ],
-  "updated_at": "2026-12-07T06:30:55.967538+09:00"
+  "updated_at": "2026-12-07T13:30:54.732242+09:00"
 }
