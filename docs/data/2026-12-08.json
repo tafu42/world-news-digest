@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-08",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-08T06:30:44.792536+09:00",
+      "title": "Linuxカーネル4.11以降にTCPポートを乗っ取られる脆弱性",
+      "summary": "Linuxカーネル4.11以降において、権限を持たないユーザーがTCPポートを乗っ取ることが可能である。この脆弱性に関する概要が報告されている。",
+      "impact": "サーバーのセキュリティが侵害され、通信が傍受されたりサービスが妨害されたりする可能性がある。システム管理者はパッチ適用や設定の見直しを求められると考えられる。",
+      "content_at": "2026-12-08T06:30:44.792536+09:00"
+    },
+    {
+      "image": "https://cdn.sanity.io/images/rjtqmwfu/web3-prod/37b39b4dbc602a7cf4db2d5034439fec63629787-3840x2160.png?rect=0,72,3840,2016&amp;w=1200&amp;h=630&amp;q=80&amp;fit=crop&amp;auto=format",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-08T06:30:44.792536+09:00",
+      "title": "オープンウェイト音声認識モデル「Cohere Transcribe 2」が登場",
+      "summary": "Cohere Transcribe 2は、2026年12月時点で最も低い英語単語誤り率を達成したオープンウェイト音声認識モデルである。450MのNanoモデルや単語レベルのタイムスタンプ機能が追加された。",
+      "impact": "精度の高い音声認識技術がより広く利用可能になることで、文字起こしサービスやAIアプリケーションの開発が加速する可能性がある。",
+      "content_at": "2026-12-08T06:30:44.792536+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-08T06:30:44.792536+09:00",
+      "title": "現場で進む「バイブコーディング」",
+      "summary": "現場において「バイブコーディング（vibecoding）」が行われているという報告がなされた。",
+      "impact": "新しい開発スタイルとして注目される可能性があるが、具体的な手法や定義については現状では不明である。",
+      "content_at": "2026-12-08T06:30:44.792536+09:00"
+    },
+    {
+      "image": "https://dka575ofm4ao0.cloudfront.net/pages-twitter_logos/original/36420/GitHub-Mark-120px-plus.png",
+      "url": "https://www.githubstatus.com/incidents/53t083fsgv4t",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-08T06:30:44.792536+09:00",
+      "title": "GitHub Actionsにおける障害",
+      "summary": "GitHub Actionsにおいて障害（Disruption）が発生している。",
+      "impact": "CI/CDパイプラインが停止することで、ソフトウェアの開発やデプロイ作業に遅延が発生する可能性がある。",
+      "content_at": "2026-12-08T06:30:44.792536+09:00"
+    },
+    {
+      "image": "https://platform.vox.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24561118/GettyImages_1363616490.jpg?quality=90&amp;strip=all&amp;crop=0%2C47.643979057592%2C100%2C52.356020942408&amp;w=1200",
+      "url": "https://www.vox.com/even-better/23670005/small-acts-kindness-matter-liking-gap",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-08T06:30:44.792536+09:00",
+      "title": "些細な親切の重要性",
+      "summary": "友人へのメッセージ送信や感謝のメモ、見知らぬ人への褒め言葉といった小さな親切は、受け取る側から高く評価されている。これらの行為は、想像以上に大きな価値を持つ可能性がある。",
+      "impact": "個人の日常的な行動が対人関係や心理的充足感に良い変化をもたらす可能性がある。社会全体でこうした小さな親切が推奨されることで、コミュニティ内の良好な関係が促進されると考えられる。",
+      "content_at": "2026-12-08T06:30:44.792536+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/6b21599c0d62838aacd0624c858e884324000d971417b64e02afea8944e32009/xbox/cli",
+      "url": "https://github.com/xbox/cli/blob/main/docs/README.md",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-08T06:30:44.792536+09:00",
+      "title": "Xbox CLIの提供開始",
+      "summary": "Xboxのゲームをターミナルやスクリプト、AIエージェントからビルド、リリース、運用するためのXbox CLIが公開された。これにより、開発作業の自動化や効率化が可能になる。",
+      "impact": "ゲーム開発ワークフローの自動化が進むことで、開発スピードの向上や運用コストの削減に寄与するとみられる。特にAIを活用した開発環境の構築が容易になる可能性がある。",
+      "content_at": "2026-12-08T06:30:44.792536+09:00"
+    }
+  ],
+  "updated_at": "2026-12-08T06:30:44.792536+09:00"
+}
