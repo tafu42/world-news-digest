@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-09",
+  "articles": [
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/nano-banana__blog-header__light__16-9.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-09T06:30:44.661945+09:00",
+      "title": "画像生成モデル「Nano Banana 3」の発表",
+      "summary": "Nano Banana 3は、透明な背景や一貫したキャラクター生成、継続的な編集が可能な高精度の画像生成モデルである。",
+      "impact": "画像生成の精度と編集の利便性が向上することで、コンテンツ制作業務の効率化が進む可能性がある。",
+      "content_at": "2026-12-09T06:30:44.661945+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-09T06:30:44.661945+09:00",
+      "title": "アイオワ州での鉛爆発事故後の状況",
+      "summary": "アイオワ州で発生した鉛爆発に関する報告である。",
+      "impact": "地域住民の健康や環境への影響について、今後の調査結果が注視されるとみられる。",
+      "content_at": "2026-12-09T06:30:44.661945+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.nianticspatial.com/blog/vega",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-09T06:30:44.661945+09:00",
+      "title": "空間認識AIモデル「Vega」",
+      "summary": "Vegaは、顧客の視覚・センサーデータを4D表現に変換し、機械の物理的な位置や状態を把握する空間認識のための基盤モデルである。",
+      "impact": "物流や製造現場において、物理空間の監視や予測の精度が向上し、自動化技術の進展に寄与する可能性がある。",
+      "content_at": "2026-12-09T06:30:44.661945+09:00"
+    },
+    {
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/g4fRpj6S9joAhSkWk/ixccckfgnh5jxzcsdxbi",
+      "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-09T06:30:44.661945+09:00",
+      "title": "ドナルド・クヌース氏によるクリスマス講演",
+      "summary": "ドナルド・クヌース氏が「Claude and The Art of Computer Programming」と題した恒例のクリスマス講演を行った。",
+      "impact": "コンピュータサイエンス分野の権威による知見が共有されることで、プログラミング教育や技術の歴史的理解に影響を与える可能性がある。",
+      "content_at": "2026-12-09T06:30:44.661945+09:00"
+    },
+    {
+      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-09T06:30:44.661945+09:00",
+      "title": "2026年版AIの現状に関する調査",
+      "summary": "3100兆トークンを対象としたAIに関する研究が発表された。本研究はAIの現在の状況を調査したものである。",
+      "impact": "大規模なデータセットに基づく分析により、AI技術の進展や将来のトレンドに対する理解が深まると考えられる。",
+      "content_at": "2026-12-09T06:30:44.661945+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://yalereview.org/article/charlie-tyson-new-autodidacts",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-09T06:30:44.661945+09:00",
+      "title": "新しい独学者たち",
+      "summary": "「新しい独学者たち」に関する記述である。",
+      "impact": "独学のあり方が変化することで、従来の教育制度や人材育成の概念に影響を与える可能性がある。",
+      "content_at": "2026-12-09T06:30:44.661945+09:00"
+    }
+  ],
+  "updated_at": "2026-12-09T06:30:44.661945+09:00"
+}
