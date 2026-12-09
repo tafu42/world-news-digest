@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-10",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-10T06:30:49.211188+09:00",
+      "title": "インターネットの暗号化技術に新たな対策が必要",
+      "summary": "AIの普及により、インターネットを保護する既存の暗号化技術に脆弱性が露呈している。NSAが推奨するものではなく、オープンに検証された強固な代替案を採用すべきである。",
+      "impact": "インターネットのセキュリティ基準が見直される可能性がある。より透明性の高い暗号化技術の導入が推進されると考えられる。",
+      "content_at": "2026-12-10T06:30:49.211188+09:00"
+    },
+    {
+      "image": "https://global.discourse-cdn.com/hashicorp/original/1X/154331ed085112b536f7a0c4c5355c17a57e53c1.png",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-10T06:30:49.211188+09:00",
+      "title": "HashiCorpのHCP Terraformで不正アクセスが発生",
+      "summary": "HashiCorpは、HCP Terraform環境において不正アクセスを特定したと発表した。現在、詳細な調査が進められている。",
+      "impact": "利用企業の情報流出やシステム構成への影響が懸念される。調査結果によっては、セキュリティ対策の強化が求められる可能性がある。",
+      "content_at": "2026-12-10T06:30:49.211188+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://weightspacelabs.ai/theta/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-10T06:30:49.211188+09:00",
+      "title": "ニューラルネットワークの重みを直接学習する基盤モデル「Theta」",
+      "summary": "「Theta」は、ニューラルネットワークの重みを直接学習対象とした基盤モデルである。",
+      "impact": "従来の学習手法とは異なるアプローチにより、AIモデルの効率化や性能向上に寄与する可能性がある。",
+      "content_at": "2026-12-10T06:30:49.211188+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://elm-lang.org/news/proofs-for-free",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-10T06:30:49.211188+09:00",
+      "title": "Proofs for Freeについて",
+      "summary": "「Proofs for Free」という概念に関する情報である。",
+      "impact": "本情報の詳細が明らかになることで、特定の技術的分野における検証プロセスや効率性に影響を与える可能性がある。",
+      "content_at": "2026-12-10T06:30:49.211188+09:00"
+    },
+    {
+      "image": "https://image.theregister.com/233237.jpg?imageId=233237&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-10T06:30:49.211188+09:00",
+      "title": "欧州でLibreOfficeのダウンロードと寄付が増加",
+      "summary": "米国テック企業への警戒感の高まりを受け、LibreOfficeのダウンロード数と寄付額が増加している。欧州における米国企業への姿勢の変化が背景にある。",
+      "impact": "オープンソースソフトウェアへの支持が拡大し、企業や政府によるITインフラの調達戦略に変化が生じる可能性がある。",
+      "content_at": "2026-12-10T06:30:49.211188+09:00"
+    },
+    {
+      "image": "https://images.zed.dev/blog/gpui-repo/thumbnail-check.webp",
+      "url": "https://zed.dev/blog/gpui-own-repository",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-10T06:30:49.211188+09:00",
+      "title": "Rust UIフレームワーク「GPUI」が独立したリポジトリに移行",
+      "summary": "エディタ「Zed」などで使用されるRust製UIフレームワーク「GPUI」が独立したリポジトリへと移行した。ライセンスはApache 2.0で、crates.ioでの新リリースも行われている。",
+      "impact": "外部開発者がGPUIを利用しやすくなり、RustエコシステムにおけるUI開発の活性化につながるとみられる。",
+      "content_at": "2026-12-10T06:30:49.211188+09:00"
+    }
+  ],
+  "updated_at": "2026-12-10T06:30:49.211188+09:00"
+}
