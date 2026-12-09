@@ -99,7 +99,46 @@
       "summary": "Googleは11月21日、Chromeの設定署名をP-256から耐量子計算機暗号のMLDSAとP-256のハイブリッド方式へ切り替える更新を緊急で行った。この更新により、古い鍵は無効化されている。",
       "impact": "NSAの暗号に関する警告に先立ち実施されたものであり、ブラウザのセキュリティが量子計算機のリスクに対して強化されたとみられる。",
       "content_at": "2026-12-09T13:30:44.956557+09:00"
+    },
+    {
+      "en_title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "en_text": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "image": "",
+      "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-09T21:30:46.649820+09:00",
+      "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "summary": "Kodak Revives Microfilm for Long-Term Records Preservation",
+      "content_at": "2026-12-09T21:30:46.649820+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "The 10 Levels of Shader Math",
+      "en_text": "A shader editor for writing, debugging, and sharing.",
+      "image": "https://fragcoord.xyz/api/og-image?title=FragCoord.xyz&subtitle=A+shader+editor+for+writing%2C+debugging%2C+and+sharing.",
+      "url": "https://fragcoord.xyz/t/tf1bv2g5",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-09T21:30:46.649820+09:00",
+      "title": "The 10 Levels of Shader Math",
+      "summary": "A shader editor for writing, debugging, and sharing.",
+      "content_at": "2026-12-09T21:30:46.649820+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "The Intel 8087 chip: logarithm algorithms",
+      "en_text": "The Intel 8087 chip: logarithm algorithms",
+      "image": "",
+      "url": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-09T21:30:46.649820+09:00",
+      "title": "The Intel 8087 chip: logarithm algorithms",
+      "summary": "The Intel 8087 chip: logarithm algorithms",
+      "content_at": "2026-12-09T21:30:46.649820+09:00",
+      "pending": true
     }
   ],
-  "updated_at": "2026-12-09T13:30:44.956557+09:00"
+  "updated_at": "2026-12-09T21:30:46.649820+09:00"
 }
