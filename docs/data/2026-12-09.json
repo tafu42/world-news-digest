@@ -66,7 +66,40 @@
       "summary": "「新しい独学者たち」に関する記述である。",
       "impact": "独学のあり方が変化することで、従来の教育制度や人材育成の概念に影響を与える可能性がある。",
       "content_at": "2026-12-09T06:30:44.661945+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/ff4aac1f6727d5033223ea7d220e7f3aa38332c47a9afb0c83ba6d98b555cf7c/google/anneal",
+      "url": "https://github.com/google/anneal",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-09T13:30:44.956557+09:00",
+      "title": "Rustプログラムの形式検証プロジェクト「Anneal」",
+      "summary": "「Anneal」は、Lean 4を用いてRustプログラムの形式検証を行うプロジェクトである。現在GitHub上で開発が進められている。",
+      "impact": "Rustの安全性や信頼性の向上に寄与する可能性がある。",
+      "content_at": "2026-12-09T13:30:44.956557+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-09T13:30:44.956557+09:00",
+      "title": "暗号学研究におけるLLM利用の制限に対する懸念",
+      "summary": "暗号学研究において、大規模言語モデル（LLM）の使用を制限することに対する批判的な意見が示された。",
+      "impact": "研究の効率性やツール活用のあり方について、議論を呼ぶ可能性がある。",
+      "content_at": "2026-12-09T13:30:44.956557+09:00"
+    },
+    {
+      "image": "https://pbs.twimg.com/profile_images/1965202662439182336/hzlAUm7T_400x400.jpg",
+      "url": "https://twitter.com/paulmillr/status/2129049156719427881",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-09T13:30:44.956557+09:00",
+      "title": "Google Chromeが署名アルゴリズムを耐量子計算機暗号へ移行",
+      "summary": "Googleは11月21日、Chromeの設定署名をP-256から耐量子計算機暗号のMLDSAとP-256のハイブリッド方式へ切り替える更新を緊急で行った。この更新により、古い鍵は無効化されている。",
+      "impact": "NSAの暗号に関する警告に先立ち実施されたものであり、ブラウザのセキュリティが量子計算機のリスクに対して強化されたとみられる。",
+      "content_at": "2026-12-09T13:30:44.956557+09:00"
     }
   ],
-  "updated_at": "2026-12-09T06:30:44.661945+09:00"
+  "updated_at": "2026-12-09T13:30:44.956557+09:00"
 }
