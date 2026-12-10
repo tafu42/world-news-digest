@@ -121,7 +121,72 @@
       "summary": "教室に空気清浄機を設置した結果、児童の欠席が減少した。この成果を受け、学区はすべての就学前教育施設や特別支援教室、事務室などに空気清浄機の設置を決定した。",
       "impact": "教育現場での空気質改善が児童の健康維持や出席率向上に寄与し、他の自治体でも同様の対策が推進される可能性がある。",
       "content_at": "2026-12-10T13:30:46.524725+09:00"
+    },
+    {
+      "en_title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "en_text": "Theta, a nonprofit Danish social network built around groups, had 86,000 users two days after launch, against a goal of 50,000 by the end of 2028.",
+      "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
+      "url": "https://maccus.fr/en/theta-danish-social-network/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-10T21:30:45.701995+09:00",
+      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
+      "summary": "Theta, a nonprofit Danish social network built around groups, had 86,000 users two days after launch, against a goal of ",
+      "content_at": "2026-12-10T21:30:45.701995+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "en_text": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet.",
+      "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-10T21:30:45.701995+09:00",
+      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
+      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 t",
+      "content_at": "2026-12-10T21:30:45.701995+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Run iOS 27 as an App on Android",
+      "en_text": "Open an app. You&#39;re in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
+      "image": "https://opengraph.githubassets.com/49c0f8bc20c5c8fae9453b8720a872ee7e893001512e387221e126a81110ed11/tiann/iDroid",
+      "url": "https://github.com/tiann/iDroid",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-10T21:30:45.701995+09:00",
+      "title": "Run iOS 27 as an App on Android",
+      "summary": "Open an app. You&#39;re in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
+      "content_at": "2026-12-10T21:30:45.701995+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Apple tests locking iPhone apps over missed device payments",
+      "en_text": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called",
+      "image": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-1024x819.jpg",
+      "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-10T21:30:45.701995+09:00",
+      "title": "Apple tests locking iPhone apps over missed device payments",
+      "summary": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over ",
+      "content_at": "2026-12-10T21:30:45.701995+09:00",
+      "pending": true
+    },
+    {
+      "en_title": "Stolen ebike recovery, the FLIT way",
+      "en_text": "Stolen ebike recovery, the FLIT way",
+      "image": "",
+      "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-10T21:30:45.701995+09:00",
+      "title": "Stolen ebike recovery, the FLIT way",
+      "summary": "Stolen ebike recovery, the FLIT way",
+      "content_at": "2026-12-10T21:30:45.701995+09:00",
+      "pending": true
     }
   ],
-  "updated_at": "2026-12-10T13:30:46.524725+09:00"
+  "updated_at": "2026-12-10T21:30:45.701995+09:00"
 }
