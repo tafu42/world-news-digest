@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-11",
+  "articles": [
+    {
+      "image": "",
+      "url": "http://blog.rongarret.info/2026/12/worst-car-rental-ever.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-11T06:30:44.819058+09:00",
+      "title": "史上最悪のレンタカー体験",
+      "summary": "レンタカーの利用体験が非常に悪かったことについて述べられている。",
+      "impact": "個人の消費活動における不満を表明する事例であり、特定の企業の顧客満足度低下を印象付ける可能性がある。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00"
+    },
+    {
+      "image": "https://blog.dera.page/images/gitlab-ai-context-horns.png",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-11T06:30:44.819058+09:00",
+      "title": "GitLabが全インスタンスにプロンプトインジェクションを導入",
+      "summary": "GitLabのバージョン19.2以降、すべてのIssueにおいてAIエージェント向けの指示が埋め込まれるようになった。現状ではこれを無効化する機能は存在しない。",
+      "impact": "AIエージェントの動作に意図しない干渉が起こる可能性があるほか、セキュリティやプライバシーに関する懸念が高まるとみられる。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00"
+    },
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini_transcribe_bundle__blog-header.width-1300.jpg",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-11T06:30:44.819058+09:00",
+      "title": "Gemini Transcribe 1の発表",
+      "summary": "「Gemini Transcribe 1」および「Live 1」がリリースされた。音声エージェントのストリーミング精度向上や長時間のバッチ書き起こしなどに対応している。",
+      "impact": "音声認識技術の活用範囲が広がり、業務効率化や録音データの処理能力が向上する可能性がある。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00"
+    },
+    {
+      "image": "https://nickalexander.org/assets/images/og/attention.jpg",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-11T06:30:44.819058+09:00",
+      "title": "集中力の重要性と現代の課題",
+      "summary": "人の集中力は世界で最も強力な力であるものの、現在歴史的な低水準にあると指摘されている。記事では注意経済の在り方について論じられている。",
+      "impact": "デジタル化された社会における人間の注意力の欠如が、経済活動や個人の幸福感にどのような影響を及ぼすかについて議論を呼ぶと考えられる。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00"
+    },
+    {
+      "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-deepseek-ipo-250-billion-en.jpg",
+      "url": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-11T06:30:44.819058+09:00",
+      "title": "DeepSeekが上海IPOで2500億ドルの時価総額を目指すとの報道",
+      "summary": "DeepSeekが上海での新規株式公開（IPO）において約2500億ドルの評価額を目指しており、2月6日までの申請を計画していると報じられた。同社は現時点で本件に対する回答をしていない。",
+      "impact": "このIPOが実現すれば、AI産業における資金調達と市場評価に大きな注目が集まる可能性がある。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00"
+    },
+    {
+      "image": "https://bear-images.sfo2.cdn.digitaloceanspaces.com/jetgirl/sony_vaio_pcg-u1-2.webp",
+      "url": "https://jetgirl.art/bring-back-netbooks-please/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-11T06:30:44.819058+09:00",
+      "title": "ネットブックの再評価と現状への不満",
+      "summary": "執筆者はiPadのキーボードの使い勝手に不満を抱いており、かつて存在したネットブックを支持する意見を述べている。タブレットがネットブックの市場を置き換えたことについて言及している。",
+      "impact": "個人のデバイスに対する嗜好や不満が示されたものであり、特定の製品カテゴリーの需要再燃を促すような大きな社会的影響は想定しにくい。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00"
+    }
+  ],
+  "updated_at": "2026-12-11T06:30:44.819058+09:00"
+}

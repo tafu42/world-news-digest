@@ -123,70 +123,60 @@
       "content_at": "2026-12-10T13:30:46.524725+09:00"
     },
     {
-      "en_title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "en_text": "Theta, a nonprofit Danish social network built around groups, had 86,000 users two days after launch, against a goal of 50,000 by the end of 2028.",
       "image": "https://maccus.fr/wp-content/uploads/2026/12/featured-theta-danish-social-network.jpg",
       "url": "https://maccus.fr/en/theta-danish-social-network/",
       "category": "海外IT",
       "time": "21:30",
       "collected_at": "2026-12-10T21:30:45.701995+09:00",
-      "title": "Danish nonprofit Facebook alternative passed its two-year user goal in two days",
-      "summary": "Theta, a nonprofit Danish social network built around groups, had 86,000 users two days after launch, against a goal of ",
-      "content_at": "2026-12-10T21:30:45.701995+09:00",
-      "pending": true
+      "title": "デンマークの非営利SNS「Theta」が目標を大幅に上回るユーザーを獲得",
+      "summary": "非営利のデンマークのSNS「Theta」は、2028年末までに5万人のユーザー獲得を目指していたが、サービス開始から2日で8万6000人を記録した。同SNSはグループ活動を主軸に構築されている。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00",
+      "impact": "既存の巨大プラットフォームに代わる非営利型のSNSに対する需要が示されたと言える。今後、同様のコミュニティ重視型サービスへの注目が高まる可能性がある。"
     },
     {
-      "en_title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "en_text": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 to users in Belgium. We have serious concerns about the impact this will have on Internet users in Belgium, and about the broader implications for the open Internet.",
       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZEER4PJ46S9DE2ACYX06.png",
       "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
       "category": "海外IT",
       "time": "21:30",
       "collected_at": "2026-12-10T21:30:45.701995+09:00",
-      "title": "Cloudflare's forced withdrawal of 1.1.1.1 from Belgium",
-      "summary": "On January 2, 2027, as a result of a recent court order, Cloudflare will stop offering its public DNS resolver 1.1.1.1 t",
-      "content_at": "2026-12-10T21:30:45.701995+09:00",
-      "pending": true
+      "title": "CloudflareがベルギーでDNSサービス「1.1.1.1」の提供を停止へ",
+      "summary": "Cloudflareは裁判所の命令を受け、2027年1月2日をもってベルギー国内のユーザーに対するパブリックDNSリゾルバー「1.1.1.1」の提供を終了する。同社はインターネットの開放性に対する影響に懸念を表明している。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00",
+      "impact": "ベルギー国内のインターネット利用環境に制限が生じる可能性がある。また、司法判断によるDNS制限がインターネットの開放性に及ぼす影響について議論が広がる可能性がある。"
     },
     {
-      "en_title": "Run iOS 27 as an App on Android",
-      "en_text": "Open an app. You&#39;re in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
       "image": "https://opengraph.githubassets.com/49c0f8bc20c5c8fae9453b8720a872ee7e893001512e387221e126a81110ed11/tiann/iDroid",
       "url": "https://github.com/tiann/iDroid",
       "category": "海外IT",
       "time": "21:30",
       "collected_at": "2026-12-10T21:30:45.701995+09:00",
-      "title": "Run iOS 27 as an App on Android",
-      "summary": "Open an app. You&#39;re in iOS. Contribute to tiann/iDroid development by creating an account on GitHub.",
-      "content_at": "2026-12-10T21:30:45.701995+09:00",
-      "pending": true
+      "title": "Android上でiOS 27をアプリとして実行するプロジェクト",
+      "summary": "GitHubのプロジェクト「iDroid」において、Android上でiOS 27をアプリのように実行する開発が進められている。開発者はGitHubアカウントを通じて貢献を呼びかけている。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00",
+      "impact": "クロスプラットフォームでのOS実行技術の進展により、異なるOS環境間でのソフトウェア利用のあり方が変化する可能性がある。"
     },
     {
-      "en_title": "Apple tests locking iPhone apps over missed device payments",
-      "en_text": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over time.” Through the new plan, called",
       "image": "https://geekspin.co/wp-content/uploads/2026/12/thom-bradley-A6qNzfJXRGQ-unsplash-1024x819.jpg",
       "url": "https://geekspin.co/apple-tests-locking-iphone-apps-over-missed-device-payments/",
       "category": "海外IT",
       "time": "21:30",
       "collected_at": "2026-12-10T21:30:45.701995+09:00",
-      "title": "Apple tests locking iPhone apps over missed device payments",
-      "summary": "Apple is testing a financing option which it says makes it “even easier to buy an iPhone and pay for your purchase over ",
-      "content_at": "2026-12-10T21:30:45.701995+09:00",
-      "pending": true
+      "title": "Appleが端末代金の未払い時にアプリをロックする機能をテスト中",
+      "summary": "Appleは、iPhoneを分割払いで購入する新たなプランをテストしている。このプランは、購入者が代金を時間経過とともに支払うための仕組みである。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00",
+      "impact": "支払いが滞った際の端末機能制限が導入されることで、分割払いを利用するユーザーの利用形態や管理方法に変化が生じる可能性がある。"
     },
     {
-      "en_title": "Stolen ebike recovery, the FLIT way",
-      "en_text": "Stolen ebike recovery, the FLIT way",
       "image": "",
       "url": "https://flit.bike/stolen-ebike-recovery-the-flit-way/",
       "category": "海外IT",
       "time": "21:30",
       "collected_at": "2026-12-10T21:30:45.701995+09:00",
-      "title": "Stolen ebike recovery, the FLIT way",
-      "summary": "Stolen ebike recovery, the FLIT way",
-      "content_at": "2026-12-10T21:30:45.701995+09:00",
-      "pending": true
+      "title": "盗難された電動自転車の回収方法",
+      "summary": "電動自転車の盗難に対する、FLITによる回収方法について触れている。盗難発生時の対処や取り組みに焦点を当てた内容である。",
+      "content_at": "2026-12-11T06:30:44.819058+09:00",
+      "impact": "電動自転車の所有者にとって盗難時の不安が軽減される可能性がある。企業側が独自の回収システムを構築することで、ブランドの信頼性向上に寄与するとみられる。"
     }
   ],
-  "updated_at": "2026-12-10T21:30:45.701995+09:00"
+  "updated_at": "2026-12-11T06:30:44.819058+09:00"
 }
