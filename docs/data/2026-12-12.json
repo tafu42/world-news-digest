@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-12",
+  "articles": [
+    {
+      "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-12T06:30:49.178290+09:00",
+      "title": "新フラッグシップモデル「GPT-6.3 Astra」を発表",
+      "summary": "最も困難な作業に対応する新たなフラッグシップモデル「GPT-6.3 Astra」が導入された。本モデルは同社の主要なAIとして位置づけられている。",
+      "impact": "高度なタスク処理能力を持つモデルの登場により、業務効率化やAI活用の幅がさらに広がる可能性がある。",
+      "content_at": "2026-12-12T06:30:49.178290+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-12T06:30:49.178290+09:00",
+      "title": "Windowsのゼロデイ脆弱性を多数報告した研究者MSNightmare氏が死去",
+      "summary": "14件のWindowsのゼロデイ脆弱性を公開した研究者であるMSNightmare氏が死去したと報じられた。",
+      "impact": "同氏が保有していた未公開の脆弱性情報などが今後どう扱われるのか、セキュリティコミュニティにおいて懸念される可能性がある。",
+      "content_at": "2026-12-12T06:30:49.178290+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-12T06:30:49.178290+09:00",
+      "title": "プログラミング言語「Jank」が「ClojureNative」に名称変更",
+      "summary": "プログラミング言語であるJankが、名称をClojureNativeに変更した。",
+      "impact": "名称変更により、開発者のコミュニティやプロジェクトの認知、検索性に影響が出る可能性がある。",
+      "content_at": "2026-12-12T06:30:49.178290+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/1dfd27c03ecdd099fb634000b8eab563993a9984abe19c546a330ede1d204d15/charmbracelet/crush/releases/tag/v1.0.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-12T06:30:49.178290+09:00",
+      "title": "ターミナルベースのコーディングエージェント「Crush v1.0.0」がリリース",
+      "summary": "ほぼすべてのモデルに対応するターミナルベースのコーディングエージェント「Crush v1.0.0」が公開された。様々なOSで動作する軽量なバイナリとして提供されている。",
+      "impact": "マルチプラットフォーム対応の軽量エージェントの普及により、開発者が多様な環境で効率的にAIを活用できる機会が増えるとみられる。",
+      "content_at": "2026-12-12T06:30:49.178290+09:00"
+    },
+    {
+      "image": "/static/browse/0.3.4/images/arxiv-logo-fb.png",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-12T06:30:49.178290+09:00",
+      "title": "大規模言語モデルの微調整における進化戦略の可能性",
+      "summary": "大規模言語モデルの微調整において、現在は強化学習が主流となっている。一方で、進化戦略（ES）はこれまで見過ごされてきた手法である。",
+      "impact": "進化戦略が実用化されれば、既存の強化学習に代わる新たな微調整の選択肢として、AI開発の効率化や手法の多様化が進む可能性がある。",
+      "content_at": "2026-12-12T06:30:49.178290+09:00"
+    },
+    {
+      "image": "https://openface.co/og-card.png?v=3",
+      "url": "https://openface.co/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-12T06:30:49.178290+09:00",
+      "title": "オープンソースAIモデルのアーカイブ「OpenFace」",
+      "summary": "「OpenFace」は、オープンソースのAIモデルやデータセットを検閲耐性のある形で永続的にアーカイブする仕組みである。BitTorrent v2やHTTP WebSeedsなどの技術を利用している。",
+      "impact": "AIモデルの保存性が向上することで、将来的なデータの消失を防ぎ、研究開発におけるオープンな技術基盤の維持に寄与するとみられる。",
+      "content_at": "2026-12-12T06:30:49.178290+09:00"
+    }
+  ],
+  "updated_at": "2026-12-12T06:30:49.178290+09:00"
+}
