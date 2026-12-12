@@ -66,7 +66,62 @@
       "summary": "「OpenFace」は、オープンソースのAIモデルやデータセットを検閲耐性のある形で永続的にアーカイブする仕組みである。BitTorrent v2やHTTP WebSeedsなどの技術を利用している。",
       "impact": "AIモデルの保存性が向上することで、将来的なデータの消失を防ぎ、研究開発におけるオープンな技術基盤の維持に寄与するとみられる。",
       "content_at": "2026-12-12T06:30:49.178290+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0",
+      "url": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-12T13:30:56.148840+09:00",
+      "title": "Cosmopolitan Libc v5.0の概要",
+      "summary": "Cosmopolitan Libcは、C/C++プログラムをJavaのように「一度ビルドすればどこでも実行可能」にするライブラリである。インタープリタや仮想マシンを必要とせず、GCCやClangを再構成してPOSIX準拠の出力を生成する。",
+      "impact": "既存のC/C++プログラムの移植性が高まり、クロスプラットフォーム開発の効率が向上する可能性がある。",
+      "content_at": "2026-12-12T13:30:56.148840+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://portablemarkdown.com",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-12T13:30:56.148840+09:00",
+      "title": "Portable Markdown：PDFに代わる文書フォーマット",
+      "summary": "Portable Markdownは、PDFに代わる文書フォーマットとして紹介されている。",
+      "impact": "文書共有におけるPDFの標準的な役割を代替し、柔軟な文書作成や閲覧環境が普及する可能性がある。",
+      "content_at": "2026-12-12T13:30:56.148840+09:00"
+    },
+    {
+      "image": "https://simedw.com/2026/12/10/skiva-retro-console/images/hero-console-zelda.jpg",
+      "url": "https://simedw.com/2026/12/10/skiva-retro-console/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-12T13:30:56.148840+09:00",
+      "title": "子供向けの自作レトロゲーム機",
+      "summary": "子供のために、NFC対応のミニレコードをセットすることでゲームを開始・切り替えできるレトロゲーム機が製作された。",
+      "impact": "レトロゲームの体験を直感的な物理インターフェースで提供することで、家庭内での娯楽体験が向上するとみられる。",
+      "content_at": "2026-12-12T13:30:56.148840+09:00"
+    },
+    {
+      "image": "https://substackcdn.com/image/fetch/$s_!wHcX!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F63d16086-0c72-4b9c-a0b3-50a18e07b538_2400x1260.png",
+      "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-12T13:30:56.148840+09:00",
+      "title": "科学論文における未報告の乱数生成の検出",
+      "summary": "Metascience Observatoryが、科学論文において報告されていない乱数生成を検出するフォレンジックメタサイエンスの研究成果を発表した。",
+      "impact": "科学研究の透明性や再現性の検証が進み、論文におけるデータ捏造や不正の抑止につながる可能性がある。",
+      "content_at": "2026-12-12T13:30:56.148840+09:00"
+    },
+    {
+      "image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png",
+      "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-12T13:30:56.148840+09:00",
+      "title": "外交官が世界をどう見ているのか",
+      "summary": "米国の設計上退屈なファクトチェックの仕組みについて解説する。外交官の視点からその内側を明かしている。",
+      "impact": "この仕組みが国際的な情報分析にどう寄与しているのか、公的な意思決定プロセスに対する理解が深まる可能性がある。",
+      "content_at": "2026-12-12T13:30:56.148840+09:00"
     }
   ],
-  "updated_at": "2026-12-12T06:30:49.178290+09:00"
+  "updated_at": "2026-12-12T13:30:56.148840+09:00"
 }
