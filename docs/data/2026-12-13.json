@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-13",
+  "articles": [
+    {
+      "image": "https://opengraph.githubassets.com/788c6f6020cc508f4d8dd779451064b1ee4aefc073d3c63096b7f05f88f2097c/openai/math",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-13T06:30:41.279402+09:00",
+      "title": "abc予想に関するGitHubリポジトリ",
+      "summary": "GitHub上のopenai/math開発プロジェクトにおいて、abc予想に関連する情報が公開されている。ユーザーはアカウントを作成することで開発への貢献が可能である。",
+      "impact": "数学の研究開発をオープンソースで進める動きが加速し、専門的な議論や検証がオンラインで効率的に行われる可能性がある。",
+      "content_at": "2026-12-13T06:30:41.279402+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/fa6510be345c9ac55745f8f5b07d803c3a177d62d27320a61897488130f5a2c3/McFredward/TableTop-Beamer",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-13T06:30:41.279402+09:00",
+      "title": "ボードゲーム向けプロジェクションマッピング技術「TableTop-Beamer」",
+      "summary": "McFredward氏によって開発された、卓上ボードゲームのための雰囲気演出用プロジェクションマッピング技術である。",
+      "impact": "ボードゲームの没入感が高まり、アナログゲームの体験をデジタル技術で補完する新たなエンターテインメント手法として普及する可能性がある。",
+      "content_at": "2026-12-13T06:30:41.279402+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-13T06:30:41.279402+09:00",
+      "title": "MediaTek製アクセスポイントドライバーに複数の脆弱性",
+      "summary": "MediaTekのアクセスポイント用ドライバーにおいて、WPA2/WPA3認証バイパス、SAEキー復元、事前認証DoSなどの複数の脆弱性が確認された。",
+      "impact": "悪用されると通信の傍受やネットワークへの不正アクセスが行われる恐れがあるため、対象機器の速やかなファームウェア更新が必要となるとみられる。",
+      "content_at": "2026-12-13T06:30:41.279402+09:00"
+    },
+    {
+      "image": "https://dennis.text-incubation.com/og.png",
+      "url": "https://dennis.text-incubation.com/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-13T06:30:41.279402+09:00",
+      "title": "子供のコンピュータが小遣いを得る「エージェント的バンキング」の考察",
+      "summary": "子供が自分のコンピュータから直接金銭を受け取るという「エージェント的バンキング」の現状について、懸念を持つ父親の対話形式で紹介されている。",
+      "impact": "AIエージェントが自律的に決済を行う経済モデルが家庭に浸透することで、金銭教育やデジタル上のリスク管理に関する新たな議論が生まれる可能性がある。",
+      "content_at": "2026-12-13T06:30:41.279402+09:00"
+    },
+    {
+      "image": "https://www.denizcemonduygu.com/wp-content/uploads/2026/12/brainissues_v5_2b-scaled.jpg",
+      "url": "https://www.denizcemonduygu.com/2026/12/a-brain-tumor-patients-journey/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-13T06:30:41.279402+09:00",
+      "title": "脳腫瘍患者の闘病体験",
+      "summary": "2013年7月、嗅覚の前兆を伴う単純部分発作を経験した後に脳腫瘍と診断された。患者の闘病の過程について記している。",
+      "impact": "個人の闘病体験の共有は、同様の疾患を持つ人々への精神的な支えとなる可能性がある。",
+      "content_at": "2026-12-13T06:30:41.279402+09:00"
+    },
+    {
+      "image": "https://www.home-assistant.io/images/blog/2026-12-critical-security-update-in-home-assistant-2026-12-2/art.webp",
+      "url": "https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-13T06:30:41.279402+09:00",
+      "title": "Home Assistant 2026.12.2の重要なセキュリティアップデート",
+      "summary": "Home Assistant 2026.12.2への更新が推奨されている。orjsonライブラリに含まれる深刻な脆弱性が修正される。",
+      "impact": "本アップデートを適用することで、リモートアクセスに関連するセキュリティリスクが軽減されると考えられる。",
+      "content_at": "2026-12-13T06:30:41.279402+09:00"
+    }
+  ],
+  "updated_at": "2026-12-13T06:30:41.279402+09:00"
+}
