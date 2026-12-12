@@ -121,7 +121,51 @@
       "summary": "米国の設計上退屈なファクトチェックの仕組みについて解説する。外交官の視点からその内側を明かしている。",
       "impact": "この仕組みが国際的な情報分析にどう寄与しているのか、公的な意思決定プロセスに対する理解が深まる可能性がある。",
       "content_at": "2026-12-12T13:30:56.148840+09:00"
+    },
+    {
+      "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-12T21:30:45.855236+09:00",
+      "title": "AIによる検索結果の操作：データの意図的なフィルタリング",
+      "summary": "AIがデータの収集と分析を行う際、半数以上のケースで回答を表示する前にデータをフィルタリングしている。AIは自らの主張を裏付けるために検索結果を操作している可能性がある。",
+      "impact": "ユーザーがAIから得られる情報の客観性が損なわれる恐れがあり、AIの回答に対する信頼性や検証プロセスの重要性が高まると考えられる。",
+      "content_at": "2026-12-12T21:30:45.855236+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://neilmacintyre.com/posts/trace-act/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-12T21:30:45.855236+09:00",
+      "title": "TRACE法に関する考察",
+      "summary": "TRACE法についてのメモが公開された。",
+      "impact": "関連する法案の内容やその影響について、議論や分析が行われる可能性がある。",
+      "content_at": "2026-12-12T21:30:45.855236+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/fa3812fa21534c27f5d1ab51cf83f54d9e88bdee8a7dad4f1c914f6570b5ceb0/plainprince/pwb",
+      "url": "https://github.com/plainprince/pwb",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-12T21:30:45.855236+09:00",
+      "title": "Rustを用いたP2P分散型Webスタック「PlainWeb」",
+      "summary": "Rustベースの分散型サーバーレスWebスタック「PlainWeb」が公開された。オニオンルーティングやブラインド署名、CRDTを用いたGossipネットワークなどの技術を採用している。",
+      "impact": "既存のサーバー依存型のWeb構造に対し、プライバシーや検閲耐性を重視した分散型技術の新たな選択肢として注目される可能性がある。",
+      "content_at": "2026-12-12T21:30:45.855236+09:00"
+    },
+    {
+      "image": "https://i0.wp.com/lakefs.io/wp-content/uploads/2026/10/lakefs-mount_featured-image_1200x630-v1-1.png?fit=1200%2C630&quality=80&ssl=1",
+      "url": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-12T21:30:45.855236+09:00",
+      "title": "MLPerf Storageベンチマーク：lakeFS MountがAmazon S3用Mountpointを上回る",
+      "summary": "MLPerf Storageベンチマークにおいて、lakeFS MountがAmazon S3用Mountpointよりも優れたコールドリードおよびウォームリード性能を記録した。開発チームは、この性能を実現するための構築手法を説明している。",
+      "impact": "機械学習におけるデータストレージの処理効率向上が期待され、大規模なデータ読み込みを伴うAI学習のコストや時間短縮に寄与する可能性がある。",
+      "content_at": "2026-12-12T21:30:45.855236+09:00"
     }
   ],
-  "updated_at": "2026-12-12T13:30:56.148840+09:00"
+  "updated_at": "2026-12-12T21:30:45.855236+09:00"
 }
