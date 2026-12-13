@@ -66,7 +66,51 @@
       "summary": "Home Assistant 2026.12.2への更新が推奨されている。orjsonライブラリに含まれる深刻な脆弱性が修正される。",
       "impact": "本アップデートを適用することで、リモートアクセスに関連するセキュリティリスクが軽減されると考えられる。",
       "content_at": "2026-12-13T06:30:41.279402+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-13T13:30:46.923344+09:00",
+      "title": "アルツハイマー病関連の論文で画像の再利用を発見",
+      "summary": "アルツハイマー病に関する複数の論文において、画像が再利用されていることが判明した。",
+      "impact": "論文の信頼性が問われることになり、今後当該研究分野での検証作業が進められる可能性がある。",
+      "content_at": "2026-12-13T13:30:46.923344+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://math.mit.edu/~drew/erh/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-13T13:30:46.923344+09:00",
+      "title": "OpenAIによる拡張リーマン予想の証明がLeanによる検証を通過",
+      "summary": "OpenAIが発表した拡張リーマン予想の証明が、形式検証ツール「Lean」によるチェックを通過した。",
+      "impact": "数学的な証明の妥当性が示されたことで、数学界におけるAI活用への注目がさらに高まると考えられる。",
+      "content_at": "2026-12-13T13:30:46.923344+09:00"
+    },
+    {
+      "image": "https://quantumcomputingreport.com/wp-content/uploads/2026/12/image-76.png",
+      "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-13T13:30:46.923344+09:00",
+      "title": "S-Transistorsがグラフェン・トランジスタの歩留まり99.86％を達成",
+      "summary": "S-Transistorsは、150mmのパイロットラインウェハーにおいて、グラフェンベースの超伝導トランジスタで99.86％の歩留まりを達成した。このデバイスは、量子コンピューティングにおける配線問題の解消を目指している。",
+      "impact": "量子コンピューターの大型化に向けた技術的障壁が低減され、実用化が加速する可能性がある。",
+      "content_at": "2026-12-13T13:30:46.923344+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-13T13:30:46.923344+09:00",
+      "title": "PWAのインストール手順が簡素化",
+      "summary": "プログレッシブウェブアプリ（PWA）のインストールプロセスが、これまでよりも容易になった。",
+      "impact": "ユーザーがPWAを利用するハードルが下がり、Webアプリケーションの導入や普及が促進されるとみられる。",
+      "content_at": "2026-12-13T13:30:46.923344+09:00"
     }
   ],
-  "updated_at": "2026-12-13T06:30:41.279402+09:00"
+  "updated_at": "2026-12-13T13:30:46.923344+09:00"
 }
