@@ -110,7 +110,40 @@
       "summary": "プログレッシブウェブアプリ（PWA）のインストールプロセスが、これまでよりも容易になった。",
       "impact": "ユーザーがPWAを利用するハードルが下がり、Webアプリケーションの導入や普及が促進されるとみられる。",
       "content_at": "2026-12-13T13:30:46.923344+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://safe-c-project.github.io/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-13T21:30:45.212283+09:00",
+      "title": "コンパイル時にチェックされるメモリ安全なCおよびC++",
+      "summary": "メモリ安全性をコンパイル時に検証するCおよびC++の取り組みについて述べられている。",
+      "impact": "プログラムの脆弱性を開発段階で排除できる可能性があり、ソフトウェアの安全性向上に寄与すると考えられる。",
+      "content_at": "2026-12-13T21:30:45.212283+09:00"
+    },
+    {
+      "image": "https://www.adriankrebs.ch/_astro/white-christmas.BmtXx9jv.png",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-13T21:30:45.212283+09:00",
+      "title": "消えゆくホワイトクリスマス",
+      "summary": "毎年恒例となっている「今年のクリスマスは雪が降るか」という疑問に対し、歴史的な気象データを用いて調査が行われた。",
+      "impact": "気候変動の影響によって、伝統的なクリスマス風景である雪の降るクリスマスが減少していく可能性がある。",
+      "content_at": "2026-12-13T21:30:45.212283+09:00"
+    },
+    {
+      "image": "https://zoep.github.io/assets/img/certirocq-pipeline-card-v2.png",
+      "url": "https://zoep.github.io/blog/2026/12/04/certirocq-verified-compiler/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-13T21:30:45.212283+09:00",
+      "title": "検証済みコンパイラ「CertiRocq」",
+      "summary": "CertiRocqは、Rocq証明アシスタントで記述されたプログラムのためのコンパイラである。",
+      "impact": "コンパイラの信頼性を数学的に保証することで、安全性や正当性が厳格に求められるシステムの開発に活用されるとみられる。",
+      "content_at": "2026-12-13T21:30:45.212283+09:00"
     }
   ],
-  "updated_at": "2026-12-13T13:30:46.923344+09:00"
+  "updated_at": "2026-12-13T21:30:45.212283+09:00"
 }
