@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-14",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://gravitylinux.org/blog/m4-release/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-14T06:30:47.962189+09:00",
+      "title": "M4搭載Mac向けLinuxでVulkan 1.4対応などが発表",
+      "summary": "M4チップ搭載Mac向けのLinuxがVulkan 1.4に対応した。また、M5チップの発売が間近に迫っていることや、Gravity Linuxのリリースも伝えられた。",
+      "impact": "AppleシリコンにおけるLinuxの互換性が向上し、ユーザーの選択肢が広がる可能性がある。",
+      "content_at": "2026-12-14T06:30:47.962189+09:00"
+    },
+    {
+      "image": "https://www.sid.ai/share.png",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-14T06:30:47.962189+09:00",
+      "title": "AIが生成するテキスト量は15日でインターネットの公共データ量に匹敵",
+      "summary": "2026年にはLLMが生成する出力トークン量が15日ごとにインデックス済みの公開Webデータ量に達すると推計された。また、今年生成された出力トークン量は人間がデジタルソース全体で書き出した量の約1.7倍に及ぶ。",
+      "impact": "インターネット上の情報の海に占めるAI生成コンテンツの割合が急増しており、検索や情報の信頼性確保に大きな影響を与えると考えられる。",
+      "content_at": "2026-12-14T06:30:47.962189+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-14T06:30:47.962189+09:00",
+      "title": "AIエージェントがHDMIのHDCP 2.x暗号化を突破",
+      "summary": "303台のモニターから抽出された鍵を用いて、AIエージェントがHDMIのHDCP 2.x暗号化を解読した。",
+      "impact": "著作権保護技術であるHDCPの脆弱性が露呈したことで、今後のコンテンツ保護システムの再設計やセキュリティ対策が見直される可能性がある。",
+      "content_at": "2026-12-14T06:30:47.962189+09:00"
+    },
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Super_Network_SocialShare.width-1300.png",
+      "url": "https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-14T06:30:47.962189+09:00",
+      "title": "Google FiがVerizonの5Gネットワークを追加",
+      "summary": "Google Fi WirelessがVerizonの5Gネットワークを新たなネットワークとして追加した。これにより、2つの5Gネットワークと数百万のWi-Fiを統合した新たなスーパーネットワークが提供される。",
+      "impact": "ユーザーはより広範な5G接続を利用可能になり、通信エリアの拡大や通信品質の向上が期待できる。",
+      "content_at": "2026-12-14T06:30:47.962189+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/a9148c72bea7a15a88fee0a947a8767beec49444bddf251f167a2236110f1db5/yzddmr6/onepluspad-2pro-macos",
+      "url": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-14T06:30:47.962189+09:00",
+      "title": "OnePlus Pad 2 ProでmacOSをネイティブ動作させるプロジェクト",
+      "summary": "OnePlus Pad 2 Pro（Snapdragon 8 Elite搭載モデル）において、macOSをネイティブで実行する取り組みが公開された。GitHub上で関連するリポジトリが確認されている。",
+      "impact": "ARMベースのタブレットでデスクトップOSが動作することで、モバイルデバイスの用途が拡大する可能性がある。",
+      "content_at": "2026-12-14T06:30:47.962189+09:00"
+    },
+    {
+      "image": "https://www.thedrive.com/wp-content/uploads/2026/11/Sophia-Ops-YT.jpg?w=1200",
+      "url": "https://www.thedrive.com/news/your-phone-can-spot-undercover-cop-cars-for-you-using-wifi-and-bluetooth",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-14T06:30:47.962189+09:00",
+      "title": "Androidアプリ「SØPHIA」がWiFiやBluetoothで覆面パトカーを検知",
+      "summary": "Androidアプリ「SØPHIA」は、従来のレーダー探知機とは異なり、現代のパトカーが発信するWiFiやBluetoothの信号を検知する。これにより覆面パトカーの存在を特定する仕組みである。",
+      "impact": "車両のネットワーク通信を利用した検知手法が広まることで、交通監視システムや運転者の行動に影響を与える可能性がある。",
+      "content_at": "2026-12-14T06:30:47.962189+09:00"
+    }
+  ],
+  "updated_at": "2026-12-14T06:30:47.962189+09:00"
+}
