@@ -66,7 +66,62 @@
       "summary": "Androidアプリ「SØPHIA」は、従来のレーダー探知機とは異なり、現代のパトカーが発信するWiFiやBluetoothの信号を検知する。これにより覆面パトカーの存在を特定する仕組みである。",
       "impact": "車両のネットワーク通信を利用した検知手法が広まることで、交通監視システムや運転者の行動に影響を与える可能性がある。",
       "content_at": "2026-12-14T06:30:47.962189+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-14T13:30:47.292648+09:00",
+      "title": "若年層のAI生成コンテンツへの関心が低下",
+      "summary": "若年層の視聴者がAIによって生成されたコンテンツに関心を失いつつある。",
+      "impact": "今後、AI生成コンテンツの制作戦略や、視聴者とのエンゲージメント手法の見直しを迫られる可能性がある。",
+      "content_at": "2026-12-14T13:30:47.292648+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-14T13:30:47.292648+09:00",
+      "title": "Dropbear SSHのタイミング漏洩に関する脆弱性「CVE-2026-146431」が判明",
+      "summary": "Dropbear SSHにタイミング漏洩の脆弱性が存在し、Ecdsa秘密鍵の抽出が可能であることが明らかになった。",
+      "impact": "対象のソフトウェアを利用している環境では、認証情報の漏洩を防ぐために早急な修正やアップデートが必要となるとみられる。",
+      "content_at": "2026-12-14T13:30:47.292648+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://vurt.org/articles/leaving-canonical/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-14T13:30:47.292648+09:00",
+      "title": "Canonical社の退社とナミビアでのオープンソース支援計画",
+      "summary": "筆者がCanonical社を退社し、ナミビアでオープンソースソフトウェアを支援する計画を明らかにした。",
+      "impact": "ナミビアにおけるオープンソースコミュニティやIT環境の発展に寄与する可能性がある。",
+      "content_at": "2026-12-14T13:30:47.292648+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://colo.to/vtv.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-14T13:30:47.292648+09:00",
+      "title": "1994年のPentium 90MHzで写真品質のVRを30FPSで実現",
+      "summary": "1994年当時の性能である90MHzのPentiumプロセッサ上で、30FPSの写真品質のVRを実現したという事例。",
+      "impact": "過去の技術環境における演算処理能力の限界や、当時のソフトウェア技術の到達点に関する貴重な知見となると考えられる。",
+      "content_at": "2026-12-14T13:30:47.292648+09:00"
+    },
+    {
+      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2238018189-1152x648.jpg",
+      "url": "https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-14T13:30:47.292648+09:00",
+      "title": "中世まで現代の犬種は存在しなかったことが古代DNA分析で判明",
+      "summary": "ヨーロッパの犬は、最近まで青銅器時代の祖先と遺伝的に似通っていた。古代DNAの分析によって、現代的な犬種の特徴は見られなかったことが明らかになった。",
+      "impact": "家畜化された動物の歴史や遺伝的変遷の理解が深まる可能性がある。また、現代の犬種形成が比較的近年の歴史的プロセスであるという知見が、生物学や動物考古学の議論に影響を与えると考えられる。",
+      "content_at": "2026-12-14T13:30:47.292648+09:00"
     }
   ],
-  "updated_at": "2026-12-14T06:30:47.962189+09:00"
+  "updated_at": "2026-12-14T13:30:47.292648+09:00"
 }
