@@ -121,7 +121,51 @@
       "summary": "ヨーロッパの犬は、最近まで青銅器時代の祖先と遺伝的に似通っていた。古代DNAの分析によって、現代的な犬種の特徴は見られなかったことが明らかになった。",
       "impact": "家畜化された動物の歴史や遺伝的変遷の理解が深まる可能性がある。また、現代の犬種形成が比較的近年の歴史的プロセスであるという知見が、生物学や動物考古学の議論に影響を与えると考えられる。",
       "content_at": "2026-12-14T13:30:47.292648+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-14T21:30:51.009718+09:00",
+      "title": "GitHub Sponsorsでオープンソース開発者への支払いが滞る不具合",
+      "summary": "GitHub Sponsorsにおいて、寄付金から高額な手数料が誤って差し引かれる不具合が発生した。さらに2025年に報告された別の不具合により、開発者への送金が数千ドル規模で保留されている状態が続いている。",
+      "impact": "オープンソース開発者の収入に直結する問題であり、プラットフォームへの信頼低下や、支援金運用の透明性に対する懸念が広がる可能性がある。",
+      "content_at": "2026-12-14T21:30:51.009718+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/091a6b26e314f3a5eded44ae870bce783f144e7a3d703873a40a8e1dc9ecc05e/google-antigravity/antigravity-cli/issues/1641",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-14T21:30:51.009718+09:00",
+      "title": "Google Antigravity CLIで発生した287GBの書き込み異常",
+      "summary": "Antigravity CLIのバージョン1.5.11において、わずか25MBのバックグラウンドタスクログに対して約3.5時間で287GBの書き込みが行われる不具合が発生した。バックグラウンド実行されたコマンドが終了せず、テストランナーに影響を及ぼした。",
+      "impact": "ストレージの過剰な消費やシステムのパフォーマンス低下を引き起こす可能性があるため、修正されるまで当該ツールの利用に注意が必要となる。",
+      "content_at": "2026-12-14T21:30:51.009718+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://movq.de/blog/postings/2026-12-12/0/POSTING-en.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-14T21:30:51.009718+09:00",
+      "title": "Windows NT 4.0の回顧",
+      "summary": "Windows NT 4.0に関する話題である。",
+      "impact": "特定のOSに関する歴史的な振り返りであり、社会的な影響は限定的であると考えられる。",
+      "content_at": "2026-12-14T21:30:51.009718+09:00"
+    },
+    {
+      "image": "https://philipotoole.com/wp-content/uploads/2026/12/rqlite-dice-150x150.png?crop=1",
+      "url": "https://philipotoole.com/loading-the-dice-in-sqlite/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-14T21:30:51.009718+09:00",
+      "title": "分散型データベースrqlite v10.10.0のリリース",
+      "summary": "SQLiteとRaftプロトコルを採用した分散データベース「rqlite」のバージョン10.10.0が公開された。クラスター内の各ノードで同一の値を取得できるよう機能が更新されている。",
+      "impact": "データの一貫性が強化されることで、データベースの信頼性向上が期待される。既存ユーザーにとって運用環境の安定に寄与する可能性がある。",
+      "content_at": "2026-12-14T21:30:51.009718+09:00"
     }
   ],
-  "updated_at": "2026-12-14T13:30:47.292648+09:00"
+  "updated_at": "2026-12-14T21:30:51.009718+09:00"
 }
