@@ -110,7 +110,29 @@
       "summary": "Oxide社における技術レビューの実施について言及している。",
       "impact": "社内の開発プロセスや品質管理に関する情報が共有されると考えられる。",
       "content_at": "2026-12-15T13:30:51.732809+09:00"
+    },
+    {
+      "image": "https://jonathannen.com/images/2026-12-14-principles-of-loop-engineering-thumb.jpg",
+      "url": "https://jonathannen.com/principles-of-loop-engineering/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-15T21:30:46.250042+09:00",
+      "title": "ループエンジニアリングの原則",
+      "summary": "エージェントのループを構築およびテストする際に適用する9つの原則が示されている。これらの原則は、ループの改善を継続させ、改善が見られない場合には停止や修正を行うために用いられる。",
+      "impact": "エージェントの自律的な処理能力や安定性が向上し、AI開発の効率化に貢献する可能性がある。",
+      "content_at": "2026-12-15T21:30:46.250042+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.economist.com/international/2026/11/25/the-rich-worlds-sexual-recession-is-getting-worse",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-15T21:30:46.250042+09:00",
+      "title": "富裕層の性的不況が深刻化",
+      "summary": "富裕層における性的不況が悪化の一途をたどっている。",
+      "impact": "富裕層のライフスタイルや社会構造の変化が示唆されており、今後の人間関係や社会的な幸福感のあり方に影響を及ぼす可能性がある。",
+      "content_at": "2026-12-15T21:30:46.250042+09:00"
     }
   ],
-  "updated_at": "2026-12-15T13:30:51.732809+09:00"
+  "updated_at": "2026-12-15T21:30:46.250042+09:00"
 }
