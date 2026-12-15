@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-16",
+  "articles": [
+    {
+      "image": "https://opengraph.githubassets.com/71edbb0b6222f2de7bd0ff47ba9aeb89887fefb683ccb70b13cbd6e3c77a8bcb/lostfnm/hotd0g",
+      "url": "https://github.com/lostfnm/hotd0g",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-16T06:31:00.005180+09:00",
+      "title": "Apple社への報告無視により研究者がiOSのゼロデイ脆弱性を公開",
+      "summary": "Apple社から応答が得られなかったことを受け、研究者がiOSのゼロデイ脆弱性をGitHub上で公開した。",
+      "impact": "対象となるiOSデバイスにおいて、悪意のある攻撃者が脆弱性を利用して攻撃を行うリスクが高まる可能性がある。",
+      "content_at": "2026-12-16T06:31:00.005180+09:00"
+    },
+    {
+      "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg",
+      "url": "https://blog.comma.ai/openpilot1.0/",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-16T06:31:00.005180+09:00",
+      "title": "自動運転支援システム「openpilot 1.0」がリリース",
+      "summary": "開発開始から10年を経て、単一のエンドツーエンドの運転モデルで操舵・加減速を制御する「openpilot 1.0」が公開された。",
+      "impact": "オープンソースの自動運転技術が実用段階に近づいたことで、今後同様の支援システムの開発が加速する可能性がある。",
+      "content_at": "2026-12-16T06:31:00.005180+09:00"
+    },
+    {
+      "image": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg",
+      "url": "https://www.health100.com/phr_privacy_policy",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-16T06:31:00.005180+09:00",
+      "title": "CVSの健康アプリ「Health100」が個人健康データを用いてAI学習や広告配信を実施",
+      "summary": "健康アプリ「Health100」は、ユーザーの健康記録や処方箋情報などをAI健康アシスタント「Haio」と統合している。同プラットフォームはこれらの情報をAIの学習や広告配信に利用している。",
+      "impact": "個人の機微な医療情報が広告やAIの学習に流用されることに対し、プライバシー保護の観点から懸念が高まるとみられる。",
+      "content_at": "2026-12-16T06:31:00.005180+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/ef409ae7fe8be0abdd0ca3257d758b0276a102c7698228abc151872d65dcc1bc/rfgplk/fibmalloc",
+      "url": "https://github.com/rfgplk/fibmalloc",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-16T06:31:00.005180+09:00",
+      "title": "超低遅延を誇る汎用メモリ割り当て機能「Fibmalloc」が登場",
+      "summary": "フィボナッチフォレストを用いたメモリ割り当て機能「Fibmalloc」が公開された。これは現在最も高速な汎用メモリ割り当て機能とされる。",
+      "impact": "低遅延が求められるシステムにおいて、メモリ管理の効率が改善されることで処理速度の向上が期待できる。",
+      "content_at": "2026-12-16T06:31:00.005180+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://go.dev/blog/llm-era",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-16T06:31:00.005180+09:00",
+      "title": "LLM時代におけるGo言語への貢献",
+      "summary": "LLM（大規模言語モデル）の普及に伴うGo言語への貢献について論じている。本記事は当該テーマに関する概説である。",
+      "impact": "LLMを活用した開発手法の進化により、Go言語のエコシステムや開発者コミュニティの関わり方が変化していく可能性がある。",
+      "content_at": "2026-12-16T06:31:00.005180+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-16T06:31:00.005180+09:00",
+      "title": "AnthropicとOpenAIのSDKによるGoバイナリサイズの肥大化",
+      "summary": "AnthropicとOpenAIのSDK導入により、Goのバイナリサイズが75MB増加したことへの不満が述べられている。あわせて、Goにおけるデッドコード削除の詳細についても触れている。",
+      "impact": "外部SDKの利用がアプリケーションの軽量性に及ぼす影響が懸念され、開発者がライブラリ選定や最適化プロセスを再検討するきっかけになる可能性がある。",
+      "content_at": "2026-12-16T06:31:00.005180+09:00"
+    }
+  ],
+  "updated_at": "2026-12-16T06:31:00.005180+09:00"
+}
