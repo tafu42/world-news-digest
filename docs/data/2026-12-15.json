@@ -66,7 +66,51 @@
       "summary": "当サイトの運営継続について、Arm社から許可を得た。",
       "impact": "運営上の法的懸念が解消されたことで、サイトの安定した継続が可能になるとみられる。",
       "content_at": "2026-12-15T06:30:52.341106+09:00"
+    },
+    {
+      "image": "https://static.simonwillison.net/static/2026/triptych.jpg",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-15T13:30:51.732809+09:00",
+      "title": "GPT-6.3 Astraの動画生成と3Dモデリング能力",
+      "summary": "OpenAIのGPT-6.3 Astraが一般公開された。動画生成や3Dモデリングにおいて優れた性能を発揮していることが明らかになっている。",
+      "impact": "クリエイティブ産業やコンテンツ制作において、AIによる制作の効率化がさらに進む可能性がある。",
+      "content_at": "2026-12-15T13:30:51.732809+09:00"
+    },
+    {
+      "image": "https://sslboard.com/images/blog/p384-acme/hero-overview.jpg",
+      "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-15T13:30:51.732809+09:00",
+      "title": "Let's EncryptでのP-384証明書の取得方法",
+      "summary": "GoogleはサーバーキーのアルゴリズムをP-256から移行することを求めている。Let's EncryptでP-384証明書を取得する方法が解説されている。",
+      "impact": "サーバー管理者がセキュリティ強化のために証明書の更新を迫られる可能性がある。",
+      "content_at": "2026-12-15T13:30:51.732809+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-15T13:30:51.732809+09:00",
+      "title": "Haikuオペレーティングシステム活動報告：2026年11月",
+      "summary": "hrev60317からhrev60523までの開発状況を報告している。11月上旬にはポーランドでコーディングスプリントが開催された。",
+      "impact": "OSの開発が順調に進んでいることを示しており、ユーザーコミュニティの活動維持に寄与するとみられる。",
+      "content_at": "2026-12-15T13:30:51.732809+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://rfd.shared.oxide.computer/rfd/0801",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-15T13:30:51.732809+09:00",
+      "title": "Oxideにおける技術レビュー",
+      "summary": "Oxide社における技術レビューの実施について言及している。",
+      "impact": "社内の開発プロセスや品質管理に関する情報が共有されると考えられる。",
+      "content_at": "2026-12-15T13:30:51.732809+09:00"
     }
   ],
-  "updated_at": "2026-12-15T06:30:52.341106+09:00"
+  "updated_at": "2026-12-15T13:30:51.732809+09:00"
 }
