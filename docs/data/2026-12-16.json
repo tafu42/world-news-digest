@@ -66,7 +66,40 @@
       "summary": "AnthropicとOpenAIのSDK導入により、Goのバイナリサイズが75MB増加したことへの不満が述べられている。あわせて、Goにおけるデッドコード削除の詳細についても触れている。",
       "impact": "外部SDKの利用がアプリケーションの軽量性に及ぼす影響が懸念され、開発者がライブラリ選定や最適化プロセスを再検討するきっかけになる可能性がある。",
       "content_at": "2026-12-16T06:31:00.005180+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.youtube.com/watch?v=1Lka-hNXP74",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-16T13:30:46.896385+09:00",
+      "title": "Rtingsがテレビのファームウェア内に自社名を検知、テスト回避の不正利用が発覚",
+      "summary": "家電レビューサイトのRtingsが、テレビのファームウェアに自社名が記載されていることを発見した。この記載はテストプロセスを回避するために不正利用されていた。",
+      "impact": "製品テストの公平性が損なわれたことで、メーカーの信頼低下を招く可能性がある。今後はレビュー手法の妥当性や検証プロセスの見直しが議論されると考えられる。",
+      "content_at": "2026-12-16T13:30:46.896385+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-16T13:30:46.896385+09:00",
+      "title": "AI攻撃ツールが技術的負債への対応を迫る",
+      "summary": "AIを活用した攻撃ツールが、システムにおける技術的負債の精算を迫るような状況を生み出している。これはセキュリティ対策の現状に対する警鐘となっている。",
+      "impact": "企業は技術的負債の放置が以前よりも深刻なリスクとなる可能性があるため、早急なシステム改修とセキュリティ強化を迫られるとみられる。",
+      "content_at": "2026-12-16T13:30:46.896385+09:00"
+    },
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-16T13:30:46.896385+09:00",
+      "title": "Gemini Decision 2の発表：APIの性能と処理速度が向上",
+      "summary": "「Gemini Decision 2」が公開された。ロングコンテキスト、マルチモーダル、ルーティングタスクにおいて大幅な性能向上が図られた高速なAPIである。",
+      "impact": "開発者はより高度な判断を要する複雑なタスクを、効率的にアプリケーションに統合できるようになると考えられる。",
+      "content_at": "2026-12-16T13:30:46.896385+09:00"
     }
   ],
-  "updated_at": "2026-12-16T06:31:00.005180+09:00"
+  "updated_at": "2026-12-16T13:30:46.896385+09:00"
 }
