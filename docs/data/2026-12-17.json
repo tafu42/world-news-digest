@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-17",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://annas-archive.gl/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-17T06:30:48.552986+09:00",
+      "title": "Anna's Archiveの終了",
+      "summary": "Anna's Archiveの終了について伝えられている。",
+      "impact": "このプラットフォームを利用していたユーザーにとって、情報へのアクセス手段が失われる可能性がある。",
+      "content_at": "2026-12-17T06:30:48.552986+09:00"
+    },
+    {
+      "image": "https://www.ownyourphone.org/hero-phone.png",
+      "url": "https://www.ownyourphone.org/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-17T06:30:48.552986+09:00",
+      "title": "Own Your Phoneイニシアチブ",
+      "summary": "銀行や公共サービス、IDアプリなどが非純正のシステムを排除しており、スマートフォンの自由な利用が制限されている。",
+      "impact": "個人の端末管理権限が縮小され、特定のシステム環境下でしかサービスを利用できなくなる傾向が強まると考えられる。",
+      "content_at": "2026-12-17T06:30:48.552986+09:00"
+    },
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-17T06:30:48.552986+09:00",
+      "title": "Gemini Live 1およびGemini Live Duplex 1の発表",
+      "summary": "リアルタイムの音声および動画対話の境界を広げる技術として、Gemini Live 1とGemini Live Duplex 1が発表された。",
+      "impact": "AIとの対話体験がより自然でリアルなものとなり、ユーザーインターフェースやコミュニケーションのあり方が大きく変化する可能性がある。",
+      "content_at": "2026-12-17T06:30:48.552986+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-17T06:30:48.552986+09:00",
+      "title": "iOSで「許可しない」を選択してもアプリがカメラにアクセスできる不具合",
+      "summary": "iOSにおいて「許可しない」をタップしても、アプリがカメラにアクセスし続ける事象が確認された。",
+      "impact": "ユーザーのプライバシー保護機能が十分に機能していない可能性があり、深刻なセキュリティ上の懸念が生じるとみられる。",
+      "content_at": "2026-12-17T06:30:48.552986+09:00"
+    },
+    {
+      "image": "https://cdn.sanity.io/images/sy1jschh/production/bda4a9c6461b0d88c3f1e02386debdc8627e0725-1200x628.png?w=1200&amp;h=630&amp;fit=crop",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-17T06:30:48.552986+09:00",
+      "title": "Redisがデータ侵害を確認、顧客データベースのバックアップが流出",
+      "summary": "12月14日にRedisの開発システムで発生したインシデントにより、26の顧客データベースから8.4MB分のバックアップデータが流出した。Redisはインシデントの経緯やソフトウェアリリースへの影響の調査結果、および顧客向けガイダンスを公表した。",
+      "impact": "影響を受けた顧客は、流出したデータの範囲を確認し、セキュリティ対策を講じる必要がある。今回の侵害により、Redisのセキュリティ体制に対する信頼性の低下や、同社サービスの利用継続に関する懸念が生じる可能性がある。",
+      "content_at": "2026-12-17T06:30:48.552986+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/further/index.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-17T06:30:48.552986+09:00",
+      "title": "Alpöge–Anon–Claudeによる41個の定理を超える新たな定理",
+      "summary": "Alpöge–Anon–Claudeが提示した41個の定理の先に続く、さらなる定理について言及している。",
+      "impact": "数学分野における理論の発展に寄与する可能性がある。",
+      "content_at": "2026-12-17T06:30:48.552986+09:00"
+    }
+  ],
+  "updated_at": "2026-12-17T06:30:48.552986+09:00"
+}
