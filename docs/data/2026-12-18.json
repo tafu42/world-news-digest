@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-18",
+  "articles": [
+    {
+      "image": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-18T06:30:46.707179+09:00",
+      "title": "エンタープライズ向けAIプラットフォーム「Mistral 5 Nano and Flash」",
+      "summary": "Mistral 5 Nano and Flashは、企業向けのAIプラットフォームである。オープンモデルを使用して、AIアシスタントや自律型エージェント、マルチモーダルAIのカスタマイズや展開が可能である。",
+      "impact": "企業におけるAI導入の利便性が向上し、業務の自動化やAI活用が加速する可能性がある。",
+      "content_at": "2026-12-18T06:30:46.707179+09:00"
+    },
+    {
+      "image": "https://openmedia.org/images/jcogs_img/cache/1200x630_pressreleaseogimage_openmedia_-_28de80_-_140842e447488cfd9106ffdd9899088888b0e7ea.png",
+      "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-18T06:30:46.707179+09:00",
+      "title": "法案C-22の可決に対する懸念",
+      "summary": "オタワ（カナダ政府）は法案C-22の主要な修正案を拒否し、可決した。これにより、カナダ国民に対する大規模な監視や政府による秘密命令が固定化される。",
+      "impact": "国民のプライバシー権が損なわれ、今後の社会的な自由が制限される可能性がある。",
+      "content_at": "2026-12-18T06:30:46.707179+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-18T06:30:46.707179+09:00",
+      "title": "RedHat Keycloakの重大な脆弱性が悪用される",
+      "summary": "RedHatのKeycloakにおいて、CVEスコア9.6の脆弱性が確認された。この脆弱性は現在、実際に悪用されている。",
+      "impact": "システムへの不正アクセスや情報漏洩が発生する恐れがあり、該当製品を利用する組織は早急な対策が必要とされる。",
+      "content_at": "2026-12-18T06:30:46.707179+09:00"
+    },
+    {
+      "image": "https://images.seroundtable.com/google-sign-in-to-continue-vUQp7QAg.gif",
+      "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-18T06:30:46.707179+09:00",
+      "title": "Google検索が30件以降の閲覧にログインを必須化",
+      "summary": "Google検索において、30件目（ページ3）以降の結果を閲覧する際、アカウントへのログインが必須となった。この変更は検索クエリを追跡するSEOツールにも影響を及ぼしている。",
+      "impact": "ユーザーの検索行動の自由度が低下するほか、SEOデータの収集・分析を行うツールに運用上の制限が生じる可能性がある。",
+      "content_at": "2026-12-18T06:30:46.707179+09:00"
+    },
+    {
+      "image": "https://opencode.ai/og/changelog-release-f93d336273.png",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-18T06:30:46.707179+09:00",
+      "title": "RuneがElectronを廃止しRustへ移行",
+      "summary": "RuneはElectronを廃止してRustへ移行した。これにより処理速度が最大100倍向上し、インストーラーのサイズも最大40%削減された。",
+      "impact": "軽量で高速なデスクトップアプリ開発の選択肢として、Rustを採用するプロジェクトが増える可能性がある。",
+      "content_at": "2026-12-18T06:30:46.707179+09:00"
+    },
+    {
+      "image": "https://thijs.net/_next/static/media/unshredding-card.b1c8d487.png",
+      "url": "https://thijs.net/posts/epstein-files-unshredded",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-18T06:30:46.707179+09:00",
+      "title": "エプスタイン文書の復元プロジェクト",
+      "summary": "エプスタイン文書の中からシュレッダーにかけられた紙の記録109ページ分を発見した。FBIが復元できなかった文書の復元を試みた。",
+      "impact": "未解明だった文書の内容が明らかになることで、関連する事件の真相究明が進む可能性がある。",
+      "content_at": "2026-12-18T06:30:46.707179+09:00"
+    }
+  ],
+  "updated_at": "2026-12-18T06:30:46.707179+09:00"
+}
