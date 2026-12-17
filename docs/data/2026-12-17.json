@@ -99,7 +99,40 @@
       "summary": "スキルのないアーティストに向けたピクセルアートに関する記事。",
       "impact": "専門技術を持たない人でもピクセルアートを制作する際のヒントやアプローチが得られる可能性がある。",
       "content_at": "2026-12-17T13:30:46.944646+09:00"
+    },
+    {
+      "image": "https://global.discourse-cdn.com/wolfram/optimized/3X/3/8/38007b8a5a3efdca6cc4c0c6e9735596fc922d40_2_1023x363.jpeg",
+      "url": "https://community.wolfram.com/t/2027-is-prime-year/28811",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-17T21:30:56.628762+09:00",
+      "title": "2027年は素数年である",
+      "summary": "Wolfram Cloudのノートブックにおいて、2027年が素数であることが示されている。",
+      "impact": "数学的な事実の確認であり、社会への直接的な影響はないと考えられる。",
+      "content_at": "2026-12-17T21:30:56.628762+09:00"
+    },
+    {
+      "image": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png",
+      "url": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-17T21:30:56.628762+09:00",
+      "title": "Windscribeがカナダから撤退",
+      "summary": "VPNサービスであるWindscribeが、約11年間の運営を経てカナダから撤退する。法案C-22の成立により、ユーザーのプライバシー保護を維持できなくなることが理由である。",
+      "impact": "カナダ国内のユーザーが同社のサービスを利用できなくなる可能性があるほか、法規制によるプライバシー保護への懸念が広がる可能性がある。",
+      "content_at": "2026-12-17T21:30:56.628762+09:00"
+    },
+    {
+      "image": "https://cards.fontsinuse.com/cardshot?s=twitter&t=use&url=https://fontsinuse.com/uses/28760/neon-genesis-evangelion&k=2536a664b0e04b11f499927dcb283219&v=6cf6996e",
+      "url": "https://fontsinuse.com/uses/28760/neon-genesis-evangelion",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-17T21:30:56.628762+09:00",
+      "title": "『新世紀エヴァンゲリオン』のタイポグラフィ（2019年）",
+      "summary": "グラフィックデザイナーのPeiran Tanが、アニメ作品『新世紀エヴァンゲリオン』におけるタイポグラフィの心理的側面を考察している。",
+      "impact": "デザインやアニメファンによる作品理解が深まる可能性がある。",
+      "content_at": "2026-12-17T21:30:56.628762+09:00"
     }
   ],
-  "updated_at": "2026-12-17T13:30:46.944646+09:00"
+  "updated_at": "2026-12-17T21:30:56.628762+09:00"
 }
