@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-19",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://project-elyx.github.io/ATor/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-19T06:30:53.711097+09:00",
+      "title": "Anna's Archiveのトレントスウォームトリアージ",
+      "summary": "Anna's Archiveにおけるトレントスウォームのトリアージ（優先順位付けや整理）に関する情報である。",
+      "impact": "データ共有やアーカイブの効率的な管理手法として、関連するコミュニティで注目される可能性がある。",
+      "content_at": "2026-12-19T06:30:53.711097+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/fa1e76f0bd48d2270f860fdd9ee64b10cca616c68a28d4d57ddd4abb6f196e9b/V3sr/chonk.cpp",
+      "url": "https://github.com/V3sr/chonk.cpp",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-19T06:30:53.711097+09:00",
+      "title": "RTX 3090で107.9 tok/sを達成したMistral 5 Nano (95B)の実行手法",
+      "summary": "RTX 3090上でMistral 5 Nano (95B)を動かし、107.9 tok/sの速度を達成した技術（chonk.cpp）が公開された。CUDA MoEキャッシュや非同期PCIeプリフェッチなどの最適化手法が導入されている。",
+      "impact": "大規模言語モデルを一般家庭向けのGPUで高速動作させる技術の発展により、AI開発のハードルがさらに下がる可能性がある。",
+      "content_at": "2026-12-19T06:30:53.711097+09:00"
+    },
+    {
+      "image": "https://knoxcall.com/blog/images/share/redis-github-breach-package-signing-key.png",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-19T06:30:53.711097+09:00",
+      "title": "RedisがGitHub侵害を公表、署名鍵が流出",
+      "summary": "Redis社は、GitHubアカウントの乗っ取りによって機密情報のダンプワークフローが実行され、Linux APT署名鍵が流出したことを認めた。同社は経緯や暴露範囲、修正対応を公開している。",
+      "impact": "ソフトウェアのサプライチェーンセキュリティに対する懸念が高まり、開発企業での認証強化やワークフローの見直しが進むと考えられる。",
+      "content_at": "2026-12-19T06:30:53.711097+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/98f56542755d3f3352aa3b422216d9ee3b14bd753eb5cd4394626dcd961ce5cc/emberian/swarmholler",
+      "url": "https://github.com/emberian/swarmholler",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-19T06:30:53.711097+09:00",
+      "title": "オフラインで文献を検索できるツール「Swarmholler」",
+      "summary": "Anna's Archiveなどの書籍・論文カタログをオフラインで検索できる「Swarmholler」が公開された。BitTorrent経由でファイルの取得や、DOIを用いたオープンアクセスPDFの検索が可能である。",
+      "impact": "学術情報のアクセシビリティが向上する一方で、著作権管理や知的財産の保護に関する議論を呼ぶ可能性がある。",
+      "content_at": "2026-12-19T06:30:53.711097+09:00"
+    },
+    {
+      "image": "https://images.ctfassets.net/00voh0j35590/6nk8gTUYIBQOulQ7wTJp8t/0010d313c8bddb7cca616aeee25413bf/Blog_1920x1080__2_.png",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-19T06:30:53.711097+09:00",
+      "title": "CockroachDBが将来のバージョンをクローズドソース化へ",
+      "summary": "Cockroach Labsは、将来のCockroachDBおよびPebbleのソースコード開発をプライベートで行う方針を発表した。ライセンス供与やオープンソースへの貢献は継続するとしている。",
+      "impact": "オープンソースコミュニティの関与のあり方が変化し、利用企業が今後の開発ロードマップを把握しづらくなる可能性がある。",
+      "content_at": "2026-12-19T06:30:53.711097+09:00"
+    },
+    {
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-19T06:30:53.711097+09:00",
+      "title": "ChatGPTがフルデュプレックス動画対応のGPT-Live-1.2へアップデート",
+      "summary": "GPT-Live-1.2がChatGPTおよびOpenAI APIに導入され、フルデュプレックス動画に対応した。ユーザーが共有した映像を見ながら、リアルタイムで音声を聞いて応答できる。",
+      "impact": "リアルタイムの視覚情報と音声による対話が可能になることで、遠隔サポートや教育分野などのユーザー体験が向上すると考えられる。",
+      "content_at": "2026-12-19T06:30:53.711097+09:00"
+    }
+  ],
+  "updated_at": "2026-12-19T06:30:53.711097+09:00"
+}
