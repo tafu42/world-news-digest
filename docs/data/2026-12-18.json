@@ -88,7 +88,51 @@
       "summary": "インターネット上の友人についての記述である。",
       "impact": "インターネットを通じた人間関係の構築や維持に関する議論に影響を与える可能性がある。",
       "content_at": "2026-12-18T13:31:00.834396+09:00"
+    },
+    {
+      "image": "https://www.bundestag.de/resource/image/1245376/3x2/475/316/7fddc98aa77f69498cd67573eea2218f/BD0E5866625E19E45F5690566A02113B/kw51_de_ip_adressspeicherung_bild.jpg",
+      "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-18T21:30:53.547071+09:00",
+      "title": "ドイツでISPによるIPアドレス保存が承認",
+      "summary": "通信の秘密の保護と犯罪捜査の対立という観点から、20年以上にわたって議論されてきたIPアドレスの保存がドイツで承認された。",
+      "impact": "犯罪捜査における証拠収集能力が向上する可能性がある一方で、プライバシー保護の観点から議論が継続する可能性がある。",
+      "content_at": "2026-12-18T21:30:53.547071+09:00"
+    },
+    {
+      "image": "https://hamel.dev/blog/posts/benchmarks/images/cover-v2.png",
+      "url": "https://hamel.dev/blog/posts/benchmarks/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-18T21:30:53.547071+09:00",
+      "title": "AIベンチマークの数値には注意が必要",
+      "summary": "他者の公開したベンチマークスコアに基づいてAIモデルを選択すべきではないという警告。AIモデルの性能評価には慎重さが求められる。",
+      "impact": "AI導入を検討する企業や開発者が、モデル選定のプロセスを見直し、より客観的かつ自社に最適化された評価を行うようになる可能性がある。",
+      "content_at": "2026-12-18T21:30:53.547071+09:00"
+    },
+    {
+      "image": "https://meet.hn/og-800-600.png",
+      "url": "https://meet.hn",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-18T21:30:53.547071+09:00",
+      "title": "Hacker Newsの地域コミュニティ",
+      "summary": "各地のHacker Newsコミュニティに参加するための案内。",
+      "impact": "技術者同士の対面での交流やネットワーク構築が促進される可能性がある。",
+      "content_at": "2026-12-18T21:30:53.547071+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/1979e4e2f1807a82802ab080eba0854df8230c3393263019fa23787ea2e13fec/jonathanmuller/NoModem",
+      "url": "https://github.com/jonathanmuller/NoModem",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-18T21:30:53.547071+09:00",
+      "title": "3ドルのESP32-S3でLTE通信を実現する「NoModem」",
+      "summary": "モデムチップやSIMカードを使用せず、ESP32-S3のWi-Fi無線機能をソフトウェア定義のLTE機能として活用する技術。UDPやTCPソケットへの対応やセルスキャナー機能が含まれる。",
+      "impact": "安価なマイコンでのモバイル通信実装が可能になり、IoTデバイスの低コスト化や開発の自由度が向上する可能性がある。",
+      "content_at": "2026-12-18T21:30:53.547071+09:00"
     }
   ],
-  "updated_at": "2026-12-18T13:31:00.834396+09:00"
+  "updated_at": "2026-12-18T21:30:53.547071+09:00"
 }
