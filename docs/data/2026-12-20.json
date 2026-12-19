@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-20",
+  "articles": [
+    {
+      "image": "",
+      "url": "http://www.righto.com/2026/12/navajo-chip-weaving-lm100.html",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-20T06:31:06.295717+09:00",
+      "title": "コンピュータチップを用いたディネ族の織物",
+      "summary": "コンピュータチップを利用したディネ族の織物について述べられている。",
+      "impact": "伝統工芸と現代技術の融合に関する新たな視点を提供する可能性がある。",
+      "content_at": "2026-12-20T06:31:06.295717+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-20T06:31:06.295717+09:00",
+      "title": "視覚障害者にとってのコードのあり方",
+      "summary": "視覚障害を持つ人々がどのようにコードを認識しているかについて触れている。",
+      "impact": "プログラミング環境におけるアクセシビリティ改善の重要性が高まると考えられる。",
+      "content_at": "2026-12-20T06:31:06.295717+09:00"
+    },
+    {
+      "image": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
+      "url": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-20T06:31:06.295717+09:00",
+      "title": "インターネットを再び楽しくする「シティ・ウィキ」の可能性",
+      "summary": "ニューヨーク市のような特定の都市に特化したWikipediaのような仕組み「シティ・ウィキ」の概念について紹介されている。",
+      "impact": "地域密着型の情報共有プラットフォームが普及することで、オンライン上での地域コミュニティが活性化する可能性がある。",
+      "content_at": "2026-12-20T06:31:06.295717+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/9b350a63ed4f8f32fc8bd665f6fb6ae51db153a7971f68a44681568b0511ef04/the-shop/mitnc",
+      "url": "https://github.com/the-shop/mitnc",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-20T06:31:06.295717+09:00",
+      "title": "MIT + NO CLAUDEライセンス（MITNC-1.0）の公開",
+      "summary": "Anthropic社を除く全ての利用者にMITライセンスと同様の寛容な条件を適用する「MITNC-1.0」というライセンスが公開された。",
+      "impact": "特定の企業を対象から除外する新しいライセンス形態が登場したことで、AI開発におけるオープンソースのライセンス戦略に影響を与える可能性がある。",
+      "content_at": "2026-12-20T06:31:06.295717+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-20T06:31:06.295717+09:00",
+      "title": "Anthropicが科学の自由に対する最大の脅威の一つになりつつあるという懸念",
+      "summary": "Anthropicが科学の自由を脅かす存在になりつつあると指摘されている。",
+      "impact": "AI開発企業による規制や方針が、学術研究や科学的探究のあり方に制約を与える可能性がある。",
+      "content_at": "2026-12-20T06:31:06.295717+09:00"
+    },
+    {
+      "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "category": "海外IT",
+      "time": "06:31",
+      "collected_at": "2026-12-20T06:31:06.295717+09:00",
+      "title": "1PasswordがLinuxデバイスの使用を停止",
+      "summary": "偽の採用面接が発端となった侵害事件を受け、1PasswordがLinuxデバイスの使用を停止する。",
+      "impact": "企業において、採用プロセスを悪用したサイバー攻撃がセキュリティインフラの運用変更を余儀なくさせる事例として注目される可能性がある。",
+      "content_at": "2026-12-20T06:31:06.295717+09:00"
+    }
+  ],
+  "updated_at": "2026-12-20T06:31:06.295717+09:00"
+}
