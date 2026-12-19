@@ -66,7 +66,51 @@
       "summary": "GPT-Live-1.2がChatGPTおよびOpenAI APIに導入され、フルデュプレックス動画に対応した。ユーザーが共有した映像を見ながら、リアルタイムで音声を聞いて応答できる。",
       "impact": "リアルタイムの視覚情報と音声による対話が可能になることで、遠隔サポートや教育分野などのユーザー体験が向上すると考えられる。",
       "content_at": "2026-12-19T06:30:53.711097+09:00"
+    },
+    {
+      "image": "https://modulovalue.com/assets/posts/bugs-in-a-verified-parser/social_preview.png",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-19T13:30:47.661922+09:00",
+      "title": "Anthropic社の検証済みRattleパーサーにおける3つのバグ",
+      "summary": "形式検証されたRattleパーサーの文法において、本来受け入れられるべき3種類のプログラムが拒否される問題が確認された。",
+      "impact": "パーサーの信頼性に影響が出る可能性がある。検証済みのソフトウェアにおいても実装上の不備が生じることが改めて示唆された。",
+      "content_at": "2026-12-19T13:30:47.661922+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-19T13:30:47.661922+09:00",
+      "title": "M5 Max搭載MacBook上のLinuxでCyberpunk 2077が70fpsで動作",
+      "summary": "M5 Maxチップを搭載したMacBookにおいて、Linux環境下でゲーム「Cyberpunk 2077」が70fpsで動作可能であることが確認された。",
+      "impact": "LinuxおよびMac上のゲーム環境における高いパフォーマンスの可能性を示す。将来的にAppleシリコン搭載機でのゲーム利用者が増加する可能性がある。",
+      "content_at": "2026-12-19T13:30:47.661922+09:00"
+    },
+    {
+      "image": "https://dev.meta.ai/social/og-build-with-muse.png",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-19T13:30:47.661922+09:00",
+      "title": "ローカルLLM「Muse Glimmer 1.5」公開",
+      "summary": "Muse Glimmer 1.5は30B規模のローカル環境向けオープンモデルである。エージェント機能とコーディング性能に優れている。",
+      "impact": "個人のPCで高性能なAIモデルを実行可能になるため、プライバシーを重視する開発者や環境におけるAI活用が促進される可能性がある。",
+      "content_at": "2026-12-19T13:30:47.661922+09:00"
+    },
+    {
+      "image": "https://dev.meta.ai/social/og-build-with-muse.png",
+      "url": "https://dev.meta.ai/models/muse-video",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-19T13:30:47.661922+09:00",
+      "title": "動画生成AI「Muse Video 2」発表",
+      "summary": "Muse Video 2は、アイデアや画像、既存の映像から動画を生成・編集できるツールである。登場人物や動き、音などを細かく制御できる。",
+      "impact": "映像制作の効率化や高度な加工が個人レベルでも可能になる可能性がある。一方で、ディープフェイクや著作権物の無断生成といった課題に対処する必要性が高まるとみられる。",
+      "content_at": "2026-12-19T13:30:47.661922+09:00"
     }
   ],
-  "updated_at": "2026-12-19T06:30:53.711097+09:00"
+  "updated_at": "2026-12-19T13:30:47.661922+09:00"
 }
