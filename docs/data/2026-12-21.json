@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-21",
+  "articles": [
+    {
+      "image": "https://opengraph.githubassets.com/78943db9b1aad37d13d3aebf70141052f0e4b5b575a0438b9153eea4085259d3/deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3fs",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-21T06:30:48.312504+09:00",
+      "title": "高性能分散ファイルシステム「3FS」",
+      "summary": "AIの学習および推論処理の課題に対処するために設計された、高性能な分散ファイルシステムである。deepseek-aiによって公開された。",
+      "impact": "AIモデルのトレーニング効率が向上し、大規模言語モデルの開発期間が短縮される可能性がある。",
+      "content_at": "2026-12-21T06:30:48.312504+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-21T06:30:48.312504+09:00",
+      "title": "Mistral 5のアーキテクチャに関する技術メモ",
+      "summary": "Mistral 5のアーキテクチャに関する技術的なメモである。",
+      "impact": "エンジニアや研究者がMistral 5の設計思想を理解し、今後のAIモデル開発や応用に役立てられる可能性がある。",
+      "content_at": "2026-12-21T06:30:48.312504+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-21T06:30:48.312504+09:00",
+      "title": "17年間放置されていたmacOSのバグ",
+      "summary": "macOSに17年前から存在するバグについて解説されている。",
+      "impact": "長期間修正されていなかった脆弱性や不具合が明らかになることで、システムの信頼性に影響を与える可能性がある。",
+      "content_at": "2026-12-21T06:30:48.312504+09:00"
+    },
+    {
+      "image": "https://paul.koeck.dev/og/gemini-chat-titles.png",
+      "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-21T06:30:48.312504+09:00",
+      "title": "Geminiのチャットタイトルが流出する不具合",
+      "summary": "Geminiのチャットタイトル更新情報が、ユーザーIDやGoogleアカウントを必要とせずに外部から閲覧可能な状態であった。ブラウザ上で他者のチャットタイトルが表示されていた。",
+      "impact": "ユーザーのプライバシー保護に対する懸念が高まり、Googleのデータ管理体制やセキュリティに対する信頼が揺らぐ可能性がある。",
+      "content_at": "2026-12-21T06:30:48.312504+09:00"
+    },
+    {
+      "image": "https://s3files.core77.com/blog/images/lead_n_spotlight/1858065_lead_400_145995_.jpg",
+      "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-21T06:30:48.312504+09:00",
+      "title": "オーストラリア発の荷締めツール「Load Choker」",
+      "summary": "トラックの荷崩れ事故を防ぐための新しい荷締めツールが紹介されている。不適切な荷締めによる事故の危険性が指摘されている。",
+      "impact": "このツールが普及すれば、輸送現場での荷崩れ事故が減少し、安全性が向上する可能性がある。",
+      "content_at": "2026-12-21T06:30:48.312504+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://luxir.org/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-21T06:30:48.312504+09:00",
+      "title": "オープンソースの検索エンジン「Luxir」",
+      "summary": "Luxirは全文検索、ベクトル検索、ファセット検索に加え、分析機能を単一のリクエストで実行できるオープンソースの検索エンジンである。高速化を重視して設計されている。",
+      "impact": "高速なデータ処理を必要とするシステムにおいて、検索と分析の効率を大幅に向上させる可能性がある。",
+      "content_at": "2026-12-21T06:30:48.312504+09:00"
+    }
+  ],
+  "updated_at": "2026-12-21T06:30:48.312504+09:00"
+}
