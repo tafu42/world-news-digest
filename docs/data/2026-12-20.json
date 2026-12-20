@@ -110,7 +110,62 @@
       "summary": "ソフトウェアのクラフトマンシップと品質に関するブログである。",
       "impact": "ソフトウェア開発の実践者に対して、品質向上のための新たな視点や手法を提示する役割を果たすとみられる。",
       "content_at": "2026-12-20T13:30:49.516830+09:00"
+    },
+    {
+      "image": "https://colinhacks.com/content-mappers/prism.png",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-20T21:30:50.131421+09:00",
+      "title": "TypeScript 7.1で「Content Mapper API」が導入",
+      "summary": "TypeScript 7.1に、SQLやCSS Modules、Vue、GraphQLなどの非TSファイルを型定義するためのプラグインシステム「Content Mappers」が追加された。この機能はtscに直接組み込まれている。",
+      "impact": "非TSファイルの型安全性が向上し、開発効率が高まると考えられる。",
+      "content_at": "2026-12-20T21:30:50.131421+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.dcaulfield.com/memorisation-chatgpt",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-20T21:30:50.131421+09:00",
+      "title": "記憶の重要性について",
+      "summary": "知識や情報の習得において、記憶することの重要性を説いている。",
+      "impact": "デジタル化が進む現代において、人間の記憶というスキルの価値が改めて議論される可能性がある。",
+      "content_at": "2026-12-20T21:30:50.131421+09:00"
+    },
+    {
+      "image": "https://mightycamera.com/og/pro.png",
+      "url": "https://mightycamera.com/pro",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-20T21:30:50.131421+09:00",
+      "title": "ドローン・ロボット向けLiDAR搭載の小型カメラ",
+      "summary": "1280×800のカラーグローバルシャッターRGBカメラに、Time-of-Flight LiDAR、オンボードVIO、深度アップスケーリング機能を1枚の小型ボードに統合した製品である。",
+      "impact": "自律走行ロボットやドローンの機体小型化や空間認識精度の向上に寄与するとみられる。",
+      "content_at": "2026-12-20T21:30:50.131421+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/836e86640226b4c95702a507fbba625545660e604c894683c795fe63896b1cd7/jordanful/supergif",
+      "url": "https://github.com/jordanful/supergif",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-20T21:30:50.131421+09:00",
+      "title": "Rustで開発されたGIFエンコーダー「Supergif」",
+      "summary": "1989年以来のGIF89a形式を維持しつつ、Rustで記述されたGIFエンコーダー「Supergif」が公開された。従来の品質を維持しながら、ファイルサイズを26〜32%削減できる。",
+      "impact": "Webサイトの読み込み高速化やデータ通信量の削減に貢献する可能性がある。",
+      "content_at": "2026-12-20T21:30:50.131421+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-20T21:30:50.131421+09:00",
+      "title": "Cloudflare、フィンガープリント回避を試みるユーザーをブロック",
+      "summary": "Cloudflareが、ユーザーの識別情報を特定するフィンガープリントを回避しようとするユーザーをブロックした。この措置により、同社サービスを利用するサイトでのアクセス制御が強化される。",
+      "impact": "Webサイトのセキュリティ管理が向上する一方で、プライバシー保護のために追跡回避を試みる一部のユーザーのアクセスが制限される可能性がある。",
+      "content_at": "2026-12-20T21:30:50.131421+09:00"
     }
   ],
-  "updated_at": "2026-12-20T13:30:49.516830+09:00"
+  "updated_at": "2026-12-20T21:30:50.131421+09:00"
 }
