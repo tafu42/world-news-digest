@@ -66,7 +66,51 @@
       "summary": "偽の採用面接が発端となった侵害事件を受け、1PasswordがLinuxデバイスの使用を停止する。",
       "impact": "企業において、採用プロセスを悪用したサイバー攻撃がセキュリティインフラの運用変更を余儀なくさせる事例として注目される可能性がある。",
       "content_at": "2026-12-20T06:31:06.295717+09:00"
+    },
+    {
+      "image": "https://compute.cheap/og.png?v=2",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-20T13:30:49.516830+09:00",
+      "title": "安価で高速な非検閲版DeepSeek v4.1 Flashが登場",
+      "summary": "非検閲版DeepSeek V4.1 Flashがリリースされ、トークンあたりのコストが大幅に抑制された。95.2%のキャッシュ効率時、100万トークンあたりのコストは0.0094ドルである。",
+      "impact": "開発者や企業にとって、安価な大規模言語モデルの選択肢が増えることで、AI導入コストの低減につながる可能性がある。",
+      "content_at": "2026-12-20T13:30:49.516830+09:00"
+    },
+    {
+      "image": "https://api.alphaxiv.org/open-graph/v1/paper/2612.birch-and-swinnerton-dyer-rank-conjecture.png?v=2",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-20T13:30:49.516830+09:00",
+      "title": "楕円曲線に関するバーチ・スウィンナートン＝ダイアー予想のランク問題を証明",
+      "summary": "すべての有理数体上の楕円曲線に対し、そのランクがL関数の1における零点の位数と一致することを証明した。これにより、バーチ・スウィンナートン＝ダイアー予想のランクに関する等式が確立された。",
+      "impact": "数論における難問の解決に向けた重要な一歩であり、数学界における楕円曲線研究に大きな進展をもたらすと考えられる。",
+      "content_at": "2026-12-20T13:30:49.516830+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-20T13:30:49.516830+09:00",
+      "title": "Claude APIの料金支払いを避ける手法の提案",
+      "summary": "Claude APIの利用料金を支払わない方法について言及されている。",
+      "impact": "APIの利用コストを削減しようとする開発者に関心を持たれる可能性があるが、利用規約や提供側の対応次第では、代替サービスへの移行が検討される動きにつながる可能性がある。",
+      "content_at": "2026-12-20T13:30:49.516830+09:00"
+    },
+    {
+      "image": "https://unsung.aresluna.org/_media/the-idea-was-so-cool-i-just-had-to-try-it/ogimage.jpg",
+      "url": "https://unsung.aresluna.org/the-idea-was-so-cool-i-just-had-to-try-it/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-20T13:30:49.516830+09:00",
+      "title": "ソフトウェア工学と品質に関するブログ記事",
+      "summary": "ソフトウェアのクラフトマンシップと品質に関するブログである。",
+      "impact": "ソフトウェア開発の実践者に対して、品質向上のための新たな視点や手法を提示する役割を果たすとみられる。",
+      "content_at": "2026-12-20T13:30:49.516830+09:00"
     }
   ],
-  "updated_at": "2026-12-20T06:31:06.295717+09:00"
+  "updated_at": "2026-12-20T13:30:49.516830+09:00"
 }
