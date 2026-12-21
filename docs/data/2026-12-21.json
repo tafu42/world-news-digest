@@ -121,7 +121,51 @@
       "summary": "日本のスマートフォンに関する新法が施行されてから1年が経過した。アプリの手数料が低下し、ブラウザや検索エンジンを切り替えた利用者は4%となった。",
       "impact": "今後も利用者の選択肢が広がることで市場の競争が促進され、さらなるサービス改善や料金低下につながる可能性がある。",
       "content_at": "2026-12-21T13:31:00.406031+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-21T21:30:53.604778+09:00",
+      "title": "Servoプロジェクトとウェブプラットフォームの改善",
+      "summary": "Servoプロジェクトの取り組みと、ウェブプラットフォームの改善について述べられている。",
+      "impact": "Servoの改善により、ブラウザ技術やウェブプラットフォームの標準性能が向上する可能性がある。",
+      "content_at": "2026-12-21T21:30:53.604778+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-21T21:30:53.604778+09:00",
+      "title": "Anthropicに対する他社技術利用への懸念",
+      "summary": "Anthropicに対して、他者から学んだことへの還元方法が不適切であるという指摘がなされている。",
+      "impact": "AI企業の開発プロセスにおける著作権や知的財産の扱いに関する議論が活発化する可能性がある。",
+      "content_at": "2026-12-21T21:30:53.604778+09:00"
+    },
+    {
+      "image": "https://image-generator.buttondown.email/api/emphasize-subject?subject=Formal%20Methods%20Theater&amp;author=Computer%20Things&amp;date=2026-12-10&amp;img=",
+      "url": "https://buttondown.com/hillelwayne/archive/formal-methods-theater/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-21T21:30:53.604778+09:00",
+      "title": "形式手法の運用に関する問題提起",
+      "summary": "形式手法の適用が、周囲の時間を浪費している可能性があると指摘している。",
+      "impact": "ソフトウェア開発における形式手法の導入コストや運用のあり方について再考を促す可能性がある。",
+      "content_at": "2026-12-21T21:30:53.604778+09:00"
+    },
+    {
+      "image": "https://actionmeshv2.rsabathier.com/videos/social/preview.jpg?v=40f7118e3e",
+      "url": "https://actionmeshv2.rsabathier.com/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-21T21:30:53.604778+09:00",
+      "title": "ActionMeshV2：長尺4D生成のための自己教師あり3D形状分解",
+      "summary": "ビデオからアニメーション化されたメッシュや3Dガウス表現を生成する、自己教師あり学習による3D形状分解手法「ActionMeshV2」について紹介している。",
+      "impact": "映像編集や3Dコンテンツ制作の効率が大幅に向上する可能性がある。",
+      "content_at": "2026-12-21T21:30:53.604778+09:00"
     }
   ],
-  "updated_at": "2026-12-21T13:31:00.406031+09:00"
+  "updated_at": "2026-12-21T21:30:53.604778+09:00"
 }
