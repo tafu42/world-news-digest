@@ -66,7 +66,62 @@
       "summary": "Luxirは全文検索、ベクトル検索、ファセット検索に加え、分析機能を単一のリクエストで実行できるオープンソースの検索エンジンである。高速化を重視して設計されている。",
       "impact": "高速なデータ処理を必要とするシステムにおいて、検索と分析の効率を大幅に向上させる可能性がある。",
       "content_at": "2026-12-21T06:30:48.312504+09:00"
+    },
+    {
+      "image": "https://verne.sh/goodbye-anthropic/og.png",
+      "url": "https://verne.sh/goodbye-anthropic/",
+      "category": "海外IT",
+      "time": "13:31",
+      "collected_at": "2026-12-21T13:31:00.406031+09:00",
+      "title": "AnthropicのClaude利用者が有料サブスクリプションを全解約へ",
+      "summary": "2024年3月からClaudeに多額の費用と時間を投じてきた利用者が、すべてのサブスクリプションを解約しデータをエクスポートした。アプリの削除も行っている。",
+      "impact": "個人のユーザーによる特定のAIサービス離れが示された事例である。他のユーザーの利用継続にも影響を与える可能性がある。",
+      "content_at": "2026-12-21T13:31:00.406031+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+      "category": "海外IT",
+      "time": "13:31",
+      "collected_at": "2026-12-21T13:31:00.406031+09:00",
+      "title": "Anthropicが提唱するAIガードレールのあり方",
+      "summary": "Anthropicは、法律で強制され暗号技術によって検証されるAIのガードレールという構想を掲げている。",
+      "impact": "AIの安全性確保における法規制と技術的検証の重要性が高まるとみられる。今後のAI開発における標準的な指針となる可能性がある。",
+      "content_at": "2026-12-21T13:31:00.406031+09:00"
+    },
+    {
+      "image": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-gl/insights/ey-a-man-tends-a-bonsai-tree-with-pink-leaves-background.jpg",
+      "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+      "category": "海外IT",
+      "time": "13:31",
+      "collected_at": "2026-12-21T13:31:00.406031+09:00",
+      "title": "EY調査：AIエージェントの出力確認に過半数の従業員が苦労",
+      "summary": "世界70カ国以上を対象としたEYの調査で、58%の従業員がAIエージェントの出力内容を確認する作業に多大な労力を要していることが判明した。従業員のAI導入スピードに対し、組織の業務設計が追いついていない現状が示されている。",
+      "impact": "企業の生産性向上には、AI活用に適した業務プロセスの再構築が不可欠になると考えられる。効率化を目的としたAI導入がかえって業務負荷を増大させるリスクを浮き彫りにしている。",
+      "content_at": "2026-12-21T13:31:00.406031+09:00"
+    },
+    {
+      "image": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/21/958774293_1163474376604259_7236808922808770640_n.jpg",
+      "url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "category": "海外IT",
+      "time": "13:31",
+      "collected_at": "2026-12-21T13:31:00.406031+09:00",
+      "title": "バングラデシュの複数銀行がサイバー攻撃リスク対応でデジタルサービスを停止",
+      "summary": "バングラデシュのソナリ銀行やアグラニ銀行など複数の銀行が、サイバー攻撃のリスクに対処するためにデジタルサービスを停止した。",
+      "impact": "銀行利用者への決済や送金サービスに支障が出る可能性がある。金融機関におけるサイバーセキュリティ対策の重要性が改めて強調されるとみられる。",
+      "content_at": "2026-12-21T13:31:00.406031+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "category": "海外IT",
+      "time": "13:31",
+      "collected_at": "2026-12-21T13:31:00.406031+09:00",
+      "title": "日本のスマートフォン新法から1年：アプリ手数料は低下、ブラウザや検索エンジンの切り替えは4%",
+      "summary": "日本のスマートフォンに関する新法が施行されてから1年が経過した。アプリの手数料が低下し、ブラウザや検索エンジンを切り替えた利用者は4%となった。",
+      "impact": "今後も利用者の選択肢が広がることで市場の競争が促進され、さらなるサービス改善や料金低下につながる可能性がある。",
+      "content_at": "2026-12-21T13:31:00.406031+09:00"
     }
   ],
-  "updated_at": "2026-12-21T06:30:48.312504+09:00"
+  "updated_at": "2026-12-21T13:31:00.406031+09:00"
 }
