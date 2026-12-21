@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-22",
+  "articles": [
+    {
+      "image": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-22T06:30:51.331804+09:00",
+      "title": "Claude Opus 5.6およびSonnet 5.6が登場",
+      "summary": "Claude Opus 5.6は複雑なコーディングや3D設計に対応し、Claude Sonnet 5.6は日常的な業務報告やバグ修正の品質向上を目指して提供される。",
+      "impact": "業務効率化を支援するAIモデルが強化されることで、エンジニアやビジネスパーソンの作業生産性が向上する可能性がある。",
+      "content_at": "2026-12-22T06:30:51.331804+09:00"
+    },
+    {
+      "image": "https://www.jonat.li/og?title=don%27t%20cancel%20your%20subscriptions%2C%20open-source%20your%20traces",
+      "url": "https://www.jonat.li/writing/share-your-traces",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-22T06:30:51.331804+09:00",
+      "title": "AIのトレースデータを公開することの重要性",
+      "summary": "Anthropicのサブスクリプションを解約するよりも、コーディングエージェントのトレースを公開することの方が重要であると説いている。これにより、オープンラボとフロントラボ間のデータ格差を埋めることができる。",
+      "impact": "開発者が自身の作業データを公開することで、オープンソースAIの研究開発が加速する可能性がある。",
+      "content_at": "2026-12-22T06:30:51.331804+09:00"
+    },
+    {
+      "image": "https://pi.dev/social.png",
+      "url": "https://pi.dev/roam",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-22T06:30:51.331804+09:00",
+      "title": "ブラウザベースの共有スペース「Pi Roam」",
+      "summary": "Pi Roamは、PCやスマートフォンなどブラウザを利用できるあらゆるデバイスで、作業や生活スタイルに合わせてソフトウェアを構築できる共有スペースである。",
+      "impact": "デバイスを問わず柔軟にソフトウェア開発や作業環境の構築が可能になるため、個人の作業スタイルに応じた開発の効率化が進むとみられる。",
+      "content_at": "2026-12-22T06:30:51.331804+09:00"
+    },
+    {
+      "image": "https://antigravity.google/og/blog/antigravity-mobile.jpg?v=50ece920d7",
+      "url": "https://antigravity.google/blog/antigravity-mobile/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-22T06:30:51.331804+09:00",
+      "title": "モバイル版「Google Antigravity」の提供開始",
+      "summary": "Google AntigravityがAndroidおよびiOS向けのネイティブアプリとして利用可能になった。",
+      "impact": "モバイルデバイスから同サービスへアクセスしやすくなることで、ユーザー層が拡大する可能性がある。",
+      "content_at": "2026-12-22T06:30:51.331804+09:00"
+    },
+    {
+      "image": "https://www.frontiermodelforum.org/uploads/2023/10/image.jpg",
+      "url": "https://www.frontiermodelforum.org/updates/announcement-nvidia-and-spacexsi-join-the-frontier-model-forum/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-22T06:30:51.331804+09:00",
+      "title": "NVIDIAとSpaceXSIがFrontier Model Forumに参加",
+      "summary": "Frontier Model Forum（FMF）は、新たにNVIDIAとSpaceXSIがメンバーとして加わったことを発表した。AIシステムの性能向上に伴い、業界全体で安全性の確保に向けた一貫したアプローチを構築することが求められている。",
+      "impact": "主要なテクノロジー企業が連携することで、AIの安全性基準の策定や管理体制の強化が促進されると考えられる。",
+      "content_at": "2026-12-22T06:30:51.331804+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-22T06:30:51.331804+09:00",
+      "title": "Fable 5.2およびOpus 5.5を利用するべき理由はないとする指摘",
+      "summary": "AIモデルの優位性は品質、コスト、処理速度の3つの指標で評価される。Agent Duelのリーダーボードにおいて、Fable 5.2とOpus 5.5はこれら全ての指標で他のモデルに劣っている。",
+      "impact": "特定のモデルが既存の指標で優位性を示せない場合、利用者は他のより効率的なモデルを選択するようになる可能性がある。",
+      "content_at": "2026-12-22T06:30:51.331804+09:00"
+    }
+  ],
+  "updated_at": "2026-12-22T06:30:51.331804+09:00"
+}
