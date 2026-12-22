@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-23",
+  "articles": [
+    {
+      "image": "https://cdn.mos.cms.futurecdn.net/Jkcf4vREwVndatuiiyXndd-1920-80.png",
+      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-23T06:30:50.528297+09:00",
+      "title": "スペースXのStarship、初のロケット回収に成功",
+      "summary": "2026年最後の打ち上げとなるStarship Flight 16において、スペースXが軌道ロケットの完全回収を初めて達成した。これは歴史的な出来事となった。",
+      "impact": "ロケットの再利用技術が向上し、宇宙輸送コストのさらなる削減につながる可能性がある。",
+      "content_at": "2026-12-23T06:30:50.528297+09:00"
+    },
+    {
+      "image": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-23T06:30:50.528297+09:00",
+      "title": "ミストラルAIが科学研究チーム「Mistral Discovery」を発足",
+      "summary": "ミストラルAIは、物理学、化学、数学の研究者を支援するため、オープンなモデルやデータセット、ツールを構築する新研究チーム「Mistral Discovery」を設立した。",
+      "impact": "科学分野でのAI活用が加速し、研究の効率化や新たな発見が促進される可能性がある。",
+      "content_at": "2026-12-23T06:30:50.528297+09:00"
+    },
+    {
+      "image": "https://openrouter.ai/blog/images/verified-zdr.png",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-23T06:30:50.528297+09:00",
+      "title": "OpenRouterがゼロデータ保持機能「Verified ZDR」を発表",
+      "summary": "OpenRouterは、独立した監査や厳格なリスク管理審査を通過したプロバイダー向けに、データ保持をゼロにする新しいティア「Verified ZDR」を導入した。",
+      "impact": "ユーザーのプライバシー保護が強化され、データセキュリティを重視する企業やプロジェクトの利用が促進される可能性がある。",
+      "content_at": "2026-12-23T06:30:50.528297+09:00"
+    },
+    {
+      "image": "https://www.eff.org/files/banner_library/ai-scraping-v6-crt.jpg",
+      "url": "https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-23T06:30:50.528297+09:00",
+      "title": "ニューヨーク州知事が「ステルスクローラー保護法案」に拒否権を発動",
+      "summary": "ニューヨーク州のキャシー・ホークル知事は、自動ツールによる情報収集の際、運営者の身元や目的の開示を義務付ける「ステルスクローラー保護法案」に拒否権を発動した。",
+      "impact": "公開ウェブ上での情報収集が制限されず、これまで通り自動ツールを用いた調査やデータ解析が継続できるとみられる。",
+      "content_at": "2026-12-23T06:30:50.528297+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/bcad19d5e280aca750e24d1b08f2201adc48c73b78c672683d6e9046ed51b8e8/anomalyco/blood",
+      "url": "https://github.com/anomalyco/blood",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-23T06:30:50.528297+09:00",
+      "title": "プログラミング言語「Blood」がGitHubで公開",
+      "summary": "開発者のanomalycoが、あらゆる構築に向けた非常に高速な言語である「Blood」をGitHubで公開した。ユーザーはGitHubのアカウントを作成することで開発に貢献できる。",
+      "impact": "特定のソフトウェア開発において処理速度の向上に寄与する可能性がある。",
+      "content_at": "2026-12-23T06:30:50.528297+09:00"
+    },
+    {
+      "image": "https://skepticalscience.com/public/assets/images/og/button_sks_200.jpg",
+      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-23T06:30:50.528297+09:00",
+      "title": "AIが環境に与える悪影響は従来の見解より大きいことが判明",
+      "summary": "複数の研究により、AIが気候に与える悪影響がこれまでに認識されていたよりも大きいことが判明した。",
+      "impact": "今後、AI技術の開発や利用において、環境負荷を低減するためのより厳格な規制や対策が求められるようになる可能性がある。",
+      "content_at": "2026-12-23T06:30:50.528297+09:00"
+    }
+  ],
+  "updated_at": "2026-12-23T06:30:50.528297+09:00"
+}
