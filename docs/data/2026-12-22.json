@@ -66,7 +66,62 @@
       "summary": "AIモデルの優位性は品質、コスト、処理速度の3つの指標で評価される。Agent Duelのリーダーボードにおいて、Fable 5.2とOpus 5.5はこれら全ての指標で他のモデルに劣っている。",
       "impact": "特定のモデルが既存の指標で優位性を示せない場合、利用者は他のより効率的なモデルを選択するようになる可能性がある。",
       "content_at": "2026-12-22T06:30:51.331804+09:00"
+    },
+    {
+      "image": "https://claude.ai/images/claude_ogimage.png",
+      "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-22T13:30:52.520570+09:00",
+      "title": "「そのトークナイザーは渡せない」という回答",
+      "summary": "AIアシスタントのClaudeを通じて共有された「そのトークナイザーは渡せない」という趣旨の内容である。",
+      "impact": "AIモデルの内部仕様やデータの秘匿性に関する議論が注目される可能性がある。",
+      "content_at": "2026-12-22T13:30:52.520570+09:00"
+    },
+    {
+      "image": "https://kimi-img.kimi.ai/pub/slides/kimi-fs/managed-assets/3ef3e780-1564-4652-bc42-698e775fc476.webp?x-tos-process=image%2Fresize%2Cm_fill%2Cw_1200%2Ch_630",
+      "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-22T13:30:52.520570+09:00",
+      "title": "Kimi K3.2 Flashが発表",
+      "summary": "100万トークンのコンテキストウィンドウを備え、画像や動画の入力をネイティブでサポートする日常業務向けモデル「Kimi K3.2 Flash」が登場した。",
+      "impact": "軽量かつ多機能なモデルの普及により、日常的なタスクにおけるAI活用の利便性が向上すると考えられる。",
+      "content_at": "2026-12-22T13:30:52.520570+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-22T13:30:52.520570+09:00",
+      "title": "DeepSeekの価格設定がAnthropicの規制関与に影響か",
+      "summary": "DeepSeekの価格設定が、Anthropicによる政府規制への働きかけに影響を与えている可能性があるという指摘がなされている。",
+      "impact": "AI業界における競争価格が政策立案や規制の枠組みに影響を与える可能性がある。",
+      "content_at": "2026-12-22T13:30:52.520570+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://kevinnbass.github.io/anthropic-network-money-congress/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-22T13:30:52.520570+09:00",
+      "title": "現職の連邦議会議員とAnthropicの繋がり",
+      "summary": "現職の連邦議会議員がAnthropic社と関係を有していることが指摘されている。",
+      "impact": "政治と民間AI企業との関係性が、今後のAI関連法案の議論において精査される可能性がある。",
+      "content_at": "2026-12-22T13:30:52.520570+09:00"
+    },
+    {
+      "image": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+      "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-22T13:30:52.520570+09:00",
+      "title": "Anthropicが新モデル「Claude 5.6 Sonnet」と「Claude 5.6 Opus」を発表",
+      "summary": "Anthropicは新たに「Claude 5.6 Sonnet」と「Claude 5.6 Opus」という2つのモデルをリリースした。価格は前モデルと据え置かれている。",
+      "impact": "同モデルの導入により、AIユーザーは従来と同じコストで新しい性能を利用できるようになるとみられる。",
+      "content_at": "2026-12-22T13:30:52.520570+09:00"
     }
   ],
-  "updated_at": "2026-12-22T06:30:51.331804+09:00"
+  "updated_at": "2026-12-22T13:30:52.520570+09:00"
 }
