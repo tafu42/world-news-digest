@@ -121,7 +121,29 @@
       "summary": "Anthropicは新たに「Claude 5.6 Sonnet」と「Claude 5.6 Opus」という2つのモデルをリリースした。価格は前モデルと据え置かれている。",
       "impact": "同モデルの導入により、AIユーザーは従来と同じコストで新しい性能を利用できるようになるとみられる。",
       "content_at": "2026-12-22T13:30:52.520570+09:00"
+    },
+    {
+      "image": "https://cdn.comentr.com/0150CPNGZR000000000C0MENTR/media/content_image/v1/42b92f4df503695e83c2046ac09566a3631b23db4276c2da5c6fb2dbefc01442.0H5NSXXKV3874VHFJTTPR4B631/p1-s4012x736/w1080.webp",
+      "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+      "category": "海外IT",
+      "time": "21:31",
+      "collected_at": "2026-12-22T21:31:10.216535+09:00",
+      "title": "Claudeが自身のウェブサイトのXSS監査を拒否",
+      "summary": "Claudeが「Defense Access」を理由に、自身のウェブサイトに対するXSS監査の完了を拒否した。この制限により一部のユーザー体験に影響が出ている。",
+      "impact": "AIモデルのセキュリティ監査に対する制約が、開発者のツール利用に支障をきたす可能性があるとみられる。",
+      "content_at": "2026-12-22T21:31:10.216535+09:00"
+    },
+    {
+      "image": "https://substackcdn.com/image/fetch/$s_!G3G-!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F04f9e3fb-b1a0-441d-a4f4-90d26df91524_1920x1080.png",
+      "url": "https://www.virtu.is/p/simulated-violin",
+      "category": "海外IT",
+      "time": "21:31",
+      "collected_at": "2026-12-22T21:31:10.216535+09:00",
+      "title": "シミュレートされたバイオリン",
+      "summary": "機械学習や録音されたサンプル、信号処理を使用しないバイオリンのシミュレーション技術について言及されている。",
+      "impact": "従来の技術に依存しない新しい音響生成手法が、楽器のシミュレーション分野に新たなアプローチをもたらす可能性があると考えられる。",
+      "content_at": "2026-12-22T21:31:10.216535+09:00"
     }
   ],
-  "updated_at": "2026-12-22T13:30:52.520570+09:00"
+  "updated_at": "2026-12-22T21:31:10.216535+09:00"
 }
