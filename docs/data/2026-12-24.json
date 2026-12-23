@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-24",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://eieio.games/shellvetica/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-24T06:30:49.029146+09:00",
+      "title": "フォント内で動作するポータブルOS「Shellvetica」",
+      "summary": "Shellveticaは、フォント内部で実行されるポータブルなオペレーティングシステムである。",
+      "impact": "フォントファイルが実行環境になり得るという新しい技術的アプローチとして、ファイルフォーマットの概念を拡張する可能性がある。",
+      "content_at": "2026-12-24T06:30:49.029146+09:00"
+    },
+    {
+      "image": "https://www.adriankrebs.ch/_astro/hn-lab-sentiment.R3C1LzCI.png",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-24T06:30:49.029146+09:00",
+      "title": "Hacker NewsのAIラボおよびモデルに対する感情分析ツール",
+      "summary": "Anthropicに対する感情の変化を定量化するため、AIラボとモデルごとの感情を追跡する分類器を開発した。",
+      "impact": "コミュニティ内での特定のAI技術に対する評価を客観的に把握し、トレンドの分析に役立てられる可能性がある。",
+      "content_at": "2026-12-24T06:30:49.029146+09:00"
+    },
+    {
+      "image": "",
+      "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-24T06:30:49.029146+09:00",
+      "title": "1980年代のクリスマス音楽チップの解析（2021年）",
+      "summary": "1980年代の小さな音楽再生チップをリバースエンジニアリングした記事である。",
+      "impact": "古い電子回路の構造を理解することで、当時のハードウェア技術への知見が深まるものとみられる。",
+      "content_at": "2026-12-24T06:30:49.029146+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-24T06:30:49.029146+09:00",
+      "title": "Rustで最適化されたCUDAライブラリの性能を上回る",
+      "summary": "CPU向けに記述したRustコードをGPU上で高速に動作させ、CUDAライブラリの性能を上回る結果を得た。",
+      "impact": "GPUプログラミングにおいて、従来のCUDAに代わるRustの選択肢が広がる可能性がある。",
+      "content_at": "2026-12-24T06:30:49.029146+09:00"
+    },
+    {
+      "image": "https://e2b.dev/api/og?title=Firecracker%20vs.%20gVisor%20for%20AI%20Agent%20Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-24T06:30:49.029146+09:00",
+      "title": "AIエージェント向けサンドボックス：FirecrackerとgVisorの比較",
+      "summary": "AIエージェントのサンドボックス利用におけるFirecrackerとgVisorを比較する。隔離性能やLinux・Docker互換性、GPUサポート、一時停止・再開機能などの観点から解説している。",
+      "impact": "開発者がAIエージェントの安全な実行環境を選択する際の指針となる可能性がある。適切なサンドボックスの導入により、AIエージェント実行時のセキュリティが向上するとみられる。",
+      "content_at": "2026-12-24T06:30:49.029146+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/8492332844082607cd57453fe5d0724696e9947c9efe53dae42864aea6807256/erfanzar/inferrax",
+      "url": "https://github.com/erfanzar/inferrex",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-24T06:30:49.029146+09:00",
+      "title": "Appleシリコン向けLLM推論エンジン「Inferrax」が登場",
+      "summary": "RustとMetal 4.1で構築されたAppleシリコン用の推論エンジンInferraxが公開された。95B MoEモデルを約23GBのメモリで実行可能である。",
+      "impact": "Appleシリコン搭載端末において、大規模なモデルをより効率的に動かせるようになる可能性がある。メモリ消費を抑えることで、より幅広い環境で高度なAIモデルの活用が進むとみられる。",
+      "content_at": "2026-12-24T06:30:49.029146+09:00"
+    }
+  ],
+  "updated_at": "2026-12-24T06:30:49.029146+09:00"
+}
