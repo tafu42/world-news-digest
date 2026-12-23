@@ -88,7 +88,73 @@
       "summary": "クリント・イーストウッド氏が96歳で死去した。",
       "impact": "映画界における長年の功績が改めて称賛され、多くのファンや関係者に深い悲しみを与えることになるとみられる。",
       "content_at": "2026-12-23T13:30:50.269955+09:00"
+    },
+    {
+      "image": "https://platform.kimi.ai/og.png?v=1",
+      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-23T21:30:51.540717+09:00",
+      "title": "Kimi K3.2 Flash APIが公開",
+      "summary": "推論能力、ストリーミング、視覚入力、ツール呼び出しに対応した高速かつコスト効率の高いKimi K3.2 Flash APIが公開された。100万トークンのコンテキストウィンドウを備えている。",
+      "impact": "開発者が低コストで高度なAI機能を日常業務に導入しやすくなると考えられる。",
+      "content_at": "2026-12-23T21:30:51.540717+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8",
+      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-23T21:30:51.540717+09:00",
+      "title": "UTM 5がApple仮想化環境に対応",
+      "summary": "UTM 5においてスナップショットや使い捨ての仮想マシン（VM）機能が導入された。macOS上のWindows 11向けに、試験的なDirectXグラフィックスアクセラレーションのサポートも開始された。",
+      "impact": "macOSユーザーがWindows用アプリやゲームをより円滑に実行できるようになる可能性がある。",
+      "content_at": "2026-12-23T21:30:51.540717+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.endorlabs.com/learn/bro-your-ai-is-leaking-we-found-two-security-vulnerabilities-in-pewdiepies-odysseus-ai-workspace",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-23T21:30:51.540717+09:00",
+      "title": "PewDiePieのAIワークスペースに脆弱性が見つかる",
+      "summary": "PewDiePieのOdysseus AIワークスペースにて、2つのセキュリティ脆弱性が発見された。",
+      "impact": "当該ワークスペースを利用しているユーザーに対し、セキュリティリスクが生じる可能性がある。",
+      "content_at": "2026-12-23T21:30:51.540717+09:00"
+    },
+    {
+      "image": "https://xenaproject.wordpress.com/wp-content/uploads/2020/05/cropped-twitchpfc.png?w=200",
+      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-23T21:30:51.540717+09:00",
+      "title": "純粋数学における博士号制度の再考",
+      "summary": "純粋数学における博士号制度について、真剣に再考する必要があるという認識が公然の秘密となっている。制度のあり方を問う声が多く上がっている。",
+      "impact": "将来的に数学の研究環境や博士課程の教育システムが見直される可能性がある。",
+      "content_at": "2026-12-23T21:30:51.540717+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-23T21:30:51.540717+09:00",
+      "title": "Baldur's Gate IIについて",
+      "summary": "Baldur's Gate IIに関する情報である。",
+      "impact": "本タイトルのみが示されているため、具体的な社会への影響を評価することはできない。",
+      "content_at": "2026-12-23T21:30:51.540717+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-23T21:30:51.540717+09:00",
+      "title": "Microsoftによる14億棟の建物データ",
+      "summary": "Microsoftが14億棟の建物データを扱っている。",
+      "impact": "地図情報や都市計画の分析精度が向上する可能性がある。",
+      "content_at": "2026-12-23T21:30:51.540717+09:00"
     }
   ],
-  "updated_at": "2026-12-23T13:30:50.269955+09:00"
+  "updated_at": "2026-12-23T21:30:51.540717+09:00"
 }
