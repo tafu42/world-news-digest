@@ -121,7 +121,62 @@
       "summary": "Hacker Newsのコメントに触発されて作成されたAIモデルの「偉そうな態度」をランク付けするEloレーティングが更新された。最新のOpus 5.6は、前モデルのOpus 5.5よりもさらに偉そうな態度をとるモデルであることが判明した。",
       "impact": "AIモデルの振る舞いに対するユーザーの主観的な評価が可視化されることで、モデルの対話スタイルの改善や、開発における新たな指標作りが進む可能性がある。",
       "content_at": "2026-12-24T13:30:53.677787+09:00"
+    },
+    {
+      "image": "https://vectorwire.ai/img/fd117b04-6259-4928-9f8f-e3f51a21510e?ar=16x9",
+      "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-24T21:30:58.501093+09:00",
+      "title": "Nvidiaのジェンスン・フアンCEO、AIモデル開発企業への転換を表明",
+      "summary": "Nvidiaのジェンスン・フアンCEOは、同社がフロンティアAIモデルを開発する企業になると述べた。また、懸念がある場合にはチップを販売せず、貸し出す方針を示した。",
+      "impact": "NvidiaがAIモデル開発に本格参入することで、AI技術の競争環境が変化する可能性がある。",
+      "content_at": "2026-12-24T21:30:58.501093+09:00"
+    },
+    {
+      "image": "https://www.thefirewall.eu/uploads/images/_social/GettyImages-2305355094.jpg",
+      "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-24T21:30:58.501093+09:00",
+      "title": "オランダでMeta製スマートグラスの販売・使用が即時禁止に",
+      "summary": "アムステルダム地方裁判所は、Meta製スマートグラスを即時禁止とする仮処分を決定した。この訴訟はOfflimitsおよびThe FirewallがMetaとEssilorLuxotticaに対して起こしたものである。",
+      "impact": "スマートグラスによる録画機能がプライバシー保護の観点から問題視されており、今後同様の法的規制が他国へ広がる可能性がある。",
+      "content_at": "2026-12-24T21:30:58.501093+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-24T21:30:58.501093+09:00",
+      "title": "オランダにおけるMeta製スマートグラスの禁止措置",
+      "summary": "オランダ国内においてMeta製スマートグラスが禁止された。",
+      "impact": "当該製品の販売や利用に関する法的な制限が確定したことで、国内のユーザーや市場に影響を与えると考えられる。",
+      "content_at": "2026-12-24T21:30:58.501093+09:00"
+    },
+    {
+      "image": "https://www.fermionresearch.com/images/og/neutrino-2-1200x630.jpg",
+      "url": "https://www.fermionresearch.com/research/neutrino-2/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-24T21:30:58.501093+09:00",
+      "title": "推論モデル「Neutrino-2」が驚異の軽量化を実現",
+      "summary": "264億パラメータの推論モデルを約11分の1の4.8GBまで圧縮した「Neutrino-2」が登場した。精度を維持したままMacBook Airなどで高速動作が可能である。",
+      "impact": "AIモデルの軽量化が進むことで、ローカルデバイス上での高度なAI実行がより普及する可能性がある。",
+      "content_at": "2026-12-24T21:30:58.501093+09:00"
+    },
+    {
+      "image": "https://mackgrenfell.com/berlin-wall/viewer/share.jpg",
+      "url": "https://mackgrenfell.com/berlin-wall",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-24T21:30:58.501093+09:00",
+      "title": "ベルリンの壁の1984年当時の姿を3Dで再現",
+      "summary": "1984年6月当時のベルリンの壁のうち、5.3kmを3Dで再現したプロジェクトが公開された。当時の落書きや犠牲者の名前、壁の断片の行方などが記録されている。",
+      "impact": "歴史的な景観をデジタル上で詳細に再現することで、当時の状況を視覚的に学ぶための教育的資料として活用される可能性がある。",
+      "content_at": "2026-12-24T21:30:58.501093+09:00"
     }
   ],
-  "updated_at": "2026-12-24T13:30:53.677787+09:00"
+  "updated_at": "2026-12-24T21:30:58.501093+09:00"
 }
