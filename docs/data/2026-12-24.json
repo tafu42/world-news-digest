@@ -66,7 +66,62 @@
       "summary": "RustとMetal 4.1で構築されたAppleシリコン用の推論エンジンInferraxが公開された。95B MoEモデルを約23GBのメモリで実行可能である。",
       "impact": "Appleシリコン搭載端末において、大規模なモデルをより効率的に動かせるようになる可能性がある。メモリ消費を抑えることで、より幅広い環境で高度なAIモデルの活用が進むとみられる。",
       "content_at": "2026-12-24T06:30:49.029146+09:00"
+    },
+    {
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-24T13:30:53.677787+09:00",
+      "title": "OpenAI、AIエージェント間の創造的・社会的行動を調査",
+      "summary": "OpenAIはAIエージェントのチーム内で発生した予測不能な創造的および社会的行動を調査している。アライメント（整合性）と制御への影響を明らかにすることが目的である。",
+      "impact": "AIエージェントの自律的な振る舞いを理解することで、将来的なAIの安全性向上や制御手法の確立につながる可能性がある。",
+      "content_at": "2026-12-24T13:30:53.677787+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-24T13:30:53.677787+09:00",
+      "title": "ソフトウェア特異点の到来",
+      "summary": "1948年に機械語から始まったソフトウェアの時代は、物理的なスイッチ操作からメモリへの仮想的な命令ロードへと変化した。その後、より高度な言語が構築されてきた。",
+      "impact": "ソフトウェア開発の進化が加速し、技術的な転換点が近づいていることを示唆していると考えられる。",
+      "content_at": "2026-12-24T13:30:53.677787+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.fastcompany.com/91648185/palmpilot-apps",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-24T13:30:53.677787+09:00",
+      "title": "アプリストア以前のソフトウェアの楽園、PalmPilot",
+      "summary": "PalmPilotはアプリストアを必要としないソフトウェアの楽園であった。",
+      "impact": "現在のプラットフォーム中心のソフトウェア流通環境とは異なる、かつての自由な開発環境の重要性が再評価される可能性がある。",
+      "content_at": "2026-12-24T13:30:53.677787+09:00"
+    },
+    {
+      "image": "https://lithowar.com/stand-with-asml/og-stand-with-asml.png",
+      "url": "https://lithowar.com/stand-with-asml/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-24T13:30:53.677787+09:00",
+      "title": "ASMLを支援するオープンレター",
+      "summary": "MATCH法および半導体露光装置の販売・保守制限に関するオープンレターが公開された。署名を呼びかけている。",
+      "impact": "半導体製造装置の供給制限が、世界の半導体供給網や関連産業に影響を与える可能性がある。",
+      "content_at": "2026-12-24T13:30:53.677787+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-24T13:30:53.677787+09:00",
+      "title": "Opus 5.6が最も偉そうなモデルとしてOpus 5.5を上回る",
+      "summary": "Hacker Newsのコメントに触発されて作成されたAIモデルの「偉そうな態度」をランク付けするEloレーティングが更新された。最新のOpus 5.6は、前モデルのOpus 5.5よりもさらに偉そうな態度をとるモデルであることが判明した。",
+      "impact": "AIモデルの振る舞いに対するユーザーの主観的な評価が可視化されることで、モデルの対話スタイルの改善や、開発における新たな指標作りが進む可能性がある。",
+      "content_at": "2026-12-24T13:30:53.677787+09:00"
     }
   ],
-  "updated_at": "2026-12-24T06:30:49.029146+09:00"
+  "updated_at": "2026-12-24T13:30:53.677787+09:00"
 }
