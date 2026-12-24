@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-25",
+  "articles": [
+    {
+      "image": "https://img.semafor.com/4657f89ce21a870b257e104ead9824d490bb88de-5602x3735.jpg?rect=0,398,5602,2941&amp;w=1200&amp;h=630&amp;q=75&amp;auto=format",
+      "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-25T06:30:44.649351+09:00",
+      "title": "オープンソースAIの支持者たちがワシントンでの対立に備える",
+      "summary": "オープンソースAIの支持者たちが連立を形成する動きを見せている。関係者の一人が、現在は連立構築の段階にあると語った。",
+      "impact": "AI規制を巡る政策議論において、オープンソース開発コミュニティの声が政治的な影響力を持つ可能性がある。",
+      "content_at": "2026-12-25T06:30:44.649351+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/2b74b0635c62d95138f94e92b278dd47a550741bad63d1585dd3f6a5ba7b9c2b/openai/codex/issues/70477",
+      "url": "https://github.com/openai/codex/issues/70477",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-25T06:30:44.649351+09:00",
+      "title": "OpenAI CodexがMIDIや楽譜による楽曲制作を拒否するように変更",
+      "summary": "OpenAIのモデルであるCodexが、MIDIや楽譜、コードを通じたオリジナル楽曲の作曲を拒否するようになった。この事象は特定のバージョンのCLI環境において報告されている。",
+      "impact": "AIを用いた楽曲制作ツールとしての利便性に一部制限がかかる可能性がある。",
+      "content_at": "2026-12-25T06:30:44.649351+09:00"
+    },
+    {
+      "image": "https://github.githubassets.com/assets/gist-og-image-54fd7dc0713e.png",
+      "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-25T06:30:44.649351+09:00",
+      "title": "オープンモデルの利用開始方法",
+      "summary": "GitHub Gist上に、オープンモデルの利用を開始するための手順が公開された。このコンテンツでは、コードやメモの共有が行われている。",
+      "impact": "開発者がオープンモデルを導入するためのリソースとして活用されると考えられる。",
+      "content_at": "2026-12-25T06:30:44.649351+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-25T06:30:44.649351+09:00",
+      "title": "AMD RDNA3 GPU用Metalドライバを搭載したArm版Hackintosh",
+      "summary": "Armアーキテクチャ上で動作し、AMD RDNA3 GPU向けのMetalドライバを備えたMac環境が報告された。",
+      "impact": "非公式なハードウェア構成でのmacOS動作に関する知見が深まる可能性がある。",
+      "content_at": "2026-12-25T06:30:44.649351+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-25T06:30:44.649351+09:00",
+      "title": "CIAメキシコ支局とJFK暗殺事件の未公開記録",
+      "summary": "CIAメキシコ支局に関するJFK暗殺事件の最後の未公開記録について述べられている。この記録が事件の解明においてどのような情報を含むかが焦点である。",
+      "impact": "公開される情報の詳細次第では、事件に関する議論が再び活性化する可能性がある。",
+      "content_at": "2026-12-25T06:30:44.649351+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://arjunbajaj.com/roc-is-sans-io/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-25T06:30:44.649351+09:00",
+      "title": "Rocにおけるsans-ioの採用",
+      "summary": "Rocという技術または環境において、sans-ioが導入されている。これは特定のプログラミングパラダイムの適用を示唆している。",
+      "impact": "Rocの利用者は入出力処理の設計における柔軟性が高まると考えられる。",
+      "content_at": "2026-12-25T06:30:44.649351+09:00"
+    }
+  ],
+  "updated_at": "2026-12-25T06:30:44.649351+09:00"
+}
