@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-26",
+  "articles": [
+    {
+      "image": "https://freenet.org/images/og-card.png",
+      "url": "https://freenet.org/about/news/freenet-1-0/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-26T06:30:48.735100+09:00",
+      "title": "Freenet 1.0がリリース",
+      "summary": "ワールド・ワイド・ウェブの分散型代替システムであるFreenet 1.0が公開された。このシステムはユーザーのコンピュータによって共同でホストされる。",
+      "impact": "既存の集中型ネットワークに依存しない情報共有が進み、インターネットの検閲耐性が強化される可能性がある。",
+      "content_at": "2026-12-26T06:30:48.735100+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://mpov.timmorgan.org/i-built-a-ruby-compiler-part-2/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-26T06:30:48.735100+09:00",
+      "title": "Rubyコンパイラの自作",
+      "summary": "Ruby言語のコンパイラを自作したという報告がなされた。",
+      "impact": "Ruby言語の処理系に関する技術的な知見が共有され、今後の言語実行環境の最適化に向けた議論が深まる可能性がある。",
+      "content_at": "2026-12-26T06:30:48.735100+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://docs.inference.coop/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-26T06:30:48.735100+09:00",
+      "title": "Inference Cooperativeについて",
+      "summary": "Inference Cooperativeに関する情報が公開された。",
+      "impact": "詳細が不明なため、今後の具体的な活動内容や技術的発表が注目される。",
+      "content_at": "2026-12-26T06:30:48.735100+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-26T06:30:48.735100+09:00",
+      "title": "宇宙飛行士が国際宇宙ステーション（ISS）の修理のためクリスマスイブに船外活動を実施",
+      "summary": "国際宇宙ステーション（ISS）を修理するため、宇宙飛行士がクリスマスイブに船外活動を行った。",
+      "impact": "ISSの運用継続に向けた重要なメンテナンスが実施された。安定した運用が維持されることで、宇宙空間での科学研究が円滑に進むと考えられる。",
+      "content_at": "2026-12-26T06:30:48.735100+09:00"
+    },
+    {
+      "image": "https://austinhenley.com/blog/images/peaybasic.png",
+      "url": "https://austinhenley.com/blog/challengingprojects.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-26T06:30:48.735100+09:00",
+      "title": "プログラマーが挑戦すべき難易度の高いプロジェクト",
+      "summary": "プログラマーが取り組むべき挑戦的なプロジェクトについて紹介している。",
+      "impact": "プログラマーのスキルアップを促すきっかけになる可能性がある。",
+      "content_at": "2026-12-26T06:30:48.735100+09:00"
+    },
+    {
+      "image": "https://discourse.nixos.org/uploads/default/original/3X/a/5/a5e0d7873e3d34aecf874c577c91a1c06490f436.svg",
+      "url": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-26T06:30:48.735100+09:00",
+      "title": "NixOSノートPCでバックドアプログラムを発見",
+      "summary": "NixOSノートPC上で、管理外のファイルを含むバックドアらしきプログラムを発見した。該当するファイルはGo言語のバイナリおよびsystemd関連ファイルである。",
+      "impact": "特定のLinux環境においてセキュリティ上のリスクが懸念される。利用者がシステム内の予期せぬ実行ファイルの有無を精査するきっかけになるとみられる。",
+      "content_at": "2026-12-26T06:30:48.735100+09:00"
+    }
+  ],
+  "updated_at": "2026-12-26T06:30:48.735100+09:00"
+}
