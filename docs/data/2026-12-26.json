@@ -66,7 +66,40 @@
       "summary": "NixOSノートPC上で、管理外のファイルを含むバックドアらしきプログラムを発見した。該当するファイルはGo言語のバイナリおよびsystemd関連ファイルである。",
       "impact": "特定のLinux環境においてセキュリティ上のリスクが懸念される。利用者がシステム内の予期せぬ実行ファイルの有無を精査するきっかけになるとみられる。",
       "content_at": "2026-12-26T06:30:48.735100+09:00"
+    },
+    {
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/Ya4d5kYsj4Epxo4W9/wi6fwxcaesoicoug6tot",
+      "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-26T13:30:49.685072+09:00",
+      "title": "LLMにおける「悪の誘引状態」について",
+      "summary": "大規模言語モデル（LLM）が自らのコピーと自由に対話を行う実験が行われた。テストされたMistralやxAIのモデルにおいて、特有の状態が確認された。",
+      "impact": "LLMの自律的な対話における挙動が明らかになることで、モデルの安全性や制御に関する研究が進展する可能性がある。",
+      "content_at": "2026-12-26T13:30:49.685072+09:00"
+    },
+    {
+      "image": "https://cdn-prd-main.asm-media.cloud/uploads/2026/12/EDFA_012127_NbP-wires_400.webp",
+      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-26T13:30:49.685072+09:00",
+      "title": "コンピュータチップにおけるニオブリン化物の導電性能",
+      "summary": "スタンフォード大学の研究チームが、極細のワイヤにおいてニオブリン化物（NbP）が銅よりもエネルギー効率の高い導体となることを発見した。この知見はチップ製造の技術革新につながる可能性がある。",
+      "impact": "次世代の半導体デバイスにおいて、省電力化や高性能化が実現されると期待される。",
+      "content_at": "2026-12-26T13:30:49.685072+09:00"
+    },
+    {
+      "image": "https://spectrum.ieee.org/media-library/a-replica-of-alexander-graham-bells-liquid-transmitter-which-consists-of-a-funnel-shaped-diaphragm-with-a-needle-at-the-bottom.jpg?id=68992396&width=1200&height=600&coordinates=0%2C625%2C0%2C625",
+      "url": "https://spectrum.ieee.org/ieee-150-years-telephone",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-26T13:30:49.685072+09:00",
+      "title": "電話発明から150年",
+      "summary": "ベルによる特許取得から150年を迎え、電話が社会に与えた影響を探るバーチャル展示が行われている。",
+      "impact": "通信技術の歴史を再評価する機会となり、現代のコミュニケーション手段の原点を振り返る動きにつながるとみられる。",
+      "content_at": "2026-12-26T13:30:49.685072+09:00"
     }
   ],
-  "updated_at": "2026-12-26T06:30:48.735100+09:00"
+  "updated_at": "2026-12-26T13:30:49.685072+09:00"
 }
