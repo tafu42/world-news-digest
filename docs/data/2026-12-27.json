@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-27",
+  "articles": [
+    {
+      "image": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-27T06:30:49.251707+09:00",
+      "title": "オープンモデルの性能向上、最先端AIに11ヶ月遅れで追従",
+      "summary": "400億パラメータ未満のオープンウェイトモデルが、最先端AIの性能に平均11.2ヶ月の遅れで到達していることがEpoch Capabilities Indexで示された。最先端AIの能力を再現するオープンモデルの登場が加速している。",
+      "impact": "今後、個人や小規模な組織でも高性能なAIを安価に利用できるようになることで、AI技術の民主化と開発競争がさらに激化する可能性がある。",
+      "content_at": "2026-12-27T06:30:49.251707+09:00"
+    },
+    {
+      "image": "https://ukpirateradio.co.uk/static/share.png",
+      "url": "https://ukpirateradio.co.uk/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-27T06:30:49.251707+09:00",
+      "title": "英海賊ラジオ局のアーカイブサイトが開設",
+      "summary": "イギリスに存在した1,400もの海賊ラジオ局を検索できるアーカイブサイトが公開された。マップやガイドを通じて、オフショア放送からジャングル、ガレージ、グライムに至る歴史をたどることができる。",
+      "impact": "当時の音楽文化や放送史を記録する貴重な資料として、音楽研究や文化遺産の保存に寄与するとみられる。",
+      "content_at": "2026-12-27T06:30:49.251707+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-27T06:30:49.251707+09:00",
+      "title": "放射性金属を除去する新薬、初の臨床試験で忍容性を確認",
+      "summary": "放射性金属を体内から除去するために開発された経口薬が、初めて行われた人間での臨床試験において良好な忍容性を示した。",
+      "impact": "今後、放射線汚染に関連する健康被害や事故発生時の治療手段として、医療現場で活用される可能性がある。",
+      "content_at": "2026-12-27T06:30:49.251707+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-27T06:30:49.251707+09:00",
+      "title": "Proxmox VEに脆弱性、コンテナユーザーがホストのroot権限を奪取可能に",
+      "summary": "Proxmox VEにおいて、コンテナコンソールのユーザーがホストマシンのroot権限でコマンドを実行できてしまう欠陥が確認された。",
+      "impact": "該当システムを利用する環境において、不正アクセスや権限昇格によるセキュリティ侵害が発生する恐れがある。管理者は速やかな対応が求められる。",
+      "content_at": "2026-12-27T06:30:49.251707+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-27T06:30:49.251707+09:00",
+      "title": "アレクサンドロス大王がアリストテレスから教えを受けた学校で小石のモザイク画を発見",
+      "summary": "アレクサンドロス大王がアリストテレスに師事した学校の敷地内で、小石を用いたモザイク画が発見された。この場所はかつての教育の拠点として知られている。",
+      "impact": "古代教育の歴史的背景に関する理解が深まる可能性がある。当時の芸術様式や生活文化を研究する上で重要な資料となることが期待される。",
+      "content_at": "2026-12-27T06:30:49.251707+09:00"
+    },
+    {
+      "image": "https://rysana.com/og?title=FTLC&amp;description=FTLC+is+a+fast+C+and+C%2B%2B+compiler.&amp;token=6JGAVIPSlrN3sQOrduPwW4o2mdMUz2A8VUTnOuENaUs",
+      "url": "https://rysana.com/ftlc",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-27T06:30:49.251707+09:00",
+      "title": "C/C++用高速コンパイラ「FTLC」",
+      "summary": "FTLCは、CおよびC++言語のための高速なコンパイラである。",
+      "impact": "ソフトウェア開発におけるビルド時間の短縮に寄与する可能性がある。コンパイル速度の向上により、開発効率が改善されるとみられる。",
+      "content_at": "2026-12-27T06:30:49.251707+09:00"
+    }
+  ],
+  "updated_at": "2026-12-27T06:30:49.251707+09:00"
+}
