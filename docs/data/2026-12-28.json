@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-28",
+  "articles": [
+    {
+      "image": "",
+      "url": "http://chunkofcoal.com/posts/gpu-json/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-28T06:30:59.850437+09:00",
+      "title": "GPUにおけるJSONパースアルゴリズム「JSON Huang」",
+      "summary": "汎用GPUを用いたJSONパース処理に関するアルゴリズムの概要が解説されている。本稿はその第1部である。",
+      "impact": "GPUを活用した高速なJSON処理が可能になることで、大規模なデータ解析やリアルタイム処理の効率が向上する可能性がある。",
+      "content_at": "2026-12-28T06:30:59.850437+09:00"
+    },
+    {
+      "image": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/hero_hu_d742049834cbf8a0.jpg",
+      "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-28T06:30:59.850437+09:00",
+      "title": "技術の民主化と未来への障壁",
+      "summary": "筆者は技術を本来平等の機会を提供するものと捉え、努力次第で仕組みを再現できると考えてきた。しかし、現在の状況に対して懸念を述べている。",
+      "impact": "技術のオープン性や学習の機会が失われることで、個人のスキル向上や技術革新のスピードに影響が出る可能性がある。",
+      "content_at": "2026-12-28T06:30:59.850437+09:00"
+    },
+    {
+      "image": "https://epoch.ai/assets/images/data-insights/nvidia-euv-capacity-share/t-nvidia-euv-capacity-share.png",
+      "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-28T06:30:59.850437+09:00",
+      "title": "NvidiaのAIチップ、世界のEUV露光装置能力の6〜9%を占有",
+      "summary": "NvidiaのAIチップ製造におけるEUV露光装置の占有率が、2023年の1%から6〜9%まで上昇した。",
+      "impact": "先端半導体の製造能力がAI向けに集中することで、他の電子機器向け半導体の供給やコストに影響が及ぶ可能性がある。",
+      "content_at": "2026-12-28T06:30:59.850437+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://tinyapps.org/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-28T06:30:59.850437+09:00",
+      "title": "1.44MB以下のソフトを網羅する「Tinyapps.org」",
+      "summary": "Tinyapps.orgは、WindowsおよびMac向けに1.44MB以下の軽量ソフトウェアを収集したカタログサイトである。",
+      "impact": "リソース制限のある環境や古いPCにおいて、超軽量なソフトウェアを探すユーザーの利便性が維持されると考えられる。",
+      "content_at": "2026-12-28T06:30:59.850437+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-28T06:30:59.850437+09:00",
+      "title": "第40回Chaos Communication Congress：Model_Citizens",
+      "summary": "第40回Chaos Communication Congressが開催され、テーマは「Model_Citizens」となっている。",
+      "impact": "技術者やセキュリティ専門家が一堂に会することで、情報セキュリティやテクノロジーの新たな知見が共有される可能性がある。",
+      "content_at": "2026-12-28T06:30:59.850437+09:00"
+    }
+  ],
+  "updated_at": "2026-12-28T06:30:59.850437+09:00"
+}
