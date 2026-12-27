@@ -66,7 +66,51 @@
       "summary": "FTLCは、CおよびC++言語のための高速なコンパイラである。",
       "impact": "ソフトウェア開発におけるビルド時間の短縮に寄与する可能性がある。コンパイル速度の向上により、開発効率が改善されるとみられる。",
       "content_at": "2026-12-27T06:30:49.251707+09:00"
+    },
+    {
+      "image": "https://dam-prod.media.mit.edu/thumb/2026/07/20/Screenshot%202026-07-20%20at%2010.03.11PM.png.1400x1400.png",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-27T13:30:48.411577+09:00",
+      "title": "任意形状を花柄で塗りつぶす新アルゴリズム",
+      "summary": "任意の形状を、生成された花柄で隙間なく埋める新しいアルゴリズムが発表された。タイポグラフィへの応用が可能である。",
+      "impact": "タイポグラフィやデザイン制作において、複雑な形状を装飾する作業が効率化される可能性がある。",
+      "content_at": "2026-12-27T13:30:48.411577+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/18a0f69e39f644e0ea3bab3ca645b4d52c7b03ed315b8f855d9f06cdc86b6926/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "url": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-27T13:30:48.411577+09:00",
+      "title": "2026年版IRS Schedule C対応の銀行CSV分類スクリプト",
+      "summary": "銀行やカードのCSVエクスポートデータを、2026年版IRS Schedule Cのカテゴリーに自動分類する無料のPythonスクリプトが公開された。内容の確認が必要な行をフラグ立てする機能も備えている。",
+      "impact": "個人の確定申告作業において、経費分類の手間が軽減されるとみられる。",
+      "content_at": "2026-12-27T13:30:48.411577+09:00"
+    },
+    {
+      "image": "https://res.cloudinary.com/lesswrong-2-0/image/upload/c_limit,w_1200,q_auto,f_jpg/f_auto,q_auto/v1/mirroredImages/iq55dAWX7m2EYP6SZ/wbgpq2uwlov5ucorgozw",
+      "url": "https://www.lesswrong.com/posts/iq55dAWX7m2EYP6SZ/is-buffer-overflow-detection-already-clean-in-qwen3-32b",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-27T13:30:48.411577+09:00",
+      "title": "Qwen3-32Bにおけるバッファオーバーフロー検知能力の検証",
+      "summary": "モデル内部でコードセキュリティ概念がどのように表現されているかを調査するため、バッファオーバーフロー検知機能についての検証が行われている。",
+      "impact": "検証の結果次第では、AIモデルがセキュリティ脆弱性を特定する能力の理解が進む可能性がある。",
+      "content_at": "2026-12-27T13:30:48.411577+09:00"
+    },
+    {
+      "image": "https://zacksiri.dev/posts/i-used-to-place-every-brick.png",
+      "url": "https://zacksiri.dev/posts/i-used-to-place-every-brick/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-27T13:30:48.411577+09:00",
+      "title": "コーディングエージェントによる個人の開発能力の変化",
+      "summary": "かつては手作業で積み上げていた開発も、コーディングエージェントの登場により個人で大きなビジョンを実現可能になった。そのため、個人の野心や集中力、成果物の確認が重要になっている。",
+      "impact": "少人数の開発者がより大規模なプロジェクトを実行できるようになり、ソフトウェア開発の生産性が向上する可能性がある。",
+      "content_at": "2026-12-27T13:30:48.411577+09:00"
     }
   ],
-  "updated_at": "2026-12-27T06:30:49.251707+09:00"
+  "updated_at": "2026-12-27T13:30:48.411577+09:00"
 }
