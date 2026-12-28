@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-29",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-29T06:30:54.379297+09:00",
+      "title": "Linuxのman-pages、資金不足によりメンテナンスが終了",
+      "summary": "資金不足を理由に、Linuxのman-pagesのメンテナンスが終了した。現在、当該プロジェクトは更新されていない。",
+      "impact": "Linuxを利用する開発者やシステム管理者のドキュメント参照に支障が出る可能性がある。今後はコミュニティによる代替プロジェクトの立ち上げや、メンテナンス体制の再構築が必要となるかもしれない。",
+      "content_at": "2026-12-29T06:30:54.379297+09:00"
+    },
+    {
+      "image": "https://de-claude.net/art/cover.jpg",
+      "url": "https://de-claude.net/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-29T06:30:54.379297+09:00",
+      "title": "Claudeからの離脱：現状と背景",
+      "summary": "Claudeからのユーザー離脱が注目されている。研究制限、アカウント停止、不服申し立てといった最新の動向や、代替サービスの比較、データのエクスポートおよび解約方法が解説されている。",
+      "impact": "生成AIプラットフォーム間の競争が激化し、ユーザーが利便性や制限の緩やかなサービスを選択する傾向が強まる可能性がある。各社は利用規約の運用改善やサービス品質の向上が求められると考えられる。",
+      "content_at": "2026-12-29T06:30:54.379297+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/55f893de0605f5e5f02dd0dc8c397cae930095a64925f305459caa8f447b827e/LayoutXML/Umber-Finch-check",
+      "url": "https://github.com/LayoutXML/Umber-Finch-check",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-29T06:30:54.379297+09:00",
+      "title": "Claude Desktopの隠されたデバイスチェック機能について",
+      "summary": "Claude Desktopに搭載された隠れたデバイスチェック機能が実行されたか、またインストールされているかを確認する方法が提示されている。",
+      "impact": "ユーザーのセキュリティやプライバシーに対する懸念が示される可能性がある。開発元に対しては、ソフトウェアの挙動の透明性を確保することが求められるようになるだろう。",
+      "content_at": "2026-12-29T06:30:54.379297+09:00"
+    },
+    {
+      "image": "https://pdr-assets.b-cdn.net/features/countdown/2027/2027-opengraph.jpg",
+      "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-29T06:30:54.379297+09:00",
+      "title": "2027年にパブリックドメインとなる作品の展望",
+      "summary": "毎年1月1日に新たな著作物がパブリックドメイン（公有）となる。2027年にパブリックドメイン入りする注目作品が紹介されている。",
+      "impact": "著作権保護期間が満了した作品は誰でも自由に利用可能となるため、文化的な二次創作や再利用が活発化するとみられる。",
+      "content_at": "2026-12-29T06:30:54.379297+09:00"
+    },
+    {
+      "image": "https://repository-images.githubusercontent.com/1492355998/c19f4932-8d42-43ad-aeaa-0de4e45ad043",
+      "url": "https://github.com/fournarin/claymation",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-29T06:30:54.379297+09:00",
+      "title": "Three.js用クレイアニメーション制作ツール「Claymation」",
+      "summary": "描いた絵をクレイアニメーションのように動かせるThree.js向けのストップモーションキットが公開された。コーディングエージェント向けの機能も含まれている。",
+      "impact": "Web開発において、手軽に粘土風のアニメーションを実装できるようになり、Webサイトの表現の幅が広がる可能性がある。",
+      "content_at": "2026-12-29T06:30:54.379297+09:00"
+    },
+    {
+      "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&amp;h=630&amp;fit=crop&amp;auto=format",
+      "url": "https://lava.security/blog/ansible-galaxy-compromise",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-29T06:30:54.379297+09:00",
+      "title": "Ansible公式レジストリで重大なゼロデイ脆弱性が発覚",
+      "summary": "LavaがAnsibleの公式レジストリで悪用されたゼロデイ脆弱性を発見した。世界中の組織におけるサプライチェーンのリスクとなる。",
+      "impact": "Ansibleを使用する組織は保有するコレクションの検証が求められる。この脆弱性を悪用した攻撃により、関連システムへ影響が及ぶ可能性がある。",
+      "content_at": "2026-12-29T06:30:54.379297+09:00"
+    }
+  ],
+  "updated_at": "2026-12-29T06:30:54.379297+09:00"
+}
