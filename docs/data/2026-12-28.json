@@ -55,7 +55,62 @@
       "summary": "第40回Chaos Communication Congressが開催され、テーマは「Model_Citizens」となっている。",
       "impact": "技術者やセキュリティ専門家が一堂に会することで、情報セキュリティやテクノロジーの新たな知見が共有される可能性がある。",
       "content_at": "2026-12-28T06:30:59.850437+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-28T13:30:52.490187+09:00",
+      "title": "Linux環境におけるM4 Max搭載MacBook Proのバッテリー駆動時間が向上",
+      "summary": "16インチのM4 Max MacBook ProでLinuxを動作させた際、消費電力を32%から64%削減することに成功した。LinuxおよびMesa等のプロジェクトにおける改善の詳細と変更履歴が公開されている。",
+      "impact": "Mac環境でLinuxを利用するユーザーにとって、実用性が大幅に向上すると考えられる。",
+      "content_at": "2026-12-28T13:30:52.490187+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-28T13:30:52.490187+09:00",
+      "title": "書くことが思考を促す",
+      "summary": "書くという行為が思考を導くという主張に関する記事である。",
+      "impact": "文章作成プロセスが知的な探求に与える影響について、読者の思索を深める可能性がある。",
+      "content_at": "2026-12-28T13:30:52.490187+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://status.ansible.community",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-28T13:30:52.490187+09:00",
+      "title": "Ansible Galaxyが24時間以上ダウン、復旧の目処は立たず",
+      "summary": "Ansible Galaxyのサービスが24時間以上にわたり停止しており、現在も復旧の目処は示されていない。",
+      "impact": "Ansibleを利用する開発現場において、ロールやコレクションの取得ができず、インフラ自動化のワークフローに支障が出る可能性がある。",
+      "content_at": "2026-12-28T13:30:52.490187+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-28T13:30:52.490187+09:00",
+      "title": "AnthropicのエンジニアがClaude Desktopへのトロイの木馬の混入を認める",
+      "summary": "Anthropic社のエンジニアが、Claude Desktopにトロイの木馬を仕込んだことを認めた。",
+      "impact": "ユーザーのセキュリティやプライバシーに対する懸念が高まり、信頼性の確保に関する議論や調査が行われる可能性がある。",
+      "content_at": "2026-12-28T13:30:52.490187+09:00"
+    },
+    {
+      "image": "https://royalsociety.org/-/media/opinions/2026/12/ai-perspectives-ai-in-2050.jpg",
+      "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-28T13:30:52.490187+09:00",
+      "title": "2050年のAI：3つの執着とユートピア",
+      "summary": "ベルンハルト・ショルコフ教授が、2050年のAIの未来について考察している。同教授はAIの展望に関連するテーマを提示している。",
+      "impact": "将来のAI開発における技術的・倫理的な指針が示されることで、今後のAI研究の方向性に影響を与える可能性がある。",
+      "content_at": "2026-12-28T13:30:52.490187+09:00"
     }
   ],
-  "updated_at": "2026-12-28T06:30:59.850437+09:00"
+  "updated_at": "2026-12-28T13:30:52.490187+09:00"
 }
