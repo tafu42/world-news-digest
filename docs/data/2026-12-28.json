@@ -110,7 +110,51 @@
       "summary": "ベルンハルト・ショルコフ教授が、2050年のAIの未来について考察している。同教授はAIの展望に関連するテーマを提示している。",
       "impact": "将来のAI開発における技術的・倫理的な指針が示されることで、今後のAI研究の方向性に影響を与える可能性がある。",
       "content_at": "2026-12-28T13:30:52.490187+09:00"
+    },
+    {
+      "image": "https://ivysly.com/theme/images/card.png",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-28T21:30:48.045906+09:00",
+      "title": "ゲームに対する諦め",
+      "summary": "筆者がゲームに対する自身の心情をまとめた個人的な投稿。内容は整理されておらず、未解決の点があることを断っている。",
+      "impact": "個人の感情的な記録であり、社会への直接的な影響はないと考えられる。",
+      "content_at": "2026-12-28T21:30:48.045906+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-28T21:30:48.045906+09:00",
+      "title": "Thinking Machinesへの参加",
+      "summary": "Thinking Machinesという組織への参加に関する個人的な投稿。記述されている見解はすべて筆者個人のものであるとしている。",
+      "impact": "特定の組織への参加を表明した個人的な報告であり、社会的な影響はないとみられる。",
+      "content_at": "2026-12-28T21:30:48.045906+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.nethack.org/common/index.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-28T21:30:48.045906+09:00",
+      "title": "NetHack 5.0.1のリリース",
+      "summary": "コンピュータゲーム「NetHack」のバージョン5.0.1。",
+      "impact": "既存のゲームの更新であり、プレイヤーコミュニティにおいて利用される可能性がある。",
+      "content_at": "2026-12-28T21:30:48.045906+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://alexandershov.github.io/playing-chess-with-astra-and-fable/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-28T21:30:48.045906+09:00",
+      "title": "AstraおよびFableとのチェス対局",
+      "summary": "AstraとFableとのチェス対局に関する記事。",
+      "impact": "特定の対局に関する記録であり、社会への大きな影響はないと考えられる。",
+      "content_at": "2026-12-28T21:30:48.045906+09:00"
     }
   ],
-  "updated_at": "2026-12-28T13:30:52.490187+09:00"
+  "updated_at": "2026-12-28T21:30:48.045906+09:00"
 }
