@@ -66,7 +66,40 @@
       "summary": "LavaがAnsibleの公式レジストリで悪用されたゼロデイ脆弱性を発見した。世界中の組織におけるサプライチェーンのリスクとなる。",
       "impact": "Ansibleを使用する組織は保有するコレクションの検証が求められる。この脆弱性を悪用した攻撃により、関連システムへ影響が及ぶ可能性がある。",
       "content_at": "2026-12-29T06:30:54.379297+09:00"
+    },
+    {
+      "image": "https://www.yanirnulman.com/og/humane.png",
+      "url": "https://www.yanirnulman.com/humane",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-29T13:30:51.152988+09:00",
+      "title": "Humane社Ai Pinの開発者による振り返り",
+      "summary": "Humane社の初期メンバーとして、Ai Pinの設計から立ち上げに携わった人物が自身の経験を語った。",
+      "impact": "当時の開発プロセスや製品の背景が明かされることで、AIデバイス市場の初期動向を検証する資料となる可能性がある。",
+      "content_at": "2026-12-29T13:30:51.152988+09:00"
+    },
+    {
+      "image": "https://www.mrericsir.com/blog/wp-content/uploads/IMG_1656-scaled.jpeg",
+      "url": "https://www.mrericsir.com/blog/local/its-christmas-lets-visit-the-westfield-san-francisco-centre-mall/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-29T13:30:51.152988+09:00",
+      "title": "閉鎖から1年が経過したサンフランシスコ・センターの内部状況",
+      "summary": "2026年1月に閉鎖されたサンフランシスコ・センターの現在の様子を公開した。閉鎖から1年後の内部の状況が示されている。",
+      "impact": "商業施設の閉鎖が都市の景観や経済に与えた影響について、現地の状況を視覚的に理解する一助となるとみられる。",
+      "content_at": "2026-12-29T13:30:51.152988+09:00"
+    },
+    {
+      "image": "https://substackcdn.com/image/fetch/$s_!hnek!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9dcc0f43-e1dc-4c39-a4ba-023c3bf7cc59_1354x676.png",
+      "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-29T13:30:51.152988+09:00",
+      "title": "DeepSeekエンジニアによるAI競争と未来への考察",
+      "summary": "DeepSeekのエンジニアである劉勝宇氏が、米中のAI競争や人類の未来について振り返るエッセイを公開した。",
+      "impact": "AI開発の最前線にいる技術者の視点が共有されることで、技術革新が社会や国際関係に与える影響についての議論が深まる可能性がある。",
+      "content_at": "2026-12-29T13:30:51.152988+09:00"
     }
   ],
-  "updated_at": "2026-12-29T06:30:54.379297+09:00"
+  "updated_at": "2026-12-29T13:30:51.152988+09:00"
 }
