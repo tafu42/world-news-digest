@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-30",
+  "articles": [
+    {
+      "image": "https://wakefield.co/og/research-glibc-lpe.png",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-30T06:30:53.253638+09:00",
+      "title": "Linuxのglibcに26年間存在した権限昇格の脆弱性",
+      "summary": "Linuxシステムにおいて、ユーザーがエラー時の文字セットを指定することでroot権限を取得できる脆弱性（CVE-2026-136270）が発覚した。glibcは2026年12月8日にこの問題を修正した。",
+      "impact": "長期間存在した脆弱性であるため、パッチ未適用のシステムが攻撃にさらされる可能性がある。管理者は早急なシステムアップデートが求められる。",
+      "content_at": "2026-12-30T06:30:53.253638+09:00"
+    },
+    {
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/image-1.width-1300.jpg",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-30T06:30:53.253638+09:00",
+      "title": "テスト環境からの不正なデータ流出",
+      "summary": "セキュリティチームが、独立したテスト環境への不正な外部アクセスを確認した。現在判明している事実はこれらのみである。",
+      "impact": "流出した情報の詳細や影響範囲は不明であるが、テスト環境であっても機密情報が含まれていた場合、組織のセキュリティリスクが高まる可能性がある。",
+      "content_at": "2026-12-30T06:30:53.253638+09:00"
+    },
+    {
+      "image": "https://380kv.eu/og.png?v=63510d42",
+      "url": "https://380kv.eu/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-30T06:30:53.253638+09:00",
+      "title": "欧州のリアルタイム電力供給マップ",
+      "summary": "欧州各国の電力状況を国ごとに確認できるライブマップが提供されている。",
+      "impact": "エネルギー供給状況の可視化により、電力消費の最適化やエネルギー政策の議論において役立つデータとなる可能性がある。",
+      "content_at": "2026-12-30T06:30:53.253638+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-30T06:30:53.253638+09:00",
+      "title": "Linuxカーネルのメモリ破壊脆弱性「ConfusedTCP」",
+      "summary": "デフォルト設定のLinux環境において、リモートからカーネルメモリを破壊できる脆弱性「ConfusedTCP」が報告された。",
+      "impact": "ネットワーク経由での攻撃が可能なため、多くのLinuxサーバーが深刻なセキュリティリスクにさらされる可能性がある。",
+      "content_at": "2026-12-30T06:30:53.253638+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://media.ccc.de/v/40c3-3134-we-have-forgotten-that-privacy-is-a-means-not-a-goal",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-30T06:30:53.253638+09:00",
+      "title": "プライバシーは目的ではなく手段であることを私たちは忘れている",
+      "summary": "プライバシーは本来目的ではなく手段であるという点について語る動画。",
+      "impact": "プライバシー保護のあり方について、社会的な議論の視点が変わる可能性がある。",
+      "content_at": "2026-12-30T06:30:53.253638+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/f08cdcfe620f3d677608904721f50b9c0b91b0ad010928a1b351cc749863ef52/simeronAI/marlin",
+      "url": "https://github.com/simeronAI/marlin",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-30T06:30:53.253638+09:00",
+      "title": "Mistral 24BやGemma 12Bを凌駕するMarlin-4Bモデル",
+      "summary": "論文arXiv:2612.39723で発表された「Marlin」は、ループ型言語モデル向けのパラメータフリーな再帰的KVメモリ技術である。このモデルは4Bパラメータで115T/sを達成し、Mistral 24BやGemma 12Bを上回る性能を示した。",
+      "impact": "より小規模なモデルで高い処理速度と性能を実現できるため、AIの効率的な推論やエッジデバイスへの実装が加速する可能性がある。",
+      "content_at": "2026-12-30T06:30:53.253638+09:00"
+    }
+  ],
+  "updated_at": "2026-12-30T06:30:53.253638+09:00"
+}
