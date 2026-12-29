@@ -99,7 +99,62 @@
       "summary": "DeepSeekのエンジニアである劉勝宇氏が、米中のAI競争や人類の未来について振り返るエッセイを公開した。",
       "impact": "AI開発の最前線にいる技術者の視点が共有されることで、技術革新が社会や国際関係に与える影響についての議論が深まる可能性がある。",
       "content_at": "2026-12-29T13:30:51.152988+09:00"
+    },
+    {
+      "image": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/PlayStations-Global-Privacy-Policy-Update-email-notifying-players-of-the-revised-terms.png",
+      "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-29T21:30:58.597648+09:00",
+      "title": "ソニーがPlayStationのプライバシーポリシーを改定、AI学習へのデータ利用を明記",
+      "summary": "ソニーはPlayStationのプライバシーポリシーを改定し、プレイヤーの個人情報をAIや機械学習モデルのトレーニングに使用する可能性があると明記した。改定は9月下旬に施行されたが、多くのユーザーへの通知には約3ヶ月を要しており、データ利用を拒否する選択肢も提供されていない。",
+      "impact": "ユーザーのデータ管理に対する透明性が問われる問題となる可能性がある。AI開発におけるデータ利用の許諾範囲について、今後議論が活発化するとみられる。",
+      "content_at": "2026-12-29T21:30:58.597648+09:00"
+    },
+    {
+      "image": "https://docs.gato.txst.edu/779096/w/2000/iHFK-55BSw1T/Figure%2010%20Bullet%20Cluster%20NASA%2011235x4714%2010MB.jpg",
+      "url": "https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-29T21:30:58.597648+09:00",
+      "title": "金星を誤認した過去の軍事的な出来事について",
+      "summary": "ナポレオン時代から第二次世界大戦の防衛時に至るまで、金星が誤認されて混乱を招いた事例が存在する。テキサス州立大学の天文学者ドナルド・オルソン氏が、その歴史的な事例を明らかにした。",
+      "impact": "天体の誤認が歴史的な混乱や軍事的な判断に影響を与えた実態を理解する一助となると考えられる。",
+      "content_at": "2026-12-29T21:30:58.597648+09:00"
+    },
+    {
+      "image": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-29T21:30:58.597648+09:00",
+      "title": "Claudeにおける不正防止テストの削除",
+      "summary": "AIモデル「Claude」から不正防止に関連するテスト機能が削除された。",
+      "impact": "不正防止機能の変更に伴い、サービスの安全性や検知能力に何らかの変動が生じる可能性がある。",
+      "content_at": "2026-12-29T21:30:58.597648+09:00"
+    },
+    {
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&amp;strip=all&amp;crop=0%2C10.732984293194%2C100%2C78.534031413613&amp;w=1200",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-29T21:30:58.597648+09:00",
+      "title": "Anthropicがユーザー端末をスキャンするClaudeの隠し機能を削除",
+      "summary": "Anthropicはユーザーへの明確な通知なしにコンピュータの情報を収集していた「Umber Finch」と呼ばれる未公開モジュールを削除した。このモジュールはユーザーのデバイスをスキャンする機能を備えていた。",
+      "impact": "AIサービスのプライバシー保護および透明性に関する懸念が高まる可能性がある。AI企業によるユーザー端末へのアクセス権限について、監視の目が厳しくなるとみられる。",
+      "content_at": "2026-12-29T21:30:58.597648+09:00"
+    },
+    {
+      "image": "https://openuncensored.com/opengraph-image?9607a8cd821d50a5",
+      "url": "https://openuncensored.com",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-29T21:30:58.597648+09:00",
+      "title": "検閲なしモデル向けOpenRouter",
+      "summary": "検閲のないAIモデルに対応したOpenRouterについて述べられている。",
+      "impact": "検閲の制限を受けないAIモデルの利用が容易になることで、AI利用の自由度が高まる可能性がある。",
+      "content_at": "2026-12-29T21:30:58.597648+09:00"
     }
   ],
-  "updated_at": "2026-12-29T13:30:51.152988+09:00"
+  "updated_at": "2026-12-29T21:30:58.597648+09:00"
 }
