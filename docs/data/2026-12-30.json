@@ -66,7 +66,40 @@
       "summary": "論文arXiv:2612.39723で発表された「Marlin」は、ループ型言語モデル向けのパラメータフリーな再帰的KVメモリ技術である。このモデルは4Bパラメータで115T/sを達成し、Mistral 24BやGemma 12Bを上回る性能を示した。",
       "impact": "より小規模なモデルで高い処理速度と性能を実現できるため、AIの効率的な推論やエッジデバイスへの実装が加速する可能性がある。",
       "content_at": "2026-12-30T06:30:53.253638+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-30T13:30:49.767646+09:00",
+      "title": "Krebsonsecurity.comが17周年を迎える",
+      "summary": "セキュリティニュースサイトであるKrebsonsecurity.comが17周年を迎えた。",
+      "impact": "今後もセキュリティ専門メディアとして、業界の最新動向を伝える情報源としての役割を維持すると考えられる。",
+      "content_at": "2026-12-30T13:30:49.767646+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-30T13:30:49.767646+09:00",
+      "title": "QRコード開発の背景に囲碁の着想",
+      "summary": "日本のエンジニアが開発したQRコードの背後に、父親との囲碁体験からの着想があったことが伝えられている。",
+      "impact": "QRコードの由来が広く認知されることで、日常的な技術に対する親しみや関心が高まる可能性がある。",
+      "content_at": "2026-12-30T13:30:49.767646+09:00"
+    },
+    {
+      "image": "https://hkattelu.com/images/mirage/neon-breaker-zh_hu_6cf982bcfb24e77e.jpg",
+      "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-30T13:30:49.767646+09:00",
+      "title": "なぜ同じようなゲームばかり作られるのか",
+      "summary": "SNSのフィードを開くたびに、似たようなゲームばかりが表示される現状についての疑問が提示されている。",
+      "impact": "ゲーム業界におけるコンテンツの均質化が進む中で、今後市場の多様性や独自性がどのように維持されるのか議論を呼ぶ可能性がある。",
+      "content_at": "2026-12-30T13:30:49.767646+09:00"
     }
   ],
-  "updated_at": "2026-12-30T06:30:53.253638+09:00"
+  "updated_at": "2026-12-30T13:30:49.767646+09:00"
 }
