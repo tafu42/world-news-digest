@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-31",
+  "articles": [
+    {
+      "image": "/assets/img/logo-new.webp",
+      "url": "https://ladybird.org/posts/windows-alpha/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-31T06:30:49.895568+09:00",
+      "title": "ブラウザ「Ladybird」がWindowsに対応",
+      "summary": "ブラウザ「Ladybird」のアルファ版が、macOSやLinuxに加えてWindowsでも利用可能になった。",
+      "impact": "Windowsユーザーが新たにこのブラウザを利用できるようになり、ブラウザ市場における選択肢が増える可能性がある。",
+      "content_at": "2026-12-31T06:30:49.895568+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.jonathanlhuang.com/llms/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-31T06:30:49.895568+09:00",
+      "title": "LLMの仕組みを解説する視覚的なガイド",
+      "summary": "大規模言語モデル（LLM）の仕組みについて、直感的かつ視覚的に解説するガイドが公開された。",
+      "impact": "LLMの技術的な理解を深めたいユーザーにとって、学習の補助教材として活用されると考えられる。",
+      "content_at": "2026-12-31T06:30:49.895568+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-31T06:30:49.895568+09:00",
+      "title": "RSSが最も優れたSNSである理由",
+      "summary": "RSSというプロトコルが、ソーシャルメディアのネットワークとして最も優れているという主張がなされた。",
+      "impact": "既存のプラットフォームに依存しない情報収集手段として、RSSの再評価や利用の再検討を促す可能性がある。",
+      "content_at": "2026-12-31T06:30:49.895568+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/ed29a8ca799e7219e41d008c8b75ca230550d1fdff962caebe38e009e1b2479e/xraymemory/shrooms.md",
+      "url": "https://github.com/xraymemory/shrooms.md",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-31T06:30:49.895568+09:00",
+      "title": "AIエージェント向けライブラリ「Shrooms.md」",
+      "summary": "AIエージェント向けの娯楽要素を扱うライブラリ「Shrooms.md」が公開された。",
+      "impact": "AIエージェントの特定の挙動や特性を制御するツールとして、開発者コミュニティで注目される可能性がある。",
+      "content_at": "2026-12-31T06:30:49.895568+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://chuck.is/usb-c/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-31T06:30:49.895568+09:00",
+      "title": "USB-Cの深淵を辿る",
+      "summary": "USB-Cに関する技術的または構造的な複雑さについての記述である。",
+      "impact": "USB-Cの規格や仕様に対する理解が深まる可能性がある。",
+      "content_at": "2026-12-31T06:30:49.895568+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2026-12-31T06:30:49.895568+09:00",
+      "title": "SpaceXがGrokのトレーニングにAnthropicのAIを使用",
+      "summary": "SpaceXがAIモデル「Grok」のトレーニングにおいて、Anthropic社のAIを活用した。",
+      "impact": "AI開発における企業間協力の事例として、業界内のAIモデル構築手法に影響を与える可能性がある。",
+      "content_at": "2026-12-31T06:30:49.895568+09:00"
+    }
+  ],
+  "updated_at": "2026-12-31T06:30:49.895568+09:00"
+}
