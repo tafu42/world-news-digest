@@ -66,7 +66,51 @@
       "summary": "SpaceXがAIモデル「Grok」のトレーニングにおいて、Anthropic社のAIを活用した。",
       "impact": "AI開発における企業間協力の事例として、業界内のAIモデル構築手法に影響を与える可能性がある。",
       "content_at": "2026-12-31T06:30:49.895568+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://csrc.nist.gov/projects/crypto-transitions",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-31T13:30:53.758107+09:00",
+      "title": "NISTによる暗号アルゴリズムの移行",
+      "summary": "NISTにおける暗号アルゴリズムの移行に関する情報。",
+      "impact": "暗号技術の更新に伴い、関連するシステムやセキュリティ基準の変更が必要となる可能性がある。",
+      "content_at": "2026-12-31T13:30:53.758107+09:00"
+    },
+    {
+      "image": "https://static.independent.co.uk/2026/12/15/09/01M9W7WF1FQQ5D1KJ2WS1AH1AK.jpg?trim=0,0,0,0&width=1200&height=800&crop=1200:800",
+      "url": "https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-31T13:30:53.758107+09:00",
+      "title": "野菜の栄養価が60年前の半分に低下",
+      "summary": "土壌の質の低下により、1960年代以降のパン用小麦品種の3分の1未満しか、推奨される亜鉛の目標値を満たしていない。",
+      "impact": "食料の栄養価低下が進むことで、人々の健康や栄養状態に影響を及ぼす可能性がある。",
+      "content_at": "2026-12-31T13:30:53.758107+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://computerplease.dev/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-31T13:30:53.758107+09:00",
+      "title": "コンピューター、お願い",
+      "summary": "「コンピューター、お願い（Computer, Please）」というタイトルの記事。",
+      "impact": "この情報のみでは詳細な影響を予測することは困難である。",
+      "content_at": "2026-12-31T13:30:53.758107+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2026-12-31T13:30:53.758107+09:00",
+      "title": "Anthropic社がスパイウェアを別のものへ差し替え",
+      "summary": "Anthropic社は、スパイウェア「Umber Finch」を「Glistening Summit」という別のものに置き換えた。",
+      "impact": "AI企業のセキュリティツールや監視技術の運用方針が注目され、プライバシー保護の観点から議論を呼ぶ可能性がある。",
+      "content_at": "2026-12-31T13:30:53.758107+09:00"
     }
   ],
-  "updated_at": "2026-12-31T06:30:49.895568+09:00"
+  "updated_at": "2026-12-31T13:30:53.758107+09:00"
 }
