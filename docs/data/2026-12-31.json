@@ -110,7 +110,51 @@
       "summary": "Anthropic社は、スパイウェア「Umber Finch」を「Glistening Summit」という別のものに置き換えた。",
       "impact": "AI企業のセキュリティツールや監視技術の運用方針が注目され、プライバシー保護の観点から議論を呼ぶ可能性がある。",
       "content_at": "2026-12-31T13:30:53.758107+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/fb56560ec5b6df66f2d356406a3e25da07029a443b0142b9e30a2573845d67ea/DavidBellamy/claude-sift-beacon-evidence",
+      "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-31T21:30:50.993984+09:00",
+      "title": "GitHubリポジトリ「claude-sift-beacon-evidence」への貢献",
+      "summary": "DavidBellamy氏が公開するGitHubリポジトリ「claude-sift-beacon-evidence」の開発に関する案内である。ユーザーはGitHubアカウントを作成することで開発に貢献できる。",
+      "impact": "特定のソフトウェア開発における協力体制が促進されると考えられる。",
+      "content_at": "2026-12-31T21:30:50.993984+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-31T21:30:50.993984+09:00",
+      "title": "スリランカの団体が英国へAI生成のヘイト投稿を拡散",
+      "summary": "スリランカにある「アカデミー」と称する団体が、AIを用いて生成したヘイトコンテンツを英国へ大量に拡散させるための訓練を数百人に対して行っている。",
+      "impact": "AIの悪用による情報操作や社会的な分断が深刻化する可能性がある。",
+      "content_at": "2026-12-31T21:30:50.993984+09:00"
+    },
+    {
+      "image": "https://f-droid.org/repo/org.chromium.chrome.fdroid/en-US/icon_9dQ9ZD8dzbpA6nz0T2g0IacZWMNIC4FzX5xQ_91Fg24=.png",
+      "url": "https://f-droid.org/packages/org.chromium.chrome.fdroid/",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-31T21:30:50.993984+09:00",
+      "title": "Google Chromeの基盤となるChromiumがF-Droidで利用可能に",
+      "summary": "Google Chromeのベースであるオープンソースのウェブブラウザ「Chromium」が、Android向けオープンソースアプリストアであるF-Droidで公開された。",
+      "impact": "Chromiumの利用環境が広がり、オープンソースブラウザへのアクセスが容易になるとみられる。",
+      "content_at": "2026-12-31T21:30:50.993984+09:00"
+    },
+    {
+      "image": "https://repository-images.githubusercontent.com/1517050653/547f5aa0-e49e-4e75-9cff-2d7275c06b06",
+      "url": "https://github.com/sunmodza/picgrep",
+      "category": "海外IT",
+      "time": "21:30",
+      "collected_at": "2026-12-31T21:30:50.993984+09:00",
+      "title": "画像検索ツール「Picgrep」が公開",
+      "summary": "Rustで開発された、ローカル画像検索ツール「Picgrep」が公開された。ターミナルやAIエージェント向けに、OCRやCLIPを用いた物体・レイアウト検索機能を提供する。",
+      "impact": "開発者やAI利用者がローカル環境の画像から特定の情報を検索する効率が向上する可能性がある。",
+      "content_at": "2026-12-31T21:30:50.993984+09:00"
     }
   ],
-  "updated_at": "2026-12-31T13:30:53.758107+09:00"
+  "updated_at": "2026-12-31T21:30:50.993984+09:00"
 }
