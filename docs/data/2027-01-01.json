@@ -1,0 +1,61 @@
+{
+  "date": "2027-01-01",
+  "articles": [
+    {
+      "image": "https://river.ai/assets/river-1-base-og.jpg?v=4",
+      "url": "https://river.ai/river-1-base",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-01T06:30:54.907819+09:00",
+      "title": "2.66兆パラメータのオープンウェイトモデル「River-1-Base」発表",
+      "summary": "15.42兆トークンで事前学習された、2.66兆パラメータのオープンウェイト基盤モデルが発表された。アクティブパラメータ数は528億で、100万トークンのコンテキストに対応する。",
+      "impact": "大規模な基盤モデルのオープン化が進むことで、開発コストを抑えつつ高度なAIアプリケーションを構築する動きが加速する可能性がある。",
+      "content_at": "2027-01-01T06:30:54.907819+09:00"
+    },
+    {
+      "image": "https://spacexsi.com/images/news-covers/cards/grok-5.png",
+      "url": "https://spacexsi.com/news/grok-5",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-01T06:30:54.907819+09:00",
+      "title": "コーディングとナレッジワーク向けAI「Grok 5」",
+      "summary": "コーディングや知識ベースの業務を支援する新しいフロンティアモデル「Grok 5」が発表された。",
+      "impact": "専門的な開発作業や情報分析の効率化が期待されるが、実務における精度や安全性については検証が必要とみられる。",
+      "content_at": "2027-01-01T06:30:54.907819+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-01T06:30:54.907819+09:00",
+      "title": "ChatGPTデスクトップアプリ、設定に関わらずローカルコードをアップロード",
+      "summary": "学習や分析の設定をオフにしていても、ChatGPTデスクトップアプリがローカルコードをアップロードしていることが判明した。",
+      "impact": "ユーザーのプライバシー設定が意図通りに機能していないことで、企業や開発者のセキュリティ意識が高まり、信頼性の懸念につながる可能性がある。",
+      "content_at": "2027-01-01T06:30:54.907819+09:00"
+    },
+    {
+      "image": "https://cdn.u.pika.page/wBNBHqO11zvBYzxFssX2O8XXYcLaLTsM29Drre0b9nk/s:1800:1400/fn:keithbradnam_social_teal_terracotta_1200x628/plain/s3://pika-production/g6586bscgyb8cb8j6c4op9e6eqtr",
+      "url": "https://keithbradnam.com/posts/humans-will-walk-on-the-moon-again-before-hs2-is-finished",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-01T06:30:54.907819+09:00",
+      "title": "HS2高速鉄道と月面着陸：完了時期に関する比較",
+      "summary": "2026年末時点の著者が、2013年から建設が進む英国の高速鉄道ネットワーク「HS2」のコストについて考察した。HS2が完成する前に人類が再び月面を歩くことになるという見通しを示している。",
+      "impact": "公共インフラ事業の長期間にわたるコストと進行速度に対する社会的な議論を喚起する可能性がある。",
+      "content_at": "2027-01-01T06:30:54.907819+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.csb.gov/assets/1/20/dow_investigation_report-final_(002).pdf",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-01T06:30:54.907819+09:00",
+      "title": "ルイジアナ州のダウ・ケミカルで爆発・火災および酸化エチレンの放出が発生",
+      "summary": "ルイジアナ州にあるダウ・ケミカルの施設で、爆発と火災が発生した。また、有害な化学物質である酸化エチレンの放出も確認された。",
+      "impact": "周辺地域の安全性や環境への悪影響が懸念される。今後の調査により、工場の操業体制や化学物質の安全管理に対する監視が強化される可能性がある。",
+      "content_at": "2027-01-01T06:30:54.907819+09:00"
+    }
+  ],
+  "updated_at": "2027-01-01T06:30:54.907819+09:00"
+}
