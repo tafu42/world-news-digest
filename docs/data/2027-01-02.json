@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-02",
+  "articles": [
+    {
+      "image": "",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-02T06:30:49.517251+09:00",
+      "title": "TRELLIS.3の発表",
+      "summary": "TRELLIS.3について言及されている。",
+      "impact": "本情報の詳細は不明であり、社会への具体的な影響を予測することは困難である。",
+      "content_at": "2027-01-02T06:30:49.517251+09:00"
+    },
+    {
+      "image": "https://ooopsie.dev/preview.png",
+      "url": "https://ooopsie.dev/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-02T06:30:49.517251+09:00",
+      "title": "OoOpsie：アウト・オブ・オーダー実行パイプラインの3Dシミュレータ",
+      "summary": "OoOpsieは、アウト・オブ・オーダー実行を行うCPUの動作をサイクル単位で可視化する3Dシミュレータである。キャッシュの動作や分岐予測の失敗、SpectreおよびMeltdownによる脆弱性の挙動を視覚的に確認できる。",
+      "impact": "コンピュータアーキテクチャの学習や脆弱性の検証において、プロセッサの内部処理を直感的に理解する教材として役立つ可能性がある。",
+      "content_at": "2027-01-02T06:30:49.517251+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-02T06:30:49.517251+09:00",
+      "title": "localhostの自動サブドメイン機能",
+      "summary": "localhostにおいて、自動的にサブドメインが割り当てられる機能について説明されている。",
+      "impact": "ローカル開発環境でのドメイン管理が簡略化され、Web開発の効率が向上する可能性がある。",
+      "content_at": "2027-01-02T06:30:49.517251+09:00"
+    },
+    {
+      "image": "https://codemanship.wordpress.com/wp-content/uploads/2026/08/screenshot-2026-06-05-074629.png",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-02T06:30:49.517251+09:00",
+      "title": "ソフトウェア需要がボトルネックとなる可能性についての考察",
+      "summary": "アプリストアのデータから、ソフトウェア開発の供給ではなく需要がボトルネックとなっている可能性を示す実験が行われている。2027年を迎える中で、ソフトウェア開発にかかるコストや不確実性に関する議論がなされている。",
+      "impact": "ソフトウェア産業における経済的構造や開発モデルの見直しが進み、市場戦略や投資判断に変化が生じる可能性がある。",
+      "content_at": "2027-01-02T06:30:49.517251+09:00"
+    },
+    {
+      "image": "https://blog.archive.org/wp-content/uploads/2026/12/Screenshot-2026-12-31-at-10.59.35-AM.png",
+      "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-02T06:30:49.517251+09:00",
+      "title": "インターネットアーカイブが1931年版『Joy of Cooking』など50点の電子書籍をパブリックドメインとして公開",
+      "summary": "インターネットアーカイブは、パブリックドメインに移行した資料の中から『Joy of Cooking』（1931年版）を含む50点のEPUBファイルを公開した。これは同団体のコレクションへのアクセスを向上させる取り組みの一環である。",
+      "impact": "歴史的価値のある書籍がデジタル化され、誰でも自由に利用可能になることで、文化資料の保存や活用が促進されると考えられる。",
+      "content_at": "2027-01-02T06:30:49.517251+09:00"
+    },
+    {
+      "image": "https://fil-c.org/fil-c-card.png",
+      "url": "https://fil-c.org/legacy_capability_models",
+      "category": "海外IT",
+      "time": "06:30",
+      "collected_at": "2027-01-02T06:30:49.517251+09:00",
+      "title": "Fil-Cが第4世代の機能モデル「InvisiCaps」を発表",
+      "summary": "Fil-Cは第4世代の機能モデルとなる「InvisiCaps」を公開した。これまでの3つのモデルは革新的であったものの、互換性に関する目標を達成できていなかった。",
+      "impact": "互換性の課題が改善されることで、既存のユーザー環境における利便性が向上する可能性がある。",
+      "content_at": "2027-01-02T06:30:49.517251+09:00"
+    }
+  ],
+  "updated_at": "2027-01-02T06:30:49.517251+09:00"
+}
