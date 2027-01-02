@@ -66,7 +66,40 @@
       "summary": "Fil-Cは第4世代の機能モデルとなる「InvisiCaps」を公開した。これまでの3つのモデルは革新的であったものの、互換性に関する目標を達成できていなかった。",
       "impact": "互換性の課題が改善されることで、既存のユーザー環境における利便性が向上する可能性がある。",
       "content_at": "2027-01-02T06:30:49.517251+09:00"
+    },
+    {
+      "image": "",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2027-01-02T13:30:42.864618+09:00",
+      "title": "スチュアート・ブランド氏が死去",
+      "summary": "スチュアート・ブランド氏が死去した。",
+      "impact": "同氏が提唱した概念や思想が、今後のテクノロジーや文化の議論に影響を与え続けると考えられる。",
+      "content_at": "2027-01-02T13:30:42.864618+09:00"
+    },
+    {
+      "image": "https://static.simonwillison.net/static/2027/imagination-class-models.webp",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2027-01-02T13:30:42.864618+09:00",
+      "title": "LLMの2026年：ツール活用が進む年",
+      "summary": "2026年はLLMにとって特別な年となり、AIラボはAnthropicが1兆ドルのIPOを達成するようなビジネスモデルを確立した。エージェントがソフトウェアの有効なカテゴリーとして定着した。",
+      "impact": "AIエージェントの普及により、業務効率化やソフトウェア開発のあり方が大きく変化する可能性がある。",
+      "content_at": "2027-01-02T13:30:42.864618+09:00"
+    },
+    {
+      "image": "https://opengraph.githubassets.com/3efb154bb709c7abd69877e933fbe4a9699cecaafcaeddef08724adc633a5005/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "url": "https://github.com/vim/vim/security/advisories/GHSA-f7c2-f595-5frh",
+      "category": "海外IT",
+      "time": "13:30",
+      "collected_at": "2027-01-02T13:30:42.864618+09:00",
+      "title": "Vimの脆弱性によりLinuxやmacOSでコマンド実行が可能に",
+      "summary": "Vim 9.2.1608未満のバージョンにおいて、モデルライン経由のキーコード設定により任意のコマンドが実行される脆弱性（CVE-2026-160591）が確認された。",
+      "impact": "当該バージョンを利用しているシステムにおいて、悪意のあるファイルを開くことで不正なコマンドが実行されるリスクがあるため、修正版へのアップデートが必要とみられる。",
+      "content_at": "2027-01-02T13:30:42.864618+09:00"
     }
   ],
-  "updated_at": "2027-01-02T06:30:49.517251+09:00"
+  "updated_at": "2027-01-02T13:30:42.864618+09:00"
 }
